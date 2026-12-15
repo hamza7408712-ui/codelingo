@@ -8931,6 +8931,370 @@
             }
         });
     </script>
+    <!-- ===== نظام تسجيل الدخول الرسمي المدمج مع الزر الأساسي والحفظ السحابي (Firebase) ===== -->
+    <style>
+        #foxy-cloud-bar {
+            position: fixed;
+            top: 14px;
+            left: 14px;
+            z-index: 99998;
+            display: none;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255, 255, 255, 0.96);
+            border: 1.5px solid #fed7aa;
+            border-radius: 999px;
+            padding: 6px 12px;
+            color: #1e293b;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            box-shadow: 0 6px 20px rgba(249, 115, 22, 0.12);
+            backdrop-filter: blur(8px);
+            direction: rtl;
+        }
+
+        #foxy-cloud-bar.visible {
+            display: inline-flex;
+        }
+
+        #foxy-cloud-bar img {
+            width: 26px;
+            height: 26px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #fb923c;
+        }
+
+        .foxy-cloud-btn {
+            border: none;
+            border-radius: 999px;
+            padding: 5px 12px;
+            font-family: inherit;
+            font-weight: 700;
+            font-size: 12px;
+            cursor: pointer;
+            transition: transform 0.12s, background 0.15s;
+        }
+
+        .foxy-cloud-btn:active {
+            transform: scale(0.97);
+        }
+
+        .foxy-login-pill {
+            background: #fff7ed;
+            color: #c2410c;
+            border: 1px solid #fdba74;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .foxy-login-pill:hover {
+            background: #ffedd5;
+        }
+
+        .foxy-logout-btn {
+            background: #fff7ed;
+            color: #ea580c;
+            border: 1px solid #fed7aa;
+        }
+
+        .foxy-logout-btn:hover {
+            background: #ffedd5;
+        }
+
+        .foxy-sync-status {
+            font-size: 11px;
+            color: #16a34a;
+            font-weight: 700;
+        }
+    </style>
+
+    <div id="foxy-cloud-bar"></div>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+        import {
+            getAuth,
+            GoogleAuthProvider,
+            signInWithPopup,
+            signOut,
+            onAuthStateChanged
+        } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+        import {
+            getFirestore,
+            doc,
+            getDoc,
+            setDoc,
+            serverTimestamp
+        } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAK0NpTfOpqnUnyU83ln6vL662NifFrvEM",
+            authDomain: "foxy-9720d.firebaseapp.com",
+            projectId: "foxy-9720d",
+            storageBucket: "foxy-9720d.firebasestorage.app",
+            messagingSenderId: "108002758875",
+            appId: "1:108002758875:web:d3e4143c0804ceebabbcfe",
+            measurementId: "G-099W9BB66X"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const provider = new GoogleAuthProvider();
+
+        const bar = document.getElementById("foxy-cloud-bar");
+        const origSetItem = Storage.prototype.setItem;
+        const origRemoveItem = Storage.prototype.removeItem;
+
+        let currentUser = null;
+        let saveTimer = null;
+        let isApplyingCloud = false;
+        let isLoggingIn = false;
+
+        function findOriginalGoogleBtn() {
+            const candidates = document.querySelectorAll('button, a, [role="button"]');
+            for (const el of candidates) {
+                if (bar.contains(el)) continue;
+                const txt = (el.textContent || "").trim();
+                if (txt.includes("تسجيل الدخول بحساب Google")) {
+                    return el;
+                }
+            }
+            return null;
+        }
+
+        function findGuestBtn() {
+            const candidates = document.querySelectorAll('button, a, [role="button"]');
+            for (const el of candidates) {
+                if (bar.contains(el)) continue;
+                const txt = (el.textContent || "").trim();
+                if (txt.includes("المتابعة كضيف")) {
+                    return el;
+                }
+            }
+            return null;
+        }
+
+        function isElementVisible(el) {
+            if (!el) return false;
+            const style = window.getComputedStyle(el);
+            return style.display !== "none" && style.visibility !== "hidden" && el.offsetParent !== null;
+        }
+
+        function isLoginScreenVisible() {
+            return isElementVisible(findOriginalGoogleBtn());
+        }
+
+        function updateBarVisibility() {
+            // إخفاء الشريط العائم تماماً طالما شاشة الدخول الرئيسية ظاهرة
+            if (isLoginScreenVisible()) {
+                bar.classList.remove("visible");
+            } else {
+                bar.classList.add("visible");
+            }
+        }
+
+        function enterAppIfLoginVisible() {
+            if (!isLoginScreenVisible()) return;
+            const guestBtn = findGuestBtn();
+            if (guestBtn) {
+                guestBtn.click();
+            }
+            setTimeout(updateBarVisibility, 150);
+        }
+
+        function collectLocalProgress() {
+            const data = {};
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                if (!key || key.startsWith("firebase:") || key.startsWith("foxy_cloud_")) continue;
+                data[key] = localStorage.getItem(key);
+            }
+            return data;
+        }
+
+        function setSyncLabel(text, color = "#16a34a") {
+            const el = document.getElementById("foxy-sync-label");
+            if (el) {
+                el.textContent = text;
+                el.style.color = color;
+            }
+        }
+
+        async function saveToCloudNow() {
+            if (!currentUser || isApplyingCloud) return true;
+            try {
+                setSyncLabel("⏳ جاري الحفظ...", "#d97706");
+                const ref = doc(db, "students", currentUser.uid);
+                await setDoc(ref, {
+                    name: currentUser.displayName || "طالب",
+                    email: currentUser.email || "",
+                    photo: currentUser.photoURL || "",
+                    storage: collectLocalProgress(),
+                    updatedAt: serverTimestamp()
+                }, { merge: true });
+                setSyncLabel("☁️ محفوظ", "#16a34a");
+                return true;
+            } catch (err) {
+                console.error("Cloud save error:", err);
+                setSyncLabel("⚠️ تعذر الحفظ", "#dc2626");
+                return false;
+            }
+        }
+
+        function scheduleCloudSave() {
+            if (!currentUser || isApplyingCloud) return;
+            clearTimeout(saveTimer);
+            saveTimer = setTimeout(saveToCloudNow, 1200);
+        }
+
+        Storage.prototype.setItem = function (key, value) {
+            origSetItem.apply(this, arguments);
+            if (this === window.localStorage && !String(key).startsWith("firebase:")) {
+                scheduleCloudSave();
+            }
+        };
+
+        Storage.prototype.removeItem = function (key) {
+            origRemoveItem.apply(this, arguments);
+            if (this === window.localStorage && !String(key).startsWith("firebase:")) {
+                scheduleCloudSave();
+            }
+        };
+
+        async function syncOnLogin(user) {
+            const ref = doc(db, "students", user.uid);
+            const snap = await getDoc(ref);
+
+            if (snap.exists() && snap.data().storage) {
+                const cloudStorage = snap.data().storage;
+                const keys = Object.keys(cloudStorage);
+                let hasChanges = false;
+
+                isApplyingCloud = true;
+                for (const k of keys) {
+                    if (localStorage.getItem(k) !== cloudStorage[k]) {
+                        origSetItem.call(localStorage, k, cloudStorage[k]);
+                        hasChanges = true;
+                    }
+                }
+                isApplyingCloud = false;
+
+                const reloadFlag = "foxy_reloaded_" + user.uid;
+                if (hasChanges && !sessionStorage.getItem(reloadFlag)) {
+                    sessionStorage.setItem(reloadFlag, "1");
+                    window.location.reload();
+                    return;
+                }
+                enterAppIfLoginVisible();
+            } else {
+                enterAppIfLoginVisible();
+                setTimeout(saveToCloudNow, 800);
+            }
+        }
+
+        function renderBar(user) {
+            if (!user) {
+                bar.innerHTML = `
+            <button id="foxy-guest-upgrade-btn" class="foxy-cloud-btn foxy-login-pill">
+              <span>☁️</span> حفظ تقدمك بحساب Google
+            </button>
+          `;
+                document.getElementById("foxy-guest-upgrade-btn").onclick = () => loginWithGoogle();
+            } else {
+                const firstName = (user.displayName || "طالب").split(" ")[0];
+                bar.innerHTML = `
+            ${user.photoURL ? `<img src="${user.photoURL}" alt="avatar">` : ""}
+            <span>${firstName}</span>
+            <span id="foxy-sync-label" class="foxy-sync-status">☁️ محفوظ</span>
+            <button id="foxy-google-logout-btn" class="foxy-cloud-btn foxy-logout-btn">خروج</button>
+          `;
+                document.getElementById("foxy-google-logout-btn").onclick = logout;
+            }
+            updateBarVisibility();
+        }
+
+        async function loginWithGoogle(triggerBtn) {
+            if (isLoggingIn) return;
+            isLoggingIn = true;
+
+            let originalHTML = null;
+            if (triggerBtn) {
+                originalHTML = triggerBtn.innerHTML;
+                triggerBtn.style.opacity = "0.75";
+                triggerBtn.innerHTML = "⏳ جاري تسجيل الدخول بحساب Google...";
+            }
+
+            try {
+                await signInWithPopup(auth, provider);
+            } catch (err) {
+                if (triggerBtn && originalHTML !== null) {
+                    triggerBtn.style.opacity = "1";
+                    triggerBtn.innerHTML = originalHTML;
+                }
+                if (err.code === "auth/popup-closed-by-user") return;
+                if (err.code === "auth/popup-blocked") {
+                    alert("المتصفح منع نافذة تسجيل الدخول. اسمح بالنوافذ المنبثقة وحاول مجدداً.");
+                } else {
+                    alert("تعذر تسجيل الدخول: " + err.message);
+                }
+            } finally {
+                isLoggingIn = false;
+            }
+        }
+
+        async function logout() {
+            await saveToCloudNow();
+            if (currentUser) {
+                sessionStorage.removeItem("foxy_reloaded_" + currentUser.uid);
+            }
+            await signOut(auth);
+            // تنظيف الجلسة المحلية عند الخروج حتى يبدأ الطالب التالي من شاشة نظيفة
+            isApplyingCloud = true;
+            const keysToRemove = [];
+            for (let i = 0; i < localStorage.length; i++) {
+                const k = localStorage.key(i);
+                if (k && !k.startsWith("firebase:")) keysToRemove.push(k);
+            }
+            keysToRemove.forEach((k) => origRemoveItem.call(localStorage, k));
+            isApplyingCloud = false;
+            window.location.reload();
+        }
+
+        // ربط الزر الأساسي داخل بطاقة الدخول مباشرة بنظام Firebase Google
+        document.addEventListener("click", (e) => {
+            const clickedBtn = e.target.closest('button, a, [role="button"]');
+            if (!clickedBtn || bar.contains(clickedBtn)) return;
+            const txt = (clickedBtn.textContent || "").trim();
+            if (txt.includes("تسجيل الدخول بحساب Google")) {
+                e.preventDefault();
+                e.stopPropagation();
+                e.stopImmediatePropagation();
+                loginWithGoogle(clickedBtn);
+            }
+        }, true);
+
+        // مراقبة اختفاء أو ظهور شاشة الدخول لتحديث الشريط تلقائياً
+        new MutationObserver(updateBarVisibility).observe(document.documentElement, {
+            childList: true,
+            subtree: true,
+            attributes: true,
+            attributeFilter: ["style", "class"]
+        });
+
+        window.FoxyCloud = { loginWithGoogle, logout, saveToCloudNow };
+
+        onAuthStateChanged(auth, async (user) => {
+            currentUser = user;
+            renderBar(user);
+            if (user) {
+                await syncOnLogin(user);
+            }
+        });
+    </script>
 </body>
 
 </html>
