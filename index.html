@@ -8931,7 +8931,7 @@
             }
         });
     </script>
-    <!-- ===== نظام تسجيل الدخول الرسمي المدمج مع الزر الأساسي والحفظ السحابي (Firebase) ===== -->
+    <!-- ===== نظام تسجيل الدخول الرسمي المدمج مع الزر الأساسي والحفظ السحابي (نسخة مستقرة) ===== -->
     <style>
         #foxy-cloud-bar {
             position: fixed;
@@ -9078,22 +9078,19 @@
             return null;
         }
 
-        function isElementVisible(el) {
-            if (!el) return false;
-            const style = window.getComputedStyle(el);
-            return style.display !== "none" && style.visibility !== "hidden" && el.offsetParent !== null;
-        }
-
         function isLoginScreenVisible() {
-            return isElementVisible(findOriginalGoogleBtn());
+            const btn = findOriginalGoogleBtn();
+            if (!btn) return false;
+            return btn.offsetParent !== null;
         }
 
         function updateBarVisibility() {
-            // إخفاء الشريط العائم تماماً طالما شاشة الدخول الرئيسية ظاهرة
-            if (isLoginScreenVisible()) {
-                bar.classList.remove("visible");
-            } else {
+            const shouldShow = !isLoginScreenVisible();
+            const isShown = bar.classList.contains("visible");
+            if (shouldShow && !isShown) {
                 bar.classList.add("visible");
+            } else if (!shouldShow && isShown) {
+                bar.classList.remove("visible");
             }
         }
 
@@ -9103,7 +9100,7 @@
             if (guestBtn) {
                 guestBtn.click();
             }
-            setTimeout(updateBarVisibility, 150);
+            setTimeout(updateBarVisibility, 200);
         }
 
         function collectLocalProgress() {
@@ -9252,7 +9249,6 @@
                 sessionStorage.removeItem("foxy_reloaded_" + currentUser.uid);
             }
             await signOut(auth);
-            // تنظيف الجلسة المحلية عند الخروج حتى يبدأ الطالب التالي من شاشة نظيفة
             isApplyingCloud = true;
             const keysToRemove = [];
             for (let i = 0; i < localStorage.length; i++) {
@@ -9264,7 +9260,6 @@
             window.location.reload();
         }
 
-        // ربط الزر الأساسي داخل بطاقة الدخول مباشرة بنظام Firebase Google
         document.addEventListener("click", (e) => {
             const clickedBtn = e.target.closest('button, a, [role="button"]');
             if (!clickedBtn || bar.contains(clickedBtn)) return;
@@ -9277,13 +9272,8 @@
             }
         }, true);
 
-        // مراقبة اختفاء أو ظهور شاشة الدخول لتحديث الشريط تلقائياً
-        new MutationObserver(updateBarVisibility).observe(document.documentElement, {
-            childList: true,
-            subtree: true,
-            attributes: true,
-            attributeFilter: ["style", "class"]
-        });
+        // فحص خفيف كل 400ms بدل MutationObserver لمنع أي تجميد للمتصفح
+        setInterval(updateBarVisibility, 400);
 
         window.FoxyCloud = { loginWithGoogle, logout, saveToCloudNow };
 
