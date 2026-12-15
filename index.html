@@ -10880,6 +10880,587 @@
             await syncOnLogin(user);
         });
     </script>
+    <!-- ===== الربط المباشر بحساب Google مع زر تغيير الاسم وحفظ التقدم ===== -->
+    <style>
+        #foxy-cloud-bar,
+        #foxy-cloud-sync-pill {
+            display: none !important;
+        }
+
+        .foxy-name-edit-btn {
+            flex-shrink: 0;
+            white-space: nowrap;
+            background: #fff7ed;
+            color: #ea580c;
+            border: 1px solid #fed7aa;
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 11px;
+            font-weight: 700;
+            font-family: inherit;
+            cursor: pointer;
+            transition: background 0.15s, transform 0.12s;
+        }
+
+        .foxy-name-edit-btn:hover {
+            background: #ffedd5;
+        }
+
+        .foxy-name-edit-btn:active {
+            transform: scale(0.95);
+        }
+
+        .foxy-name-editor {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 6px;
+            margin-bottom: 4px;
+            width: 100%;
+            direction: rtl;
+        }
+
+        .foxy-name-input {
+            flex: 1;
+            min-width: 100px;
+            padding: 5px 10px;
+            border: 1.5px solid #fb923c;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            color: #0f172a;
+            background: #fff;
+            outline: none;
+        }
+
+        .foxy-name-save-btn {
+            flex-shrink: 0;
+            background: #f97316;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            padding: 5px 12px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+
+        .foxy-name-save-btn:hover {
+            background: #ea580c;
+        }
+
+        .foxy-name-cancel-btn {
+            flex-shrink: 0;
+            background: #f1f5f9;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 5px 10px;
+            font-family: inherit;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+    </style>
+
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+        import {
+            getAuth,
+            GoogleAuthProvider,
+            signInWithPopup,
+            signOut,
+            updateProfile,
+            onAuthStateChanged
+        } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+        import {
+            getFirestore,
+            doc,
+            getDoc,
+            setDoc,
+            serverTimestamp
+        } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+        document.querySelectorAll("#foxy-cloud-bar, #foxy-cloud-sync-pill").forEach((el) => el.remove());
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAK0NpTfOpqnUnyU83ln6vL662NifFrvEM",
+            authDomain: "foxy-9720d.firebaseapp.com",
+            projectId: "foxy-9720d",
+            storageBucket: "foxy-9720d.firebasestorage.app",
+            messagingSenderId: "108002758875",
+            appId: "1:108002758875:web:d3e4143c0804ceebabbcfe",
+            measurementId: "G-099W9BB66X"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const provider = new GoogleAuthProvider();
+
+        const origSetItem = Storage.prototype.setItem;
+        const origRemoveItem = Storage.prototype.removeItem;
+
+        let currentUser = null;
+        let customDisplayName = "";
+        let saveTimer = null;
+        let isCloudReady = false;
+        let isApplyingCloud = false;
+        let isLoggingIn = false;
+        let isLoggingOut = false;
+        let isEditingName = false;
+
+        function sanitizeForFirestore(obj) {
+            if (!obj || typeof obj !== "object") return null;
+            try {
+                return JSON.parse(JSON.stringify(obj));
+            } catch {
+                return null;
+            }
+        }
+
+        function getEffectiveName() {
+            if (customDisplayName && customDisplayName.trim()) {
+                return customDisplayName.trim();
+            }
+            return (currentUser && currentUser.displayName) ? currentUser.displayName : "مبرمج";
+        }
+
+        function getNativeProgress(uid) {
+            try {
+                if (typeof userAccounts !== "undefined" && userAccounts && userAccounts[uid] && userAccounts[uid].progress) {
+                    return sanitizeForFirestore(userAccounts[uid].progress);
+                }
+            } catch { }
+            return null;
+        }
+
+        function extractProgressFromStorage(storageMap, uid) {
+            if (!storageMap || typeof storageMap !== "object") return null;
+            for (const val of Object.values(storageMap)) {
+                if (typeof val !== "string" || !val.startsWith("{")) continue;
+                try {
+                    const parsed = JSON.parse(val);
+                    if (parsed && parsed[uid] && parsed[uid].progress) {
+                        return sanitizeForFirestore(parsed[uid].progress);
+                    }
+                } catch { }
+            }
+            return null;
+        }
+
+        function collectLocalProgress() {
+            const data = {};
+            for (let i = 0; i < localStorage.length; i++) {
+                const key = localStorage.key(i);
+                if (!key || key.startsWith("firebase:") || key.startsWith("foxy_cloud_")) continue;
+                data[key] = localStorage.getItem(key);
+            }
+            return data;
+        }
+
+        async function saveToCloudNow() {
+            if (!currentUser || !isCloudReady || isApplyingCloud || isLoggingOut) return true;
+            try {
+                const ref = doc(db, "students", currentUser.uid);
+                const liveProgress = getNativeProgress(currentUser.uid);
+
+                const payload = {
+                    name: getEffectiveName(),
+                    email: currentUser.email || "",
+                    photo: currentUser.photoURL || "",
+                    storage: collectLocalProgress(),
+                    updatedAt: serverTimestamp()
+                };
+                if (customDisplayName && customDisplayName.trim()) {
+                    payload.customName = customDisplayName.trim();
+                }
+                if (liveProgress) {
+                    payload.progress = liveProgress;
+                }
+
+                await setDoc(ref, payload, { merge: true });
+                return true;
+            } catch (err) {
+                console.error("Cloud save error:", err);
+                return false;
+            }
+        }
+
+        function scheduleCloudSave() {
+            if (!currentUser || !isCloudReady || isApplyingCloud || isLoggingOut) return;
+            clearTimeout(saveTimer);
+            saveTimer = setTimeout(saveToCloudNow, 900);
+        }
+
+        Storage.prototype.setItem = function (key, value) {
+            origSetItem.apply(this, arguments);
+            if (this === window.localStorage && !String(key).startsWith("firebase:")) {
+                scheduleCloudSave();
+            }
+        };
+
+        Storage.prototype.removeItem = function (key) {
+            origRemoveItem.apply(this, arguments);
+            if (this === window.localStorage && !String(key).startsWith("firebase:")) {
+                scheduleCloudSave();
+            }
+        };
+
+        document.addEventListener("visibilitychange", () => {
+            if (document.visibilityState === "hidden") {
+                saveToCloudNow();
+            }
+        });
+
+        async function activateNativeGoogleAccount(user, progressObj) {
+            const accountObj = {
+                id: user.uid,
+                name: getEffectiveName(),
+                email: user.email || "",
+                photoURL: user.photoURL || "",
+                color: "#f97316",
+                provider: "google"
+            };
+
+            if (typeof activateUserAccount === "function") {
+                await activateUserAccount(accountObj, progressObj || null, true);
+            }
+        }
+
+        async function syncOnLogin(user) {
+            isCloudReady = false;
+            isApplyingCloud = true;
+
+            try {
+                const ref = doc(db, "students", user.uid);
+                const snap = await getDoc(ref);
+                const docData = snap.exists() ? snap.data() : null;
+
+                customDisplayName = (docData && docData.customName) ? docData.customName : "";
+
+                let cloudProgress =
+                    (docData && docData.progress ? sanitizeForFirestore(docData.progress) : null) ||
+                    extractProgressFromStorage(docData && docData.storage, user.uid) ||
+                    getNativeProgress(user.uid) ||
+                    getNativeProgress("guest_default") ||
+                    null;
+
+                await activateNativeGoogleAccount(user, cloudProgress);
+
+                isApplyingCloud = false;
+                isCloudReady = true;
+
+                if (!docData || !docData.progress) {
+                    setTimeout(saveToCloudNow, 700);
+                }
+            } catch (err) {
+                console.error("Sync on login error:", err);
+                await activateNativeGoogleAccount(user, getNativeProgress(user.uid));
+                isApplyingCloud = false;
+                isCloudReady = true;
+            }
+
+            syncProfileModal();
+        }
+
+        function fixGoogleAvatarImages() {
+            document.querySelectorAll('img[src*="googleusercontent.com"]').forEach((img) => {
+                if (img.referrerPolicy !== "no-referrer") {
+                    img.referrerPolicy = "no-referrer";
+                    if (!img.complete || img.naturalWidth === 0) {
+                        const src = img.src;
+                        img.src = "";
+                        img.src = src;
+                    }
+                }
+            });
+        }
+
+        function findProfileModal() {
+            const nodes = document.querySelectorAll("h1, h2, h3, h4, div, span, p");
+            for (const el of nodes) {
+                if (el.children.length > 2) continue;
+                const txt = (el.textContent || "").trim();
+                if (txt.includes("حسابي الشخصي") && txt.length < 30) {
+                    let box = el.parentElement;
+                    while (box && box !== document.body) {
+                        const boxText = box.textContent || "";
+                        if (boxText.includes("تسجيل الخروج") || boxText.includes("مراحل مكتملة")) {
+                            return box;
+                        }
+                        box = box.parentElement;
+                    }
+                }
+            }
+            return null;
+        }
+
+        function findNameNodeInModal(modal) {
+            const existing = modal.querySelector('[data-foxy-patch="name"]');
+            if (existing) return existing;
+
+            const targets = [
+                getEffectiveName(),
+                currentUser && currentUser.displayName ? currentUser.displayName : "",
+                "مبرمج ضيف"
+            ].filter(Boolean);
+
+            const nodes = modal.querySelectorAll("div, span, p, h1, h2, h3, h4, strong, b");
+            for (const el of nodes) {
+                if (el.closest("[data-foxy-name-editor]")) continue;
+                const txt = (el.textContent || "").trim();
+                if (!targets.some((t) => txt === t || txt.includes(t))) continue;
+                const childHasIt = Array.from(el.children).some((c) => {
+                    const ct = (c.textContent || "").trim();
+                    return targets.some((t) => ct === t || ct.includes(t));
+                });
+                if (!childHasIt) {
+                    el.setAttribute("data-foxy-patch", "name");
+                    return el;
+                }
+            }
+            return null;
+        }
+
+        async function saveCustomName(newName) {
+            const cleaned = (newName || "").trim().slice(0, 35);
+            if (!cleaned || !currentUser) return false;
+
+            customDisplayName = cleaned;
+
+            try {
+                await updateProfile(currentUser, { displayName: cleaned }).catch(() => { });
+
+                const currentProgress = getNativeProgress(currentUser.uid);
+                isApplyingCloud = true;
+                await activateNativeGoogleAccount(currentUser, currentProgress);
+                isApplyingCloud = false;
+
+                await saveToCloudNow();
+                return true;
+            } catch (err) {
+                console.error("Name update error:", err);
+                return false;
+            }
+        }
+
+        function openNameEditor(nameRow) {
+            if (isEditingName || !nameRow || !nameRow.parentElement) return;
+            isEditingName = true;
+
+            const existingEditor = nameRow.parentElement.querySelector("[data-foxy-name-editor]");
+            if (existingEditor) existingEditor.remove();
+
+            const editor = document.createElement("div");
+            editor.className = "foxy-name-editor";
+            editor.setAttribute("data-foxy-name-editor", "1");
+            editor.innerHTML = `
+          <input type="text" class="foxy-name-input" maxlength="35" placeholder="اكتب اسمك الجديد...">
+          <button type="button" class="foxy-name-save-btn">حفظ</button>
+          <button type="button" class="foxy-name-cancel-btn">إلغاء</button>
+        `;
+
+            const input = editor.querySelector(".foxy-name-input");
+            const saveBtn = editor.querySelector(".foxy-name-save-btn");
+            const cancelBtn = editor.querySelector(".foxy-name-cancel-btn");
+            input.value = getEffectiveName();
+
+            const closeEditor = () => {
+                editor.remove();
+                isEditingName = false;
+                syncProfileModal();
+            };
+
+            const handleSave = async () => {
+                const val = input.value.trim();
+                if (!val) {
+                    input.focus();
+                    return;
+                }
+                saveBtn.disabled = true;
+                saveBtn.textContent = "...";
+                await saveCustomName(val);
+                closeEditor();
+            };
+
+            saveBtn.onclick = handleSave;
+            cancelBtn.onclick = closeEditor;
+            input.onkeydown = (ev) => {
+                if (ev.key === "Enter") handleSave();
+                if (ev.key === "Escape") closeEditor();
+            };
+
+            nameRow.insertAdjacentElement("afterend", editor);
+            input.focus();
+            input.select();
+        }
+
+        function syncProfileModal() {
+            document.querySelectorAll("#foxy-cloud-bar, #foxy-cloud-sync-pill").forEach((el) => el.remove());
+            fixGoogleAvatarImages();
+
+            const modal = findProfileModal();
+            if (!modal || modal.offsetParent === null) {
+                isEditingName = false;
+                return;
+            }
+
+            if (!currentUser) return;
+
+            // 1) إخفاء شارة (Google) وشارة (محفوظ سحابياً) من بطاقة الحساب
+            modal.querySelectorAll("span, div").forEach((el) => {
+                if (el.children.length > 0) return;
+                const txt = (el.textContent || "").trim();
+                if (txt === "Google" || txt.includes("محفوظ سحابياً")) {
+                    el.style.setProperty("display", "none", "important");
+                }
+            });
+
+            // 2) تحديث الاسم ووضع زر (✏️ تغيير الاسم) بجانبه بشكل واضح بدون قصّ
+            const nameEl = findNameNodeInModal(modal);
+            if (nameEl) {
+                const targetName = getEffectiveName();
+                if (!isEditingName && nameEl.textContent !== targetName) {
+                    nameEl.textContent = targetName;
+                }
+
+                const nameRow = nameEl.parentElement;
+                if (nameRow) {
+                    let editBtn = nameRow.querySelector("[data-foxy-edit-btn]");
+                    if (!editBtn) {
+                        editBtn = document.createElement("button");
+                        editBtn.type = "button";
+                        editBtn.className = "foxy-name-edit-btn";
+                        editBtn.setAttribute("data-foxy-edit-btn", "1");
+                        editBtn.textContent = "✏️ تغيير الاسم";
+                        editBtn.onclick = (ev) => {
+                            ev.preventDefault();
+                            ev.stopPropagation();
+                            openNameEditor(nameRow);
+                        };
+                        nameRow.appendChild(editBtn);
+                    }
+                }
+            }
+
+            // 3) إخفاء زر تسجيل الدخول المكرر داخل النافذة بعد التسجيل
+            const loginBtnInModal = Array.from(
+                modal.querySelectorAll('button, a, [role="button"]')
+            ).find((el) => (el.textContent || "").trim().includes("تسجيل الدخول بحساب Google"));
+            if (loginBtnInModal && loginBtnInModal.style.display !== "none") {
+                loginBtnInModal.style.display = "none";
+            }
+        }
+
+        async function loginWithGoogle(triggerBtn, forceAccountSelect = false) {
+            if (isLoggingIn) return;
+            isLoggingIn = true;
+
+            let originalHTML = null;
+            if (triggerBtn) {
+                originalHTML = triggerBtn.innerHTML;
+                triggerBtn.style.opacity = "0.75";
+                triggerBtn.innerHTML = "⏳ جاري الاتصال بحساب Google...";
+            }
+
+            try {
+                if (forceAccountSelect) {
+                    await saveToCloudNow();
+                    provider.setCustomParameters({ prompt: "select_account" });
+                } else {
+                    provider.setCustomParameters({});
+                }
+                await signInWithPopup(auth, provider);
+            } catch (err) {
+                if (triggerBtn && originalHTML !== null) {
+                    triggerBtn.style.opacity = "1";
+                    triggerBtn.innerHTML = originalHTML;
+                }
+                if (err.code === "auth/popup-closed-by-user") return;
+                if (err.code === "auth/popup-blocked") {
+                    alert("المتصفح منع نافذة تسجيل الدخول. اسمح بالنوافذ المنبثقة وحاول مجدداً.");
+                } else {
+                    alert("تعذر تسجيل الدخول: " + err.message);
+                }
+            } finally {
+                if (triggerBtn && originalHTML !== null) {
+                    triggerBtn.style.opacity = "1";
+                    triggerBtn.innerHTML = originalHTML;
+                }
+                isLoggingIn = false;
+            }
+        }
+
+        async function logout(triggerBtn) {
+            if (isLoggingOut) return;
+            if (triggerBtn) {
+                triggerBtn.style.opacity = "0.75";
+                triggerBtn.textContent = "⏳ جاري حفظ التقدم والخروج...";
+            }
+
+            await saveToCloudNow();
+
+            isLoggingOut = true;
+            isCloudReady = false;
+            customDisplayName = "";
+
+            await signOut(auth);
+
+            const keysToRemove = [];
+            for (let i = 0; i < localStorage.length; i++) {
+                const k = localStorage.key(i);
+                if (k && !k.startsWith("firebase:")) keysToRemove.push(k);
+            }
+            keysToRemove.forEach((k) => origRemoveItem.call(localStorage, k));
+            window.location.reload();
+        }
+
+        document.addEventListener("click", (e) => {
+            const clickedBtn = e.target.closest('button, a, [role="button"]');
+            if (!clickedBtn) return;
+            const txt = (clickedBtn.textContent || "").trim();
+
+            if (txt.includes("تسجيل الدخول بحساب Google")) {
+                e.preventDefault();
+                e.stopPropagation();
+                e.stopImmediatePropagation();
+                loginWithGoogle(clickedBtn, false);
+                return;
+            }
+
+            if (txt.includes("تبديل حساب Google")) {
+                e.preventDefault();
+                e.stopPropagation();
+                e.stopImmediatePropagation();
+                loginWithGoogle(clickedBtn, true);
+                return;
+            }
+
+            if (txt.includes("تسجيل الخروج") && currentUser) {
+                e.preventDefault();
+                e.stopPropagation();
+                e.stopImmediatePropagation();
+                logout(clickedBtn);
+            }
+        }, true);
+
+        setInterval(syncProfileModal, 350);
+
+        window.FoxyCloud = { loginWithGoogle, logout, saveToCloudNow, saveCustomName };
+
+        onAuthStateChanged(auth, async (user) => {
+            currentUser = user;
+            if (!user) {
+                isCloudReady = false;
+                customDisplayName = "";
+                return;
+            }
+            await syncOnLogin(user);
+        });
+    </script>
 </body>
 
 </html>
