@@ -1,0 +1,17 @@
+{
+    "grades": [
+        {
+            "id": "g3",
+            "title": "الصف الثالث",
+            "subjects": [
+                {
+                    "id": "science",
+                    "title": "العلوم",
+                    "icon": "🔬",
+                    "color": "#10b981",
+                    "file": "./data/g3_science.json"
+                }
+            ]
+        }
+    ]
+}

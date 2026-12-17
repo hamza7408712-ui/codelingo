@@ -1,0 +1,2112 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>فوكسي | تعلّم المنهاج الإماراتي بمتعة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800;900&display=swap" rel="stylesheet" />
+    <style>
+        :root {
+            --bg: #fffbf5;
+            --card: #ffffff;
+            --orange: #f97316;
+            --orange-dark: #ea580c;
+            --amber: #f59e0b;
+            --green: #22c55e;
+            --green-dark: #16a34a;
+            --red: #ef4444;
+            --blue: #0ea5e9;
+            --text: #1e293b;
+            --muted: #64748b;
+            --border: #fed7aa;
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Cairo", Tahoma, Arial, sans-serif;
+            background: linear-gradient(180deg, #fff7ed 0%, #fffbf5 45%, #ffffff 100%);
+            color: var(--text);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        button {
+            font-family: inherit;
+            cursor: pointer;
+            border: none;
+            outline: none;
+            transition: transform 0.12s ease, background 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        button:active {
+            transform: scale(0.96);
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        /* ===== Auth Screen ===== */
+        #auth-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 100;
+            background: radial-gradient(circle at top, #ffedd5 0%, #fffbf5 70%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .auth-card {
+            width: 100%;
+            max-width: 400px;
+            background: #fff;
+            border: 2px solid #fed7aa;
+            border-radius: 28px;
+            padding: 28px 22px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(249, 115, 22, 0.14);
+        }
+
+        .auth-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #fff7ed;
+            color: #c2410c;
+            border: 1px solid #fdba74;
+            padding: 5px 14px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 800;
+            margin: 10px 0 8px;
+        }
+
+        .auth-title {
+            margin: 6px 0 8px;
+            font-size: 26px;
+            font-weight: 900;
+            color: #0f172a;
+        }
+
+        .auth-sub {
+            margin: 0 0 22px;
+            font-size: 14px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .btn-google {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #e2e8f0;
+            border-bottom: 4px solid #cbd5e1;
+            border-radius: 18px;
+            padding: 13px 16px;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .btn-google:hover {
+            background: #f8fafc;
+        }
+
+        .btn-guest {
+            width: 100%;
+            margin-top: 12px;
+            background: transparent;
+            color: #64748b;
+            padding: 10px;
+            font-size: 14px;
+            font-weight: 700;
+            border-radius: 14px;
+        }
+
+        .btn-guest:hover {
+            background: #fff7ed;
+            color: #ea580c;
+        }
+
+        /* ===== App Shell ===== */
+        .app-container {
+            width: 100%;
+            max-width: 640px;
+            margin: 0 auto;
+            padding: 12px 14px 90px;
+        }
+
+        /* ===== Top Bar ===== */
+        .topbar {
+            position: sticky;
+            top: 8px;
+            z-index: 40;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(10px);
+            border: 1.5px solid #fed7aa;
+            border-radius: 20px;
+            padding: 8px 10px;
+            box-shadow: 0 8px 24px rgba(249, 115, 22, 0.08);
+            margin-bottom: 14px;
+        }
+
+        .subject-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #ecfdf5;
+            color: #047857;
+            border: 1.5px solid #a7f3d0;
+            border-radius: 14px;
+            padding: 6px 10px;
+            font-size: 13px;
+            font-weight: 800;
+            max-width: 170px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .stats-row {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            flex-wrap: nowrap;
+        }
+
+        .stat-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 5px 8px;
+            border-radius: 12px;
+            font-size: 13px;
+            font-weight: 800;
+            border: 1.5px solid transparent;
+        }
+
+        .pill-streak {
+            background: #fff7ed;
+            color: #ea580c;
+            border-color: #fed7aa;
+        }
+
+        .pill-gems {
+            background: #f0f9ff;
+            color: #0284c7;
+            border-color: #bae6fd;
+        }
+
+        .pill-hearts {
+            background: #fff1f2;
+            color: #e11d48;
+            border-color: #fecdd3;
+        }
+
+        .icon-btn {
+            width: 36px;
+            height: 36px;
+            border-radius: 12px;
+            background: #f8fafc;
+            border: 1.5px solid #e2e8f0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 16px;
+            padding: 0;
+            flex-shrink: 0;
+        }
+
+        .avatar-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            border: 2px solid #fb923c;
+            background: #ffedd5;
+            padding: 0;
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 900;
+            color: #c2410c;
+            font-size: 15px;
+            flex-shrink: 0;
+        }
+
+        .avatar-btn img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* ===== Hero Banner ===== */
+        .hero-card {
+            background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+            border: 2px solid #fed7aa;
+            border-radius: 24px;
+            padding: 16px 18px;
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 14px;
+            box-shadow: 0 6px 18px rgba(249, 115, 22, 0.08);
+        }
+
+        .hero-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .hero-title {
+            margin: 0 0 4px;
+            font-size: 18px;
+            font-weight: 900;
+            color: #9a3412;
+            line-height: 1.35;
+        }
+
+        .hero-sub {
+            margin: 0 0 10px;
+            font-size: 13px;
+            font-weight: 700;
+            color: #7c2d12;
+        }
+
+        .progress-track {
+            width: 100%;
+            height: 11px;
+            background: #fed7aa;
+            border-radius: 999px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .progress-fill {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #f97316, #22c55e);
+            border-radius: 999px;
+            transition: width 0.4s ease;
+        }
+
+        .shop-cta {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #f59e0b;
+            color: #fff;
+            border-bottom: 3px solid #d97706;
+            border-radius: 12px;
+            padding: 6px 14px;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        /* ===== Unit Tabs ===== */
+        .unit-tabs {
+            display: flex;
+            gap: 8px;
+            overflow-x: auto;
+            padding: 4px 2px 10px;
+            margin-bottom: 8px;
+            scrollbar-width: none;
+        }
+
+        .unit-tabs::-webkit-scrollbar {
+            display: none;
+        }
+
+        .unit-tab {
+            flex-shrink: 0;
+            background: #fff;
+            color: var(--muted);
+            border: 2px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 7px 14px;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .unit-tab.active {
+            background: #fff7ed;
+            color: #ea580c;
+            border-color: #f97316;
+        }
+
+        /* ===== Unit Banner ===== */
+        .unit-banner {
+            border-radius: 24px;
+            padding: 18px 20px;
+            color: #fff;
+            margin-bottom: 26px;
+            box-shadow: 0 10px 24px rgba(245, 158, 11, 0.25);
+        }
+
+        .unit-banner h2 {
+            margin: 0 0 4px;
+            font-size: 20px;
+            font-weight: 900;
+        }
+
+        .unit-banner p {
+            margin: 0 0 14px;
+            font-size: 14px;
+            font-weight: 600;
+            opacity: 0.95;
+        }
+
+        .guide-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #ffffff;
+            color: #b45309;
+            border-bottom: 3px solid rgba(0, 0, 0, 0.12);
+            border-radius: 14px;
+            padding: 8px 16px;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        /* ===== Lesson Path ===== */
+        .lesson-path {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 26px;
+            padding: 6px 0 30px;
+        }
+
+        .lesson-node-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            position: relative;
+            width: 220px;
+        }
+
+        .lesson-node-wrap.shift-right {
+            transform: translateX(-34px);
+        }
+
+        .lesson-node-wrap.shift-left {
+            transform: translateX(34px);
+        }
+
+        .start-tag {
+            background: #fff;
+            color: #ea580c;
+            border: 2px solid #fed7aa;
+            border-radius: 12px;
+            padding: 3px 12px;
+            font-size: 12px;
+            font-weight: 900;
+            margin-bottom: 8px;
+            box-shadow: 0 4px 10px rgba(249, 115, 22, 0.14);
+            animation: bounce 1.8s infinite;
+        }
+
+        @keyframes bounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-4px);
+            }
+        }
+
+        .lesson-circle {
+            width: 82px;
+            height: 82px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            background: #f59e0b;
+            color: #fff;
+            border: 4px solid #fef3c7;
+            box-shadow: 0 8px 0 #d97706, 0 14px 24px rgba(245, 158, 11, 0.3);
+        }
+
+        .lesson-circle.completed {
+            background: #22c55e;
+            border-color: #dcfce7;
+            box-shadow: 0 8px 0 #16a34a, 0 14px 24px rgba(34, 197, 94, 0.28);
+        }
+
+        .lesson-circle.locked {
+            background: #e2e8f0;
+            color: #94a3b8;
+            border-color: #f1f5f9;
+            box-shadow: 0 7px 0 #cbd5e1;
+            cursor: not-allowed;
+        }
+
+        .lesson-title {
+            margin-top: 12px;
+            font-size: 15px;
+            font-weight: 800;
+            color: #0f172a;
+            text-align: center;
+        }
+
+        .lesson-reward {
+            margin-top: 2px;
+            font-size: 12px;
+            font-weight: 700;
+            color: #0284c7;
+        }
+
+        /* ===== Modals ===== */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 80;
+            background: rgba(15, 23, 42, 0.55);
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .modal-box {
+            width: 100%;
+            max-width: 440px;
+            max-height: 90vh;
+            overflow-y: auto;
+            background: #fff;
+            border-radius: 26px;
+            box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
+            animation: popIn 0.18s ease-out;
+        }
+
+        @keyframes popIn {
+            from {
+                opacity: 0;
+                transform: scale(0.95);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, #f97316, #ea580c);
+            color: #fff;
+            padding: 16px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-radius: 26px 26px 0 0;
+        }
+
+        .modal-header h3 {
+            margin: 0;
+            font-size: 18px;
+            font-weight: 900;
+        }
+
+        .modal-close {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.22);
+            color: #fff;
+            font-size: 18px;
+            font-weight: 900;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-body {
+            padding: 20px;
+        }
+
+        /* ===== Profile Modal ===== */
+        .profile-card {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            background: #f8fafc;
+            border: 1.5px solid #e2e8f0;
+            border-radius: 20px;
+            padding: 14px;
+            margin-bottom: 16px;
+        }
+
+        .profile-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: #ea580c;
+            color: #fff;
+            font-size: 26px;
+            font-weight: 900;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            flex-shrink: 0;
+            border: 3px solid #fed7aa;
+        }
+
+        .profile-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .profile-meta {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .profile-name-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        .profile-name {
+            font-size: 17px;
+            font-weight: 900;
+            color: #0f172a;
+            word-break: break-word;
+        }
+
+        .edit-name-btn {
+            background: #fff7ed;
+            color: #ea580c;
+            border: 1px solid #fed7aa;
+            border-radius: 999px;
+            padding: 3px 10px;
+            font-size: 11px;
+            font-weight: 800;
+        }
+
+        .profile-email {
+            font-size: 12px;
+            color: var(--muted);
+            margin-top: 2px;
+            direction: ltr;
+            text-align: right;
+            word-break: break-all;
+        }
+
+        .name-editor {
+            display: flex;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .name-editor input {
+            flex: 1;
+            min-width: 100px;
+            padding: 6px 10px;
+            border: 2px solid #fb923c;
+            border-radius: 10px;
+            font-family: inherit;
+            font-size: 13px;
+            font-weight: 700;
+            outline: none;
+        }
+
+        .name-editor .save-btn {
+            background: #f97316;
+            color: #fff;
+            border-radius: 10px;
+            padding: 6px 12px;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .name-editor .cancel-btn {
+            background: #e2e8f0;
+            color: #475569;
+            border-radius: 10px;
+            padding: 6px 10px;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .profile-stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-bottom: 18px;
+        }
+
+        .p-stat-box {
+            border-radius: 16px;
+            padding: 12px 8px;
+            text-align: center;
+            border: 1.5px solid transparent;
+        }
+
+        .p-stat-box.yellow {
+            background: #fefce8;
+            border-color: #fde047;
+            color: #a16207;
+        }
+
+        .p-stat-box.blue {
+            background: #f0f9ff;
+            border-color: #bae6fd;
+            color: #0369a1;
+        }
+
+        .p-stat-box.orange {
+            background: #fff7ed;
+            border-color: #fed7aa;
+            color: #c2410c;
+        }
+
+        .p-stat-num {
+            font-size: 20px;
+            font-weight: 900;
+            margin: 2px 0;
+        }
+
+        .p-stat-label {
+            font-size: 11px;
+            font-weight: 800;
+        }
+
+        .btn-outline-full {
+            width: 100%;
+            padding: 12px;
+            border-radius: 16px;
+            font-size: 14px;
+            font-weight: 800;
+            background: #fff;
+            border: 2px solid #e2e8f0;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .btn-danger-full {
+            width: 100%;
+            padding: 12px;
+            border-radius: 16px;
+            font-size: 14px;
+            font-weight: 800;
+            background: #fff1f2;
+            border: 2px solid #fecdd3;
+            color: #e11d48;
+        }
+
+        /* ===== Quiz Fullscreen Overlay ===== */
+        #quiz-screen {
+            position: fixed;
+            inset: 0;
+            z-index: 90;
+            background: #fffbf5;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .quiz-top {
+            max-width: 620px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 16px 16px 8px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .quiz-progress-bar {
+            flex: 1;
+            height: 14px;
+            background: #e2e8f0;
+            border-radius: 999px;
+            overflow: hidden;
+        }
+
+        .quiz-progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #f97316, #22c55e);
+            border-radius: 999px;
+            transition: width 0.3s ease;
+        }
+
+        .quiz-body {
+            flex: 1;
+            max-width: 620px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 16px 18px 24px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .quiz-question-card {
+            background: #fff;
+            border: 2px solid #fed7aa;
+            border-radius: 24px;
+            padding: 20px;
+            margin-bottom: 18px;
+            box-shadow: 0 8px 20px rgba(249, 115, 22, 0.08);
+        }
+
+        .quiz-q-badge {
+            display: inline-block;
+            background: #fff7ed;
+            color: #ea580c;
+            font-size: 12px;
+            font-weight: 800;
+            padding: 4px 10px;
+            border-radius: 999px;
+            margin-bottom: 10px;
+        }
+
+        .quiz-q-text {
+            margin: 0;
+            font-size: 20px;
+            font-weight: 900;
+            color: #0f172a;
+            line-height: 1.6;
+        }
+
+        .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .option-btn {
+            width: 100%;
+            text-align: right;
+            background: #fff;
+            color: #0f172a;
+            border: 2px solid #e2e8f0;
+            border-bottom: 4px solid #cbd5e1;
+            border-radius: 18px;
+            padding: 15px 18px;
+            font-size: 16px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .option-btn:hover:not(:disabled) {
+            border-color: #fb923c;
+            background: #fff7ed;
+        }
+
+        .option-btn.correct {
+            background: #dcfce7;
+            border-color: #22c55e;
+            border-bottom-color: #16a34a;
+            color: #166534;
+        }
+
+        .option-btn.wrong {
+            background: #fee2e2;
+            border-color: #ef4444;
+            border-bottom-color: #dc2626;
+            color: #991b1b;
+        }
+
+        .option-btn:disabled {
+            cursor: default;
+        }
+
+        .quiz-footer {
+            border-top: 2px solid #f1f5f9;
+            background: #fff;
+            padding: 16px;
+        }
+
+        .quiz-footer.correct-bg {
+            background: #dcfce7;
+            border-top-color: #86efac;
+        }
+
+        .quiz-footer.wrong-bg {
+            background: #fee2e2;
+            border-top-color: #fca5a5;
+        }
+
+        .quiz-footer-inner {
+            max-width: 620px;
+            margin: 0 auto;
+        }
+
+        .feedback-title {
+            font-size: 17px;
+            font-weight: 900;
+            margin: 0 0 4px;
+        }
+
+        .feedback-desc {
+            font-size: 14px;
+            font-weight: 700;
+            margin: 0 0 12px;
+            line-height: 1.5;
+        }
+
+        .btn-primary {
+            width: 100%;
+            background: var(--orange);
+            color: #fff;
+            border-bottom: 4px solid var(--orange-dark);
+            border-radius: 16px;
+            padding: 13px;
+            font-size: 16px;
+            font-weight: 900;
+        }
+
+        .btn-primary.green {
+            background: var(--green);
+            border-bottom-color: var(--green-dark);
+        }
+
+        .btn-primary.red {
+            background: var(--red);
+            border-bottom-color: #b91c1c;
+        }
+
+        /* ===== Shop & Guide & Subject Picker ===== */
+        .guide-list {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .guide-list li {
+            background: #fffbeb;
+            border: 1.5px solid #fde68a;
+            border-radius: 16px;
+            padding: 12px 14px;
+            font-size: 15px;
+            font-weight: 700;
+            color: #78350f;
+            line-height: 1.6;
+        }
+
+        .shop-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+        }
+
+        .shop-item {
+            background: #f8fafc;
+            border: 2px solid #e2e8f0;
+            border-radius: 18px;
+            padding: 14px 10px;
+            text-align: center;
+        }
+
+        .shop-item.equipped {
+            background: #fff7ed;
+            border-color: #f97316;
+        }
+
+        .shop-item-icon {
+            font-size: 36px;
+            margin-bottom: 6px;
+        }
+
+        .shop-item-name {
+            font-size: 14px;
+            font-weight: 800;
+            margin-bottom: 8px;
+        }
+
+        .shop-item-btn {
+            width: 100%;
+            padding: 7px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 800;
+            background: #0284c7;
+            color: #fff;
+        }
+
+        .shop-item-btn.equip {
+            background: #22c55e;
+        }
+
+        .shop-item-btn.active {
+            background: #fed7aa;
+            color: #9a3412;
+            cursor: default;
+        }
+
+        .subject-option-btn {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 16px;
+            border-radius: 16px;
+            border: 2px solid #e2e8f0;
+            background: #fff;
+            margin-bottom: 10px;
+            font-size: 15px;
+            font-weight: 800;
+        }
+
+        .subject-option-btn.selected {
+            border-color: #10b981;
+            background: #ecfdf5;
+            color: #065f46;
+        }
+
+        /* ===== Foxy SVG Container ===== */
+        .foxy-svg-wrap {
+            width: 82px;
+            height: 82px;
+            flex-shrink: 0;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .foxy-hat-badge {
+            position: absolute;
+            top: -8px;
+            right: 50%;
+            transform: translateX(50%);
+            font-size: 26px;
+            filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.15));
+        }
+
+        @media (max-width: 440px) {
+            .subject-pill {
+                font-size: 12px;
+                padding: 5px 8px;
+                max-width: 122px;
+            }
+
+            .stat-pill {
+                font-size: 12px;
+                padding: 4px 6px;
+            }
+
+            .hero-title {
+                font-size: 16px;
+            }
+
+            .quiz-q-text {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== 1. شاشة تسجيل الدخول ===== -->
+    <div id="auth-screen">
+        <div class="auth-card">
+            <div class="foxy-svg-wrap" style="margin: 0 auto; width: 96px; height: 96px;" id="auth-foxy-art"></div>
+            <div class="auth-badge">🦊 فوكسي — المنهاج الإماراتي</div>
+            <h1 class="auth-title">أهلاً بك يا بطل!</h1>
+            <p class="auth-sub">سجّل دخولك بحساب Google ليحفظ لك فوكسي مراحلك وجواهرك وملابسك في كل موادك الدراسية.</p>
+
+            <button id="btn-auth-google" class="btn-google" type="button">
+                <svg width="20" height="20" viewBox="0 0 24 24">
+                    <path fill="#4285F4"
+                        d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z" />
+                    <path fill="#34A853"
+                        d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z" />
+                    <path fill="#FBBC05"
+                        d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z" />
+                    <path fill="#EA4335"
+                        d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z" />
+                </svg>
+                <span id="btn-auth-google-text">تسجيل الدخول بحساب Google</span>
+            </button>
+
+            <button id="btn-auth-guest" class="btn-guest" type="button">المتابعة كضيف الآن ←</button>
+        </div>
+    </div>
+
+    <!-- ===== 2. واجهة التطبيق الرئيسية ===== -->
+    <div id="app-shell" class="app-container hidden">
+        <!-- الشريط العلوي -->
+        <header class="topbar">
+            <button id="btn-subject-picker" class="subject-pill" type="button">🔬 العلوم</button>
+            <div class="stats-row">
+                <div class="stat-pill pill-streak" title="أيام الحماس">🔥 <span id="top-streak">0</span></div>
+                <div class="stat-pill pill-gems" title="الجواهر">💎 <span id="top-gems">0</span></div>
+                <button id="btn-hearts" class="stat-pill pill-hearts" type="button" title="الأرواح">❤️ <span
+                        id="top-hearts">5</span></button>
+                <button id="btn-sound" class="icon-btn" type="button" title="الصوت">🔊</button>
+                <button id="btn-profile" class="avatar-btn" type="button" title="حسابي الشخصي">🦊</button>
+            </div>
+        </header>
+
+        <!-- بطاقة فوكسي الترحيبية -->
+        <section class="hero-card">
+            <div class="foxy-svg-wrap" id="hero-foxy-art"></div>
+            <div class="hero-info">
+                <h1 class="hero-title" id="hero-greeting">أهلاً! أنا فوكسي رفيقك في العلوم 🦊</h1>
+                <p class="hero-sub" id="hero-progress-text">أكملت 0 من 0 مراحل (0%) — هيا نبدأ المغامرة!</p>
+                <div class="progress-track">
+                    <div class="progress-fill" id="hero-progress-fill"></div>
+                </div>
+                <button id="btn-open-shop" class="shop-cta" type="button">🛍️ ملابس فوكسي</button>
+            </div>
+        </section>
+
+        <!-- أزرار الوحدات -->
+        <div id="unit-tabs" class="unit-tabs"></div>
+
+        <!-- بطاقة الوحدة الحالية -->
+        <section id="unit-banner" class="unit-banner">
+            <h2 id="unit-title">جاري تحميل المنهج...</h2>
+            <p id="unit-desc"></p>
+            <button id="btn-quick-guide" class="guide-btn" type="button">📖 دليل سريع للوحدة</button>
+        </section>
+
+        <!-- مسار المراحل -->
+        <main id="lesson-path" class="lesson-path"></main>
+    </div>
+
+    <!-- ===== 3. شاشة حل الأسئلة (Quiz) ===== -->
+    <div id="quiz-screen" class="hidden">
+        <div class="quiz-top">
+            <button id="btn-quiz-close" class="icon-btn" type="button" title="خروج">✕</button>
+            <div class="quiz-progress-bar">
+                <div id="quiz-progress-fill" class="quiz-progress-fill" style="width: 0%"></div>
+            </div>
+            <div class="stat-pill pill-hearts">❤️ <span id="quiz-hearts">5</span></div>
+        </div>
+
+        <div class="quiz-body" id="quiz-body">
+            <div class="quiz-question-card">
+                <span class="quiz-q-badge" id="quiz-q-counter">سؤال 1 من 4</span>
+                <p class="quiz-q-text" id="quiz-q-text"></p>
+            </div>
+            <div class="options-list" id="quiz-options"></div>
+        </div>
+
+        <div class="quiz-footer hidden" id="quiz-footer">
+            <div class="quiz-footer-inner">
+                <p class="feedback-title" id="quiz-fb-title"></p>
+                <p class="feedback-desc" id="quiz-fb-desc"></p>
+                <button id="btn-quiz-next" class="btn-primary" type="button">متابعة</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== 4. نافذة حسابي الشخصي ===== -->
+    <div id="modal-profile" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>👤 حسابي الشخصي</h3>
+                <button class="modal-close" data-close="modal-profile" type="button">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="profile-card">
+                    <div class="profile-avatar" id="prof-avatar">🦊</div>
+                    <div class="profile-meta">
+                        <div class="profile-name-row">
+                            <span class="profile-name" id="prof-name">طالب ضيف</span>
+                            <button id="btn-edit-name" class="edit-name-btn" type="button">✏️ تغيير الاسم</button>
+                        </div>
+                        <div class="profile-email" id="prof-email">جلسة ضيف بدون حساب Google</div>
+                        <div id="name-editor-box" class="name-editor hidden">
+                            <input id="input-custom-name" type="text" maxlength="30" placeholder="اكتب اسمك هنا..." />
+                            <button id="btn-save-name" class="save-btn" type="button">حفظ</button>
+                            <button id="btn-cancel-name" class="cancel-btn" type="button">إلغاء</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="profile-stats-grid">
+                    <div class="p-stat-box yellow">
+                        <div>⭐</div>
+                        <div class="p-stat-num" id="prof-lessons">0</div>
+                        <div class="p-stat-label">مراحل مكتملة</div>
+                    </div>
+                    <div class="p-stat-box blue">
+                        <div>💎</div>
+                        <div class="p-stat-num" id="prof-gems">0</div>
+                        <div class="p-stat-label">الجواهر</div>
+                    </div>
+                    <div class="p-stat-box orange">
+                        <div>🔥</div>
+                        <div class="p-stat-num" id="prof-streak">0</div>
+                        <div class="p-stat-label">أيام الحماس</div>
+                    </div>
+                </div>
+
+                <button id="btn-prof-google" class="btn-outline-full" type="button">تسجيل الدخول / تبديل حساب
+                    Google</button>
+                <button id="btn-prof-logout" class="btn-danger-full" type="button">🚪 تسجيل الخروج</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== 5. نافذة الدليل السريع ===== -->
+    <div id="modal-guide" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>📖 الدليل السريع</h3>
+                <button class="modal-close" data-close="modal-guide" type="button">✕</button>
+            </div>
+            <div class="modal-body">
+                <ul id="guide-list" class="guide-list"></ul>
+                <button class="btn-primary" data-close="modal-guide" type="button">فهمت! هيا نبدأ 🚀</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== 6. نافذة متجر ملابس فوكسي ===== -->
+    <div id="modal-shop" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>🛍️ متجر ملابس فوكسي</h3>
+                <button class="modal-close" data-close="modal-shop" type="button">✕</button>
+            </div>
+            <div class="modal-body">
+                <p style="margin:0 0 14px; font-size:14px; font-weight:800; color:#0284c7;">رصيدك الحالي: 💎 <span
+                        id="shop-gems">0</span> جوهرة</p>
+                <div id="shop-grid" class="shop-grid"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== 7. نافذة اختيار الصف والمادة ===== -->
+    <div id="modal-subjects" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-header">
+                <h3>📚 اختر الصف والمادة</h3>
+                <button class="modal-close" data-close="modal-subjects" type="button">✕</button>
+            </div>
+            <div class="modal-body" id="subjects-list-body"></div>
+        </div>
+    </div>
+
+    <!-- ===== 8. نافذة الأرواح (جاهزة لـ AdMob لاحقاً) ===== -->
+    <div id="modal-hearts" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-header" style="background: linear-gradient(135deg, #f43f5e, #e11d48);">
+                <h3>❤️ استرداد الأرواح</h3>
+                <button class="modal-close" data-close="modal-hearts" type="button">✕</button>
+            </div>
+            <div class="modal-body" style="text-align: center;">
+                <div style="font-size: 46px; margin-bottom: 6px;">❤️</div>
+                <h4 id="hearts-modal-title" style="margin: 0 0 8px; font-size: 18px; font-weight: 900;">تحتاج أرواحاً
+                    لإكمال المغامرة!</h4>
+                <p style="margin: 0 0 18px; font-size: 14px; color: #64748b;">اختر الطريقة المناسبة لتعبئة أرواحك
+                    والعودة للمرحلة فوراً:</p>
+
+                <button id="btn-refill-gems" class="btn-primary" style="margin-bottom: 10px;" type="button">
+                    💎 تعبئة كاملة (5 أرواح) مقابل 15 جوهرة
+                </button>
+                <button id="btn-refill-ad" class="btn-primary green" type="button">
+                    🎬 استرداد +2 روح مجاناً (مكافأة)
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== 9. نافذة إتمام المرحلة ===== -->
+    <div id="modal-complete" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-header" style="background: linear-gradient(135deg, #22c55e, #16a34a);">
+                <h3>🎉 أحسنت يا بطل!</h3>
+                <button class="modal-close" data-close="modal-complete" type="button">✕</button>
+            </div>
+            <div class="modal-body" style="text-align: center;">
+                <div style="font-size: 58px; margin-bottom: 6px;">🏆</div>
+                <h3 id="complete-lesson-title" style="margin: 0 0 8px; font-size: 20px; font-weight: 900;"></h3>
+                <p id="complete-reward-text"
+                    style="margin: 0 0 20px; font-size: 15px; font-weight: 800; color: #0284c7;"></p>
+                <button id="btn-complete-ok" class="btn-primary green" type="button">رائع! العودة للمسار 🚀</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== الكود الرئيسي + Firebase ===== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+        import {
+            getAuth,
+            GoogleAuthProvider,
+            signInWithPopup,
+            signOut,
+            updateProfile,
+            onAuthStateChanged
+        } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+        import {
+            getFirestore,
+            doc,
+            getDoc,
+            setDoc,
+            serverTimestamp
+        } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAK0NpTfOpqnUnyU83ln6vL662NifFrvEM",
+            authDomain: "foxy-9720d.firebaseapp.com",
+            projectId: "foxy-9720d",
+            storageBucket: "foxy-9720d.firebasestorage.app",
+            messagingSenderId: "108002758875",
+            appId: "1:108002758875:web:d3e4143c0804ceebabbcfe",
+            measurementId: "G-099W9BB66X"
+        };
+
+        const fbApp = initializeApp(firebaseConfig);
+        const fbAuth = getAuth(fbApp);
+        const fbDb = getFirestore(fbApp);
+        const googleProvider = new GoogleAuthProvider();
+
+        /* ===== بيانات احتياطية تعمل تلقائياً إذا فُتح الملف مباشرة بدون سيرفر ===== */
+        const FALLBACK_SUBJECTS = {
+            grades: [
+                {
+                    id: "g3",
+                    title: "الصف الثالث",
+                    subjects: [
+                        { id: "science", title: "العلوم", icon: "🔬", color: "#10b981", file: "./data/g3_science.json" }
+                    ]
+                }
+            ]
+        };
+
+        const FALLBACK_G3_SCIENCE = {
+            grade: "الصف الثالث",
+            subject: "العلوم",
+            icon: "🔬",
+            units: [
+                {
+                    id: "u1",
+                    title: "الوحدة 1: القوى والحركة",
+                    description: "تعرّف على الحركة، الدفع والسحب، الجاذبية، وقوة المغناطيس!",
+                    color: "#f59e0b",
+                    quickGuide: [
+                        "الحركة هي تغيّر موقع الجسم من مكان إلى آخر.",
+                        "القوة هي دفع أو سحب يغيّر حركة الجسم أو اتجاهه.",
+                        "الجاذبية تسحب الأجسام نحو الأرض، والاحتكاك يبطّئ الحركة."
+                    ],
+                    lessons: [
+                        {
+                            id: "g3_sci_u1_l1",
+                            title: "الحركة والموقع",
+                            icon: "🏃",
+                            gemsReward: 10,
+                            questions: [
+                                { type: "mcq", prompt: "ما الذي يصف تغيّر موقع الجسم من مكان إلى آخر؟", options: ["الحركة 🏃", "اللون 🎨", "الرائحة 🌸", "الصوت 🔊"], answer: 0, explanation: "ممتاز! عندما ينتقل الجسم من مكان لآخر نسمّي ذلك (الحركة)." },
+                                { type: "tf", prompt: "تتحرّك السيارة الأسرع مسافة أطول في نفس الوقت.", options: ["صح ✅", "خطأ ❌"], answer: 0, explanation: "صحيح! السرعة تعني قطع مسافة أكبر في وقت أقل." }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        };
+
+        /* ===== ملابس فوكسي في المتجر ===== */
+        const OUTFITS = [
+            { id: "default", name: "فوكسي الكلاسيكي", icon: "🦊", badge: "", price: 0 },
+            { id: "scientist", name: "نظارة العالم الصغير", icon: "🥽", badge: "🥽", price: 15 },
+            { id: "grad", name: "قبعة التخرج", icon: "🎓", badge: "🎓", price: 25 },
+            { id: "crown", name: "تاج البطل الذهبي", icon: "👑", badge: "👑", price: 40 },
+            { id: "astronaut", name: "خوذة الفضاء", icon: "🧑‍🚀", badge: "🪐", price: 60 },
+            { id: "wizard", name: "قبعة الذكاء", icon: "🎩", badge: "🎩", price: 30 }
+        ];
+
+        /* ===== حالة التطبيق ===== */
+        function createDefaultState() {
+            return {
+                gems: 0,
+                hearts: 5,
+                streak: 0,
+                lastActiveDate: "",
+                completedLessons: [],
+                ownedOutfits: ["default"],
+                equippedOutfit: "default",
+                selectedGrade: "g3",
+                selectedSubject: "science",
+                soundOn: true
+            };
+        }
+
+        let fbUser = null;
+        let isGuestMode = false;
+        let customName = "";
+        let state = createDefaultState();
+        let subjectsCatalog = FALLBACK_SUBJECTS;
+        let currentCurriculum = FALLBACK_G3_SCIENCE;
+        let activeUnitIndex = 0;
+        let saveTimer = null;
+
+        // حالة الاختبار الحالي
+        let quiz = {
+            lesson: null,
+            questions: [],
+            index: 0,
+            answered: false
+        };
+
+        /* ===== مؤثرات صوتية خفيفة بدون ملفات خارجية ===== */
+        let audioCtx = null;
+        function playTone(freqs, duration = 0.14, type = "sine") {
+            if (!state.soundOn) return;
+            try {
+                if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                let start = audioCtx.currentTime;
+                freqs.forEach((f) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = type;
+                    osc.frequency.setValueAtTime(f, start);
+                    gain.gain.setValueAtTime(0.12, start);
+                    gain.gain.exponentialRampToValueAtTime(0.001, start + duration);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(start);
+                    osc.stop(start + duration);
+                    start += duration * 0.7;
+                });
+            } catch { }
+        }
+
+        const SFX = {
+            click: () => playTone([520], 0.06, "triangle"),
+            correct: () => playTone([523, 659, 784], 0.12, "sine"),
+            wrong: () => playTone([260, 195], 0.16, "sawtooth"),
+            win: () => playTone([523, 659, 784, 1046], 0.15, "triangle")
+        };
+
+        /* ===== أدوات مساعدة ===== */
+        function escapeHtml(str) {
+            return String(str || "")
+                .replace(/&/g, "&amp;")
+                .replace(/</g, "&lt;")
+                .replace(/>/g, "&gt;")
+                .replace(/"/g, "&quot;");
+        }
+
+        function getDisplayName() {
+            if (customName.trim()) return customName.trim();
+            if (fbUser && fbUser.displayName) return fbUser.displayName;
+            return "بطل العلوم";
+        }
+
+        function getLocalKey() {
+            return fbUser ? "foxy_school_u_" + fbUser.uid : "foxy_school_guest";
+        }
+
+        function foxySVG(outfitId = "default") {
+            const outfit = OUTFITS.find((o) => o.id === outfitId) || OUTFITS[0];
+            return `
+        ${outfit.badge ? `<span class="foxy-hat-badge">${outfit.badge}</span>` : ""}
+        <svg viewBox="0 0 120 120" width="100%" height="100%" aria-label="فوكسي">
+          <circle cx="60" cy="64" r="46" fill="#fff7ed" stroke="#fed7aa" stroke-width="4"/>
+          <polygon points="26,48 34,16 54,36" fill="#f97316"/>
+          <polygon points="94,48 86,16 66,36" fill="#f97316"/>
+          <polygon points="32,44 37,24 48,37" fill="#fde68a"/>
+          <polygon points="88,44 83,24 72,37" fill="#fde68a"/>
+          <ellipse cx="60" cy="64" rx="34" ry="30" fill="#f97316"/>
+          <path d="M27,66 Q44,58 60,78 Q76,58 93,66 Q88,92 60,94 Q32,92 27,66 Z" fill="#fff7ed"/>
+          <circle cx="46" cy="59" r="5" fill="#1e293b"/>
+          <circle cx="74" cy="59" r="5" fill="#1e293b"/>
+          <circle cx="47.5" cy="57.5" r="1.8" fill="#ffffff"/>
+          <circle cx="75.5" cy="57.5" r="1.8" fill="#ffffff"/>
+          <ellipse cx="60" cy="70" rx="6" ry="4.5" fill="#1e293b"/>
+          <path d="M53,77 Q60,84 67,77" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
+          <polygon points="44,92 76,92 60,104" fill="#10b981"/>
+        </svg>
+      `;
+        }
+
+        function openModal(id) {
+            document.getElementById(id).classList.remove("hidden");
+        }
+        function closeModal(id) {
+            document.getElementById(id).classList.add("hidden");
+        }
+
+        /* ===== الحفظ المحلي والسحابي ===== */
+        function saveLocal() {
+            try {
+                localStorage.setItem(getLocalKey(), JSON.stringify({ state, customName }));
+            } catch { }
+        }
+
+        function loadLocal() {
+            try {
+                const raw = localStorage.getItem(getLocalKey());
+                if (!raw) return null;
+                return JSON.parse(raw);
+            } catch {
+                return null;
+            }
+        }
+
+        async function saveCloudNow() {
+            saveLocal();
+            if (!fbUser) return;
+            try {
+                const ref = doc(fbDb, "students", fbUser.uid);
+                await setDoc(ref, {
+                    name: getDisplayName(),
+                    customName: customName.trim() || null,
+                    email: fbUser.email || "",
+                    photo: fbUser.photoURL || "",
+                    schoolProgress: state,
+                    updatedAt: serverTimestamp()
+                }, { merge: true });
+            } catch (err) {
+                console.error("Cloud save error:", err);
+            }
+        }
+
+        function scheduleSave() {
+            saveLocal();
+            if (!fbUser) return;
+            clearTimeout(saveTimer);
+            saveTimer = setTimeout(saveCloudNow, 800);
+        }
+
+        async function loadCloudProgress(user) {
+            const localBackup = loadLocal();
+            try {
+                const ref = doc(fbDb, "students", user.uid);
+                const snap = await getDoc(ref);
+                if (snap.exists()) {
+                    const data = snap.data();
+                    if (data.customName) customName = data.customName;
+                    if (data.schoolProgress) {
+                        state = { ...createDefaultState(), ...data.schoolProgress };
+                        saveLocal();
+                        return;
+                    }
+                }
+            } catch (err) {
+                console.error("Cloud load error:", err);
+            }
+
+            if (localBackup && localBackup.state) {
+                state = { ...createDefaultState(), ...localBackup.state };
+                if (localBackup.customName) customName = localBackup.customName;
+            } else {
+                state = createDefaultState();
+            }
+            await saveCloudNow();
+        }
+
+        /* ===== تحميل ملفات المنهج JSON ===== */
+        async function loadCurriculum() {
+            try {
+                const res = await fetch("./data/subjects.json", { cache: "no-cache" });
+                if (res.ok) subjectsCatalog = await res.json();
+            } catch {
+                subjectsCatalog = FALLBACK_SUBJECTS;
+            }
+
+            const gradeObj =
+                subjectsCatalog.grades.find((g) => g.id === state.selectedGrade) ||
+                subjectsCatalog.grades[0];
+            const subjObj =
+                gradeObj.subjects.find((s) => s.id === state.selectedSubject) ||
+                gradeObj.subjects[0];
+
+            state.selectedGrade = gradeObj.id;
+            state.selectedSubject = subjObj.id;
+
+            try {
+                const resSub = await fetch(subjObj.file, { cache: "no-cache" });
+                if (resSub.ok) {
+                    currentCurriculum = await resSub.json();
+                } else {
+                    currentCurriculum = FALLBACK_G3_SCIENCE;
+                }
+            } catch {
+                currentCurriculum = FALLBACK_G3_SCIENCE;
+            }
+
+            if (activeUnitIndex >= currentCurriculum.units.length) {
+                activeUnitIndex = 0;
+            }
+            renderApp();
+        }
+
+        /* ===== رسم الواجهة ===== */
+        function renderAvatar(el) {
+            if (fbUser && fbUser.photoURL) {
+                el.innerHTML = `<img src="${escapeHtml(fbUser.photoURL)}" referrerpolicy="no-referrer" alt="avatar" />`;
+            } else if (fbUser) {
+                el.textContent = getDisplayName().charAt(0).toUpperCase();
+            } else {
+                el.textContent = "🦊";
+            }
+        }
+
+        function renderApp() {
+            // الشريط العلوي
+            document.getElementById("btn-subject-picker").textContent =
+                `${currentCurriculum.icon || "📚"} ${currentCurriculum.subject} • ${currentCurriculum.grade}`;
+            document.getElementById("top-streak").textContent = state.streak;
+            document.getElementById("top-gems").textContent = state.gems;
+            document.getElementById("top-hearts").textContent = state.hearts;
+            document.getElementById("btn-sound").textContent = state.soundOn ? "🔊" : "🔇";
+            renderAvatar(document.getElementById("btn-profile"));
+
+            // بطاقة فوكسي
+            document.getElementById("hero-foxy-art").innerHTML = foxySVG(state.equippedOutfit);
+            const firstName = getDisplayName().split(" ")[0];
+            document.getElementById("hero-greeting").textContent =
+                `أهلاً ${firstName}! أنا فوكسي رفيقك في ${currentCurriculum.subject} 🦊`;
+
+            const allLessons = currentCurriculum.units.flatMap((u) => u.lessons);
+            const doneCount = allLessons.filter((l) => state.completedLessons.includes(l.id)).length;
+            const pct = allLessons.length ? Math.round((doneCount / allLessons.length) * 100) : 0;
+            document.getElementById("hero-progress-text").textContent =
+                `أكملت ${doneCount} من ${allLessons.length} مراحل (${pct}%) — هيا نكمل المغامرة!`;
+            document.getElementById("hero-progress-fill").style.width = pct + "%";
+
+            // تبويبات الوحدات
+            const tabsEl = document.getElementById("unit-tabs");
+            tabsEl.innerHTML = "";
+            currentCurriculum.units.forEach((u, idx) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "unit-tab" + (idx === activeUnitIndex ? " active" : "");
+                btn.textContent = `الوحدة ${idx + 1}`;
+                btn.onclick = () => {
+                    SFX.click();
+                    activeUnitIndex = idx;
+                    renderApp();
+                };
+                tabsEl.appendChild(btn);
+            });
+
+            // بطاقة الوحدة الحالية
+            const unit = currentCurriculum.units[activeUnitIndex];
+            const banner = document.getElementById("unit-banner");
+            banner.style.background = `linear-gradient(135deg, ${unit.color || "#f59e0b"}, #ea580c)`;
+            document.getElementById("unit-title").textContent = unit.title;
+            document.getElementById("unit-desc").textContent = unit.description || "";
+
+            // مسار المراحل
+            const pathEl = document.getElementById("lesson-path");
+            pathEl.innerHTML = "";
+            const shifts = ["", "shift-right", "", "shift-left"];
+
+            unit.lessons.forEach((lesson, idx) => {
+                const isDone = state.completedLessons.includes(lesson.id);
+                const prevDone = idx === 0 || state.completedLessons.includes(unit.lessons[idx - 1].id);
+                const isUnlocked = isDone || prevDone;
+                const isCurrent = isUnlocked && !isDone;
+
+                const wrap = document.createElement("div");
+                wrap.className = `lesson-node-wrap ${shifts[idx % shifts.length]}`;
+
+                if (isCurrent) {
+                    const tag = document.createElement("div");
+                    tag.className = "start-tag";
+                    tag.textContent = `ابدأ ${idx + 1}/${unit.lessons.length}`;
+                    wrap.appendChild(tag);
+                }
+
+                const circle = document.createElement("button");
+                circle.type = "button";
+                circle.className = "lesson-circle" + (isDone ? " completed" : !isUnlocked ? " locked" : "");
+                circle.textContent = isDone ? "⭐" : isUnlocked ? (lesson.icon || "🎯") : "🔒";
+                circle.onclick = () => {
+                    if (!isUnlocked) {
+                        SFX.wrong();
+                        return;
+                    }
+                    startLesson(lesson);
+                };
+
+                const title = document.createElement("div");
+                title.className = "lesson-title";
+                title.textContent = lesson.title;
+
+                const reward = document.createElement("div");
+                reward.className = "lesson-reward";
+                reward.textContent = isDone ? "✅ مكتملة" : `💎 +${lesson.gemsReward || 10} جواهر`;
+
+                wrap.appendChild(circle);
+                wrap.appendChild(title);
+                wrap.appendChild(reward);
+                pathEl.appendChild(wrap);
+            });
+        }
+
+        /* ===== محرك الأسئلة ===== */
+        function prepareQuestion(q) {
+            const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
+            if (q.type !== "tf") {
+                for (let i = indexed.length - 1; i > 0; i--) {
+                    const j = Math.floor(Math.random() * (i + 1));
+                    [indexed[i], indexed[j]] = [indexed[j], indexed[i]];
+                }
+            }
+            return {
+                prompt: q.prompt,
+                explanation: q.explanation || "",
+                options: indexed
+            };
+        }
+
+        function startLesson(lesson) {
+            if (state.hearts <= 0) {
+                SFX.wrong();
+                openHeartsModal("نفدت أرواحك! استعد الأرواح لإكمال الدرس");
+                return;
+            }
+            SFX.click();
+            quiz = {
+                lesson,
+                questions: lesson.questions.map(prepareQuestion),
+                index: 0,
+                answered: false
+            };
+            document.getElementById("quiz-screen").classList.remove("hidden");
+            renderQuizQuestion();
+        }
+
+        function renderQuizQuestion() {
+            const q = quiz.questions[quiz.index];
+            quiz.answered = false;
+
+            const pct = Math.round((quiz.index / quiz.questions.length) * 100);
+            document.getElementById("quiz-progress-fill").style.width = pct + "%";
+            document.getElementById("quiz-hearts").textContent = state.hearts;
+            document.getElementById("quiz-q-counter").textContent =
+                `سؤال ${quiz.index + 1} من ${quiz.questions.length}`;
+            document.getElementById("quiz-q-text").textContent = q.prompt;
+
+            const optsEl = document.getElementById("quiz-options");
+            optsEl.innerHTML = "";
+            q.options.forEach((opt, i) => {
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "option-btn";
+                btn.innerHTML = `<span>${escapeHtml(opt.text)}</span>`;
+                btn.onclick = () => handleAnswer(i, btn);
+                optsEl.appendChild(btn);
+            });
+
+            const footer = document.getElementById("quiz-footer");
+            footer.className = "quiz-footer hidden";
+        }
+
+        function handleAnswer(chosenIdx, chosenBtn) {
+            if (quiz.answered) return;
+            quiz.answered = true;
+
+            const q = quiz.questions[quiz.index];
+            const chosen = q.options[chosenIdx];
+            const allBtns = document.querySelectorAll("#quiz-options .option-btn");
+            allBtns.forEach((b, idx) => {
+                b.disabled = true;
+                if (q.options[idx].isCorrect) b.classList.add("correct");
+            });
+
+            const footer = document.getElementById("quiz-footer");
+            const fbTitle = document.getElementById("quiz-fb-title");
+            const fbDesc = document.getElementById("quiz-fb-desc");
+            const nextBtn = document.getElementById("btn-quiz-next");
+
+            if (chosen.isCorrect) {
+                SFX.correct();
+                footer.className = "quiz-footer correct-bg";
+                fbTitle.style.color = "#166534";
+                fbTitle.textContent = "🎉 إجابة رائعة!";
+                fbDesc.style.color = "#15803d";
+                fbDesc.textContent = q.explanation || "أحسنت يا بطل!";
+                nextBtn.className = "btn-primary green";
+                nextBtn.textContent = quiz.index + 1 === quiz.questions.length ? "إنهاء المرحلة 🏆" : "السؤال التالي ←";
+            } else {
+                SFX.wrong();
+                chosenBtn.classList.add("wrong");
+                state.hearts = Math.max(0, state.hearts - 1);
+                document.getElementById("quiz-hearts").textContent = state.hearts;
+                scheduleSave();
+
+                footer.className = "quiz-footer wrong-bg";
+                fbTitle.style.color = "#991b1b";
+                fbTitle.textContent = "🦊 لا بأس، تعلّمْنا معلومة جديدة!";
+                fbDesc.style.color = "#b91c1c";
+                fbDesc.textContent = q.explanation || "تفقّد الإجابة الصحيحة المظلّلة بالأخضر.";
+                nextBtn.className = "btn-primary red";
+                nextBtn.textContent = state.hearts === 0 ? "استرداد الأرواح ❤️" : "فهمت، متابعة";
+            }
+        }
+
+        function finishLesson() {
+            document.getElementById("quiz-screen").classList.add("hidden");
+            const lesson = quiz.lesson;
+            const alreadyDone = state.completedLessons.includes(lesson.id);
+            const reward = alreadyDone ? 3 : (lesson.gemsReward || 10);
+
+            if (!alreadyDone) state.completedLessons.push(lesson.id);
+            state.gems += reward;
+
+            const today = new Date().toISOString().slice(0, 10);
+            if (state.lastActiveDate !== today) {
+                state.streak += 1;
+                state.lastActiveDate = today;
+            }
+
+            SFX.win();
+            scheduleSave();
+            renderApp();
+
+            document.getElementById("complete-lesson-title").textContent = `أتممت درس: ${lesson.title}`;
+            document.getElementById("complete-reward-text").textContent =
+                `حصلت على 💎 +${reward} جواهر جديدة!`;
+            openModal("modal-complete");
+        }
+
+        /* ===== نافذة الأرواح ونقطة ربط AdMob المستقبلية ===== */
+        function openHeartsModal(titleText) {
+            document.getElementById("hearts-modal-title").textContent =
+                titleText || `لديك حالياً ${state.hearts} من 5 أرواح`;
+            openModal("modal-hearts");
+        }
+
+        // جاهز للربط المباشر مع @capacitor-community/admob في مرحلة تطبيق الأندرويد
+        window.FoxyAds = {
+            async showRewardedHeartAd() {
+                // مستقبلاً داخل تطبيق الأندرويد سيتم تشغيل AdMob Rewarded Video هنا
+                return true;
+            }
+        };
+
+        /* ===== نافذة الحساب الشخصي ===== */
+        function renderProfileModal() {
+            renderAvatar(document.getElementById("prof-avatar"));
+            document.getElementById("prof-name").textContent = getDisplayName();
+            document.getElementById("prof-email").textContent =
+                fbUser ? (fbUser.email || "حساب Google مرتبط") : "جلسة ضيف بدون حساب Google";
+            document.getElementById("prof-lessons").textContent = state.completedLessons.length;
+            document.getElementById("prof-gems").textContent = state.gems;
+            document.getElementById("prof-streak").textContent = state.streak;
+
+            document.getElementById("btn-prof-google").textContent =
+                fbUser ? "🔄 تبديل حساب Google" : "تسجيل الدخول بحساب Google لحفظ التقدم";
+            document.getElementById("name-editor-box").classList.add("hidden");
+        }
+
+        /* ===== متجر ملابس فوكسي ===== */
+        function renderShopModal() {
+            document.getElementById("shop-gems").textContent = state.gems;
+            const grid = document.getElementById("shop-grid");
+            grid.innerHTML = "";
+
+            OUTFITS.forEach((item) => {
+                const owned = state.ownedOutfits.includes(item.id);
+                const equipped = state.equippedOutfit === item.id;
+
+                const card = document.createElement("div");
+                card.className = "shop-item" + (equipped ? " equipped" : "");
+                card.innerHTML = `
+          <div class="shop-item-icon">${item.icon}</div>
+          <div class="shop-item-name">${escapeHtml(item.name)}</div>
+        `;
+
+                const btn = document.createElement("button");
+                btn.type = "button";
+                if (equipped) {
+                    btn.className = "shop-item-btn active";
+                    btn.textContent = "✅ يرتديه الآن";
+                } else if (owned) {
+                    btn.className = "shop-item-btn equip";
+                    btn.textContent = "ارتداء";
+                    btn.onclick = () => {
+                        SFX.click();
+                        state.equippedOutfit = item.id;
+                        scheduleSave();
+                        renderShopModal();
+                        renderApp();
+                    };
+                } else {
+                    btn.className = "shop-item-btn";
+                    btn.textContent = `شراء 💎 ${item.price}`;
+                    btn.onclick = () => {
+                        if (state.gems < item.price) {
+                            SFX.wrong();
+                            alert("تحتاج المزيد من الجواهر! أكمل مرحلة جديدة لتجمع الجواهر 💎");
+                            return;
+                        }
+                        SFX.win();
+                        state.gems -= item.price;
+                        state.ownedOutfits.push(item.id);
+                        state.equippedOutfit = item.id;
+                        scheduleSave();
+                        renderShopModal();
+                        renderApp();
+                    };
+                }
+
+                card.appendChild(btn);
+                grid.appendChild(card);
+            });
+        }
+
+        /* ===== نافذة اختيار الصف والمادة ===== */
+        function renderSubjectsModal() {
+            const body = document.getElementById("subjects-list-body");
+            body.innerHTML = "";
+            subjectsCatalog.grades.forEach((grade) => {
+                const h = document.createElement("h4");
+                h.style.cssText = "margin: 6px 0 10px; font-size: 15px; color: #ea580c;";
+                h.textContent = grade.title;
+                body.appendChild(h);
+
+                grade.subjects.forEach((subj) => {
+                    const isSelected =
+                        state.selectedGrade === grade.id && state.selectedSubject === subj.id;
+                    const btn = document.createElement("button");
+                    btn.type = "button";
+                    btn.className = "subject-option-btn" + (isSelected ? " selected" : "");
+                    btn.innerHTML = `
+            <span>${subj.icon} ${escapeHtml(subj.title)}</span>
+            <span>${isSelected ? "✅ المختارة" : "فتح ←"}</span>
+          `;
+                    btn.onclick = async () => {
+                        SFX.click();
+                        state.selectedGrade = grade.id;
+                        state.selectedSubject = subj.id;
+                        activeUnitIndex = 0;
+                        scheduleSave();
+                        closeModal("modal-subjects");
+                        await loadCurriculum();
+                    };
+                    body.appendChild(btn);
+                });
+            });
+        }
+
+        /* ===== المصادقة (Google & Guest) ===== */
+        async function loginGoogle(forceSelect = false) {
+            const txtEl = document.getElementById("btn-auth-google-text");
+            if (txtEl) txtEl.textContent = "⏳ جاري تسجيل الدخول...";
+            try {
+                if (forceSelect) {
+                    await saveCloudNow();
+                    googleProvider.setCustomParameters({ prompt: "select_account" });
+                } else {
+                    googleProvider.setCustomParameters({});
+                }
+                await signInWithPopup(fbAuth, googleProvider);
+            } catch (err) {
+                if (err.code !== "auth/popup-closed-by-user") {
+                    alert("تعذر تسجيل الدخول: " + err.message);
+                }
+            } finally {
+                if (txtEl) txtEl.textContent = "تسجيل الدخول بحساب Google";
+            }
+        }
+
+        async function handleLogout() {
+            await saveCloudNow();
+            isGuestMode = false;
+            customName = "";
+            if (fbUser) await signOut(fbAuth);
+            closeModal("modal-profile");
+            document.getElementById("app-shell").classList.add("hidden");
+            document.getElementById("auth-screen").classList.remove("hidden");
+        }
+
+        /* ===== ربط الأحداث ===== */
+        document.getElementById("auth-foxy-art").innerHTML = foxySVG("default");
+
+        document.getElementById("btn-auth-google").onclick = () => loginGoogle(false);
+        document.getElementById("btn-auth-guest").onclick = async () => {
+            SFX.click();
+            isGuestMode = true;
+            const saved = loadLocal();
+            if (saved && saved.state) {
+                state = { ...createDefaultState(), ...saved.state };
+                customName = saved.customName || "";
+            } else {
+                state = createDefaultState();
+            }
+            document.getElementById("auth-screen").classList.add("hidden");
+            document.getElementById("app-shell").classList.remove("hidden");
+            await loadCurriculum();
+        };
+
+        document.getElementById("btn-sound").onclick = () => {
+            state.soundOn = !state.soundOn;
+            SFX.click();
+            scheduleSave();
+            renderApp();
+        };
+
+        document.getElementById("btn-profile").onclick = () => {
+            SFX.click();
+            renderProfileModal();
+            openModal("modal-profile");
+        };
+
+        document.getElementById("btn-edit-name").onclick = () => {
+            SFX.click();
+            const input = document.getElementById("input-custom-name");
+            input.value = getDisplayName();
+            document.getElementById("name-editor-box").classList.remove("hidden");
+            input.focus();
+        };
+
+        document.getElementById("btn-cancel-name").onclick = () => {
+            document.getElementById("name-editor-box").classList.add("hidden");
+        };
+
+        document.getElementById("btn-save-name").onclick = async () => {
+            const val = document.getElementById("input-custom-name").value.trim().slice(0, 30);
+            if (!val) return;
+            customName = val;
+            if (fbUser) {
+                await updateProfile(fbUser, { displayName: val }).catch(() => { });
+            }
+            await saveCloudNow();
+            renderProfileModal();
+            renderApp();
+        };
+
+        document.getElementById("btn-prof-google").onclick = () => {
+            closeModal("modal-profile");
+            loginGoogle(Boolean(fbUser));
+        };
+
+        document.getElementById("btn-prof-logout").onclick = handleLogout;
+
+        document.getElementById("btn-quick-guide").onclick = () => {
+            SFX.click();
+            const unit = currentCurriculum.units[activeUnitIndex];
+            const list = document.getElementById("guide-list");
+            list.innerHTML = (unit.quickGuide || ["راجع المفاهيم الأساسية قبل البدء!"])
+                .map((tip) => `<li>💡 ${escapeHtml(tip)}</li>`)
+                .join("");
+            openModal("modal-guide");
+        };
+
+        document.getElementById("btn-open-shop").onclick = () => {
+            SFX.click();
+            renderShopModal();
+            openModal("modal-shop");
+        };
+
+        document.getElementById("btn-subject-picker").onclick = () => {
+            SFX.click();
+            renderSubjectsModal();
+            openModal("modal-subjects");
+        };
+
+        document.getElementById("btn-hearts").onclick = () => {
+            SFX.click();
+            if (state.hearts >= 5) {
+                alert("أرواحك ممتلئة بالكامل (5/5) ❤️ انطلق لحل الدروس!");
+                return;
+            }
+            openHeartsModal();
+        };
+
+        document.getElementById("btn-refill-gems").onclick = () => {
+            if (state.gems < 15) {
+                SFX.wrong();
+                alert("رصيدك أقل من 15 جوهرة! استخدم زر الاسترداد المجاني بالأسفل ❤️");
+                return;
+            }
+            SFX.win();
+            state.gems -= 15;
+            state.hearts = 5;
+            scheduleSave();
+            renderApp();
+            closeModal("modal-hearts");
+        };
+
+        document.getElementById("btn-refill-ad").onclick = async () => {
+            const rewarded = await window.FoxyAds.showRewardedHeartAd();
+            if (rewarded) {
+                SFX.win();
+                state.hearts = Math.min(5, state.hearts + 2);
+                scheduleSave();
+                renderApp();
+                document.getElementById("quiz-hearts").textContent = state.hearts;
+                closeModal("modal-hearts");
+            }
+        };
+
+        document.getElementById("btn-quiz-close").onclick = () => {
+            SFX.click();
+            document.getElementById("quiz-screen").classList.add("hidden");
+            renderApp();
+        };
+
+        document.getElementById("btn-quiz-next").onclick = () => {
+            if (state.hearts <= 0) {
+                openHeartsModal("نفدت أرواحك! استعد الأرواح لتكمل السؤال التالي");
+                return;
+            }
+            if (quiz.index + 1 >= quiz.questions.length) {
+                finishLesson();
+            } else {
+                quiz.index += 1;
+                renderQuizQuestion();
+            }
+        };
+
+        document.getElementById("btn-complete-ok").onclick = () => closeModal("modal-complete");
+
+        document.querySelectorAll("[data-close]").forEach((btn) => {
+            btn.onclick = () => closeModal(btn.getAttribute("data-close"));
+        });
+
+        /* ===== مراقبة حالة دخول Firebase ===== */
+        onAuthStateChanged(fbAuth, async (user) => {
+            fbUser = user;
+            if (user) {
+                isGuestMode = false;
+                await loadCloudProgress(user);
+                document.getElementById("auth-screen").classList.add("hidden");
+                document.getElementById("app-shell").classList.remove("hidden");
+                await loadCurriculum();
+            } else if (!isGuestMode) {
+                document.getElementById("app-shell").classList.add("hidden");
+                document.getElementById("auth-screen").classList.remove("hidden");
+            }
+        });
+    </script>
+</body>
+
+</html>
