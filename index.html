@@ -19,6 +19,8 @@
             --green-dark: #16a34a;
             --red: #ef4444;
             --blue: #0ea5e9;
+            --purple: #7c3aed;
+            --purple-dark: #6d28d9;
             --text: #1e293b;
             --muted: #64748b;
             --border: #fed7aa;
@@ -220,6 +222,12 @@
             border-color: #fecdd3;
         }
 
+        .pill-exam {
+            background: #f5f3ff;
+            color: #6d28d9;
+            border-color: #ddd6fe;
+        }
+
         .icon-btn {
             width: 36px;
             height: 36px;
@@ -321,6 +329,64 @@
             font-weight: 800;
         }
 
+        /* ===== بطاقة الامتحان الشامل ===== */
+        .exam-banner-card {
+            background: linear-gradient(135deg, #4c1d95 0%, #7c3aed 65%, #9333ea 100%);
+            color: #ffffff;
+            border-radius: 24px;
+            padding: 16px 18px;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            box-shadow: 0 10px 26px rgba(124, 58, 237, 0.25);
+        }
+
+        .exam-banner-info {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .exam-banner-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.18);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            padding: 3px 10px;
+            border-radius: 999px;
+            font-size: 11px;
+            font-weight: 800;
+            margin-bottom: 6px;
+        }
+
+        .exam-banner-title {
+            margin: 0 0 3px;
+            font-size: 17px;
+            font-weight: 900;
+            line-height: 1.35;
+        }
+
+        .exam-banner-sub {
+            margin: 0;
+            font-size: 12.5px;
+            font-weight: 600;
+            opacity: 0.92;
+        }
+
+        .exam-start-btn {
+            flex-shrink: 0;
+            background: #facc15;
+            color: #422006;
+            border-bottom: 4px solid #ca8a04;
+            border-radius: 16px;
+            padding: 10px 14px;
+            font-size: 13px;
+            font-weight: 900;
+            white-space: nowrap;
+        }
+
         /* ===== تبويبات الوحدات ===== */
         .unit-tabs {
             display: flex;
@@ -392,7 +458,7 @@
             display: flex;
             flex-direction: column;
             align-items: center;
-            gap: 26px;
+            gap: 24px;
             padding: 6px 0 30px;
         }
 
@@ -401,7 +467,7 @@
             flex-direction: column;
             align-items: center;
             position: relative;
-            width: 240px;
+            width: 260px;
         }
 
         .lesson-node-wrap.shift-right {
@@ -467,10 +533,11 @@
 
         .lesson-title {
             margin-top: 12px;
-            font-size: 15px;
+            font-size: 14.5px;
             font-weight: 800;
             color: #0f172a;
             text-align: center;
+            line-height: 1.45;
         }
 
         .lesson-reward {
@@ -495,7 +562,7 @@
 
         .modal-box {
             width: 100%;
-            max-width: 440px;
+            max-width: 460px;
             max-height: 90vh;
             overflow-y: auto;
             background: #fff;
@@ -723,7 +790,7 @@
             color: #e11d48;
         }
 
-        /* ===== شاشة الاختبار ===== */
+        /* ===== شاشة الاختبار والامتحان ===== */
         #quiz-screen {
             position: fixed;
             inset: 0;
@@ -756,6 +823,10 @@
             background: linear-gradient(90deg, #f97316, #22c55e);
             border-radius: 999px;
             transition: width 0.3s ease;
+        }
+
+        .quiz-progress-fill.exam-mode {
+            background: linear-gradient(90deg, #7c3aed, #a855f7);
         }
 
         .quiz-body {
@@ -922,6 +993,68 @@
             border-bottom-color: #b91c1c;
         }
 
+        .btn-primary.purple {
+            background: var(--purple);
+            border-bottom-color: var(--purple-dark);
+        }
+
+        /* ===== نتائج الامتحان الشامل ===== */
+        .exam-score-circle {
+            width: 112px;
+            height: 112px;
+            margin: 0 auto 12px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f5f3ff, #ede9fe);
+            border: 4px solid #7c3aed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .exam-score-big {
+            font-size: 28px;
+            font-weight: 900;
+            color: #5b21b6;
+            line-height: 1.1;
+        }
+
+        .exam-score-pct {
+            font-size: 13px;
+            font-weight: 800;
+            color: #7c3aed;
+        }
+
+        .mistakes-box {
+            text-align: right;
+            margin: 14px 0 18px;
+            max-height: 220px;
+            overflow-y: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .mistake-item {
+            background: #fff1f2;
+            border: 1.5px solid #fecdd3;
+            border-radius: 14px;
+            padding: 10px 12px;
+            font-size: 13px;
+            line-height: 1.55;
+        }
+
+        .mistake-q {
+            font-weight: 800;
+            color: #881337;
+            margin-bottom: 4px;
+        }
+
+        .mistake-ans {
+            font-weight: 700;
+            color: #166534;
+        }
+
         /* ===== المتجر والدليل واختيار المادة ===== */
         .guide-list {
             list-style: none;
@@ -1028,7 +1161,7 @@
             justify-content: center;
         }
 
-        @media (max-width: 440px) {
+        @media (max-width: 480px) {
             .subject-pill {
                 font-size: 12px;
                 padding: 5px 8px;
@@ -1047,6 +1180,17 @@
             .quiz-q-text {
                 font-size: 18px;
             }
+
+            .exam-banner-card {
+                flex-direction: column;
+                align-items: stretch;
+                text-align: right;
+            }
+
+            .exam-start-btn {
+                width: 100%;
+                text-align: center;
+            }
         }
     </style>
 </head>
@@ -1059,7 +1203,8 @@
             <div class="foxy-svg-wrap" style="margin: 0 auto; width: 104px; height: 104px;" id="auth-foxy-art"></div>
             <div class="auth-badge">🦊 فوكسي — المنهاج الإماراتي</div>
             <h1 class="auth-title">أهلاً بك يا بطل!</h1>
-            <p class="auth-sub">سجّل دخولك بحساب Google ليحفظ لك فوكسي مراحلك وجواهرك وملابسك في كل موادك الدراسية.</p>
+            <p class="auth-sub">سجّل دخولك بحساب Google ليحفظ لك فوكسي مراحلك وجواهرك ودرجات الامتحانات في كل موادك
+                الدراسية.</p>
 
             <button id="btn-auth-google" class="btn-google" type="button">
                 <svg width="20" height="20" viewBox="0 0 24 24">
@@ -1105,6 +1250,16 @@
             </div>
         </section>
 
+        <!-- بطاقة الامتحان الشامل للمادة -->
+        <section id="exam-banner-card" class="exam-banner-card hidden">
+            <div class="exam-banner-info">
+                <div class="exam-banner-badge" id="exam-best-badge">🏆 اختبار شامل • 20 سؤالاً</div>
+                <h2 class="exam-banner-title" id="exam-banner-title">الامتحان الشامل لمادة العلوم</h2>
+                <p class="exam-banner-sub" id="exam-banner-sub">20 سؤالاً تغطي جميع وحدات الفصل والأسئلة الوزارية</p>
+            </div>
+            <button id="btn-start-exam" class="exam-start-btn" type="button">📝 ابدأ الامتحان</button>
+        </section>
+
         <div id="unit-tabs" class="unit-tabs"></div>
 
         <section id="unit-banner" class="unit-banner">
@@ -1116,20 +1271,21 @@
         <main id="lesson-path" class="lesson-path"></main>
     </div>
 
-    <!-- ===== 3. شاشة حل الأسئلة ===== -->
+    <!-- ===== 3. شاشة حل الأسئلة والامتحان ===== -->
     <div id="quiz-screen" class="hidden">
         <div class="quiz-top">
             <button id="btn-quiz-close" class="icon-btn" type="button" title="خروج">✕</button>
             <div class="quiz-progress-bar">
                 <div id="quiz-progress-fill" class="quiz-progress-fill" style="width: 0%"></div>
             </div>
-            <div class="stat-pill pill-hearts">❤️ <span id="quiz-hearts">5</span></div>
+            <div class="stat-pill pill-hearts" id="quiz-hearts-pill">❤️ <span id="quiz-hearts">5</span></div>
+            <div class="stat-pill pill-exam hidden" id="quiz-exam-pill">📝 <span id="quiz-exam-score">0/20</span></div>
         </div>
 
         <div class="quiz-body" id="quiz-body">
             <div class="quiz-question-card" id="quiz-question-card">
                 <div class="quiz-badges-row">
-                    <span class="quiz-q-badge" id="quiz-q-counter">سؤال 1 من 5</span>
+                    <span class="quiz-q-badge" id="quiz-q-counter">سؤال 1 من 7</span>
                     <span class="quiz-ministerial-badge hidden" id="quiz-ministerial-badge">🏛️ سؤال وزاري</span>
                 </div>
                 <p class="quiz-q-text" id="quiz-q-text"></p>
@@ -1276,6 +1432,39 @@
         </div>
     </div>
 
+    <!-- ===== 10. نافذة نتيجة الامتحان الشامل ===== -->
+    <div id="modal-exam-result" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-header" style="background: linear-gradient(135deg, #5b21b6, #7c3aed);">
+                <h3>🏆 نتيجة الامتحان الشامل</h3>
+                <button class="modal-close" data-close="modal-exam-result" type="button">✕</button>
+            </div>
+            <div class="modal-body" style="text-align: center;">
+                <div class="exam-score-circle">
+                    <div class="exam-score-big" id="exam-res-score">0/20</div>
+                    <div class="exam-score-pct" id="exam-res-pct">0%</div>
+                </div>
+                <h3 id="exam-res-grade" style="margin: 0 0 6px; font-size: 20px; font-weight: 900; color: #0f172a;">
+                </h3>
+                <p id="exam-res-reward" style="margin: 0 0 12px; font-size: 14px; font-weight: 800; color: #0284c7;">
+                </p>
+
+                <div id="exam-mistakes-wrap" class="hidden">
+                    <div
+                        style="text-align: right; font-size: 13px; font-weight: 900; color: #991b1b; margin-bottom: 6px;">
+                        📌 مراجعة الأسئلة التي أخطأت فيها:
+                    </div>
+                    <div id="exam-mistakes-list" class="mistakes-box"></div>
+                </div>
+
+                <button id="btn-exam-retry" class="btn-primary purple" style="margin-bottom: 10px;" type="button">🔄
+                    إعادة الامتحان الشامل</button>
+                <button id="btn-exam-close" class="btn-outline-full" style="margin-bottom: 0;" type="button">العودة
+                    لمسار الدروس 🚀</button>
+            </div>
+        </div>
+    </div>
+
     <!-- ===== محرك فوكسي + Firebase ===== -->
     <script type="module">
         import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
@@ -1340,9 +1529,9 @@
                     lessons: [
                         {
                             id: "g3_sci_u1_l1",
-                            title: "الحركة والموقع",
+                            title: "الدرس 1 (المرحلة 1): الحركة والموقع",
                             icon: "🏃",
-                            gemsReward: 10,
+                            gemsReward: 15,
                             questions: [
                                 { type: "mcq", prompt: "ما الذي يصف تغيّر موقع الجسم من مكان إلى آخر؟", options: ["الحركة 🏃", "اللون 🎨", "الرائحة 🌸", "الصوت 🔊"], answer: 0, explanation: "ممتاز! عندما ينتقل الجسم من مكان لآخر نسمّي ذلك (الحركة)." },
                                 { type: "tf", prompt: "تتحرّك السيارة الأسرع مسافة أطول في نفس الوقت.", options: ["صح ✅", "خطأ ❌"], answer: 0, explanation: "صحيح! السرعة تعني قطع مسافة أكبر في وقت أقل." }
@@ -1369,6 +1558,7 @@
                 streak: 0,
                 lastActiveDate: "",
                 completedLessons: [],
+                examScores: {},
                 ownedOutfits: ["default"],
                 equippedOutfit: "default",
                 selectedGrade: "g3",
@@ -1387,12 +1577,15 @@
         let saveTimer = null;
 
         let quiz = {
+            isExam: false,
             lesson: null,
+            exam: null,
             questions: [],
             index: 0,
             answered: false,
             totalOriginal: 0,
-            correctCount: 0
+            correctCount: 0,
+            mistakes: []
         };
 
         let audioCtx = null;
@@ -1564,6 +1757,7 @@
                     if (data.customName) customName = data.customName;
                     if (data.schoolProgress) {
                         state = { ...createDefaultState(), ...data.schoolProgress };
+                        if (!state.examScores) state.examScores = {};
                         saveLocal();
                         return;
                     }
@@ -1574,6 +1768,7 @@
 
             if (localBackup && localBackup.state) {
                 state = { ...createDefaultState(), ...localBackup.state };
+                if (!state.examScores) state.examScores = {};
                 if (localBackup.customName) customName = localBackup.customName;
             } else {
                 state = createDefaultState();
@@ -1650,6 +1845,30 @@
                 `أكملت ${doneCount} من ${allLessons.length} مراحل (${pct}%) — هيا نكمل المغامرة!`;
             document.getElementById("hero-progress-fill").style.width = pct + "%";
 
+            // بطاقة الامتحان الشامل للمادة
+            const examCard = document.getElementById("exam-banner-card");
+            const exam = currentCurriculum.finalExam;
+            if (exam && Array.isArray(exam.questions) && exam.questions.length > 0) {
+                examCard.classList.remove("hidden");
+                const totalQ = exam.questions.length;
+                const best = state.examScores ? state.examScores[exam.id] : null;
+                document.getElementById("exam-banner-title").textContent = exam.title || "الامتحان الشامل للمادة";
+                document.getElementById("exam-banner-sub").textContent =
+                    exam.subtitle || `${totalQ} سؤالاً تغطي جميع وحدات المادة`;
+                if (typeof best === "number") {
+                    const bestPct = Math.round((best / totalQ) * 100);
+                    document.getElementById("exam-best-badge").textContent =
+                        `🏆 أفضل درجة: ${best}/${totalQ} (${bestPct}%)`;
+                    document.getElementById("btn-start-exam").textContent = "🔄 إعادة الامتحان";
+                } else {
+                    document.getElementById("exam-best-badge").textContent =
+                        `🏆 اختبار شامل • ${totalQ} سؤالاً`;
+                    document.getElementById("btn-start-exam").textContent = "📝 ابدأ الامتحان";
+                }
+            } else {
+                examCard.classList.add("hidden");
+            }
+
             const tabsEl = document.getElementById("unit-tabs");
             tabsEl.innerHTML = "";
             currentCurriculum.units.forEach((u, idx) => {
@@ -1709,7 +1928,9 @@
 
                 const reward = document.createElement("div");
                 reward.className = "lesson-reward";
-                reward.textContent = isDone ? "✅ مكتملة" : `💎 +${lesson.gemsReward || 10} جواهر`;
+                reward.textContent = isDone
+                    ? "✅ مكتملة"
+                    : `💎 +${lesson.gemsReward || 15} جواهر • ${lesson.questions.length} أسئلة`;
 
                 wrap.appendChild(circle);
                 wrap.appendChild(title);
@@ -1735,6 +1956,15 @@
             };
         }
 
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
         function startLesson(lesson) {
             if (state.hearts <= 0) {
                 SFX.wrong();
@@ -1743,13 +1973,43 @@
             }
             SFX.click();
             quiz = {
+                isExam: false,
                 lesson,
+                exam: null,
                 questions: lesson.questions.map((q) => prepareQuestion(q, false)),
                 index: 0,
                 answered: false,
                 totalOriginal: lesson.questions.length,
-                correctCount: 0
+                correctCount: 0,
+                mistakes: []
             };
+            document.getElementById("quiz-hearts-pill").classList.remove("hidden");
+            document.getElementById("quiz-exam-pill").classList.add("hidden");
+            document.getElementById("quiz-progress-fill").classList.remove("exam-mode");
+            document.getElementById("quiz-screen").classList.remove("hidden");
+            renderQuizQuestion();
+        }
+
+        function startFinalExam() {
+            const exam = currentCurriculum.finalExam;
+            if (!exam || !Array.isArray(exam.questions) || exam.questions.length === 0) return;
+            SFX.click();
+            const shuffled = shuffleArray(exam.questions).map((q) => prepareQuestion(q, false));
+            quiz = {
+                isExam: true,
+                lesson: null,
+                exam,
+                questions: shuffled,
+                index: 0,
+                answered: false,
+                totalOriginal: shuffled.length,
+                correctCount: 0,
+                mistakes: []
+            };
+            document.getElementById("quiz-hearts-pill").classList.add("hidden");
+            document.getElementById("quiz-exam-pill").classList.remove("hidden");
+            document.getElementById("quiz-exam-score").textContent = `0/${quiz.totalOriginal}`;
+            document.getElementById("quiz-progress-fill").classList.add("exam-mode");
             document.getElementById("quiz-screen").classList.remove("hidden");
             renderQuizQuestion();
         }
@@ -1758,12 +2018,22 @@
             const q = quiz.questions[quiz.index];
             quiz.answered = false;
 
-            const pct = Math.round((quiz.correctCount / quiz.totalOriginal) * 100);
+            const pct = quiz.isExam
+                ? Math.round((quiz.index / quiz.totalOriginal) * 100)
+                : Math.round((quiz.correctCount / quiz.totalOriginal) * 100);
             document.getElementById("quiz-progress-fill").style.width = pct + "%";
             document.getElementById("quiz-hearts").textContent = state.hearts;
+            if (quiz.isExam) {
+                document.getElementById("quiz-exam-score").textContent =
+                    `${quiz.correctCount}/${quiz.totalOriginal}`;
+            }
 
             const counterEl = document.getElementById("quiz-q-counter");
-            if (q.isRetry) {
+            if (quiz.isExam) {
+                counterEl.textContent = `📝 امتحان شامل • سؤال ${quiz.index + 1} من ${quiz.totalOriginal}`;
+                counterEl.style.background = "#f5f3ff";
+                counterEl.style.color = "#6d28d9";
+            } else if (q.isRetry) {
                 counterEl.textContent = "🔁 سؤال إعادة — ركّز هذه المرة!";
                 counterEl.style.background = "#fef3c7";
                 counterEl.style.color = "#b45309";
@@ -1809,6 +2079,7 @@
 
             const q = quiz.questions[quiz.index];
             const chosen = q.options[chosenIdx];
+            const correctOpt = q.options.find((o) => o.isCorrect);
             const allBtns = document.querySelectorAll("#quiz-options .option-btn");
             allBtns.forEach((b, idx) => {
                 b.disabled = true;
@@ -1823,33 +2094,63 @@
             if (chosen.isCorrect) {
                 SFX.correct();
                 quiz.correctCount += 1;
-                const pct = Math.round((quiz.correctCount / quiz.totalOriginal) * 100);
-                document.getElementById("quiz-progress-fill").style.width = pct + "%";
+
+                if (quiz.isExam) {
+                    document.getElementById("quiz-exam-score").textContent =
+                        `${quiz.correctCount}/${quiz.totalOriginal}`;
+                    const pct = Math.round(((quiz.index + 1) / quiz.totalOriginal) * 100);
+                    document.getElementById("quiz-progress-fill").style.width = pct + "%";
+                } else {
+                    const pct = Math.round((quiz.correctCount / quiz.totalOriginal) * 100);
+                    document.getElementById("quiz-progress-fill").style.width = pct + "%";
+                }
 
                 footer.className = "quiz-footer correct-bg";
                 fbTitle.style.color = "#166534";
-                fbTitle.textContent = q.isRetry ? "🌟 أحسنت! صحّحت خطأك السابق!" : "🎉 إجابة رائعة!";
+                fbTitle.textContent = q.isRetry ? "🌟 أحسنت! صحّحت خطأك السابق!" : "🎉 إجابة صحيحة!";
                 fbDesc.style.color = "#15803d";
                 fbDesc.textContent = q.explanation || "أحسنت يا بطل!";
-                nextBtn.className = "btn-primary green";
-                nextBtn.textContent = quiz.index + 1 === quiz.questions.length ? "إنهاء المرحلة 🏆" : "السؤال التالي ←";
+                nextBtn.className = quiz.isExam ? "btn-primary purple" : "btn-primary green";
+                nextBtn.textContent =
+                    quiz.index + 1 === quiz.questions.length
+                        ? (quiz.isExam ? "عرض نتيجة الامتحان 🏆" : "إنهاء المرحلة 🏆")
+                        : "السؤال التالي ←";
             } else {
                 SFX.wrong();
                 chosenBtn.classList.add("wrong");
-                state.hearts = Math.max(0, state.hearts - 1);
-                document.getElementById("quiz-hearts").textContent = state.hearts;
-                scheduleSave();
 
-                // إعادة السؤال تلقائياً في نهاية المرحلة بترتيب خيارات جديد
-                quiz.questions.push(prepareQuestion(q.raw, true));
+                if (quiz.isExam) {
+                    const pct = Math.round(((quiz.index + 1) / quiz.totalOriginal) * 100);
+                    document.getElementById("quiz-progress-fill").style.width = pct + "%";
+                    quiz.mistakes.push({
+                        prompt: String(q.prompt || "").replace(/^🏛️\s*سؤال وزاري:\s*/, ""),
+                        correctText: correctOpt ? correctOpt.text : ""
+                    });
 
-                footer.className = "quiz-footer wrong-bg";
-                fbTitle.style.color = "#991b1b";
-                fbTitle.textContent = "🦊 لا بأس! سنعيد هذا السؤال في نهاية المرحلة";
-                fbDesc.style.color = "#b91c1c";
-                fbDesc.textContent = q.explanation || "تفقّد الإجابة الصحيحة المظلّلة بالأخضر.";
-                nextBtn.className = "btn-primary red";
-                nextBtn.textContent = state.hearts === 0 ? "استرداد الأرواح ❤️" : "فهمت، متابعة";
+                    footer.className = "quiz-footer wrong-bg";
+                    fbTitle.style.color = "#991b1b";
+                    fbTitle.textContent = "🦊 إجابة غير صحيحة — راجع الإجابة الصحيحة بالأخضر";
+                    fbDesc.style.color = "#b91c1c";
+                    fbDesc.textContent = q.explanation || "";
+                    nextBtn.className = "btn-primary red";
+                    nextBtn.textContent =
+                        quiz.index + 1 === quiz.questions.length ? "عرض نتيجة الامتحان 🏆" : "السؤال التالي ←";
+                } else {
+                    state.hearts = Math.max(0, state.hearts - 1);
+                    document.getElementById("quiz-hearts").textContent = state.hearts;
+                    scheduleSave();
+
+                    // إعادة السؤال تلقائياً في نهاية المرحلة بترتيب خيارات جديد
+                    quiz.questions.push(prepareQuestion(q.raw, true));
+
+                    footer.className = "quiz-footer wrong-bg";
+                    fbTitle.style.color = "#991b1b";
+                    fbTitle.textContent = "🦊 لا بأس! سنعيد هذا السؤال في نهاية المرحلة";
+                    fbDesc.style.color = "#b91c1c";
+                    fbDesc.textContent = q.explanation || "تفقّد الإجابة الصحيحة المظلّلة بالأخضر.";
+                    nextBtn.className = "btn-primary red";
+                    nextBtn.textContent = state.hearts === 0 ? "استرداد الأرواح ❤️" : "فهمت، متابعة";
+                }
             }
         }
 
@@ -1857,7 +2158,7 @@
             document.getElementById("quiz-screen").classList.add("hidden");
             const lesson = quiz.lesson;
             const alreadyDone = state.completedLessons.includes(lesson.id);
-            const reward = alreadyDone ? 3 : (lesson.gemsReward || 10);
+            const reward = alreadyDone ? 3 : (lesson.gemsReward || 15);
 
             if (!alreadyDone) state.completedLessons.push(lesson.id);
             state.gems += reward;
@@ -1872,16 +2173,79 @@
             scheduleSave();
             renderApp();
 
-            document.getElementById("complete-lesson-title").textContent = `أتممت درس: ${lesson.title}`;
+            document.getElementById("complete-lesson-title").textContent = `أتممت: ${lesson.title}`;
             document.getElementById("complete-reward-text").textContent =
                 `حصلت على 💎 +${reward} جواهر جديدة!`;
             openModal("modal-complete");
         }
 
+        function finishFinalExam() {
+            document.getElementById("quiz-screen").classList.add("hidden");
+            const exam = quiz.exam;
+            const total = quiz.totalOriginal;
+            const score = quiz.correctCount;
+            const pct = total ? Math.round((score / total) * 100) : 0;
+
+            if (!state.examScores) state.examScores = {};
+            const prevBest = typeof state.examScores[exam.id] === "number" ? state.examScores[exam.id] : -1;
+            if (score > prevBest) state.examScores[exam.id] = score;
+
+            let gradeText = "💪 حاول مجدداً — راجع أخطاءك وستتفوق!";
+            let reward = Math.max(5, Math.round((score / total) * 15));
+            if (pct >= 90) {
+                gradeText = "🏆 ممتاز! أنت نجم العلوم الأول!";
+                reward = exam.gemsReward || 40;
+            } else if (pct >= 75) {
+                gradeText = "🌟 جيد جداً! أداء رائع ومتميّز!";
+                reward = Math.round((exam.gemsReward || 40) * 0.75);
+            } else if (pct >= 60) {
+                gradeText = "👍 ناجح! بداية جميلة، واصل التقدّم!";
+                reward = Math.round((exam.gemsReward || 40) * 0.5);
+            }
+
+            state.gems += reward;
+            const today = new Date().toISOString().slice(0, 10);
+            if (state.lastActiveDate !== today) {
+                state.streak += 1;
+                state.lastActiveDate = today;
+            }
+
+            SFX.win();
+            scheduleSave();
+            renderApp();
+
+            document.getElementById("exam-res-score").textContent = `${score}/${total}`;
+            document.getElementById("exam-res-pct").textContent = `${pct}%`;
+            document.getElementById("exam-res-grade").textContent = gradeText;
+            document.getElementById("exam-res-reward").textContent =
+                `حصلت على 💎 +${reward} جواهر! (أعلى درجة محفوظة: ${state.examScores[exam.id]}/${total})`;
+
+            const wrap = document.getElementById("exam-mistakes-wrap");
+            const list = document.getElementById("exam-mistakes-list");
+            if (quiz.mistakes.length > 0) {
+                wrap.classList.remove("hidden");
+                list.innerHTML = quiz.mistakes
+                    .map(
+                        (m, i) => `
+              <div class="mistake-item">
+                <div class="mistake-q">${i + 1}. ${escapeHtml(m.prompt)}</div>
+                <div class="mistake-ans">✅ الإجابة الصحيحة: ${escapeHtml(m.correctText)}</div>
+              </div>
+            `
+                    )
+                    .join("");
+            } else {
+                wrap.classList.add("hidden");
+                list.innerHTML = "";
+            }
+
+            openModal("modal-exam-result");
+        }
+
         function syncHeartsAfterRefill() {
             document.getElementById("quiz-hearts").textContent = state.hearts;
             const quizOpen = !document.getElementById("quiz-screen").classList.contains("hidden");
-            if (quizOpen && quiz.answered && state.hearts > 0) {
+            if (quizOpen && !quiz.isExam && quiz.answered && state.hearts > 0) {
                 document.getElementById("btn-quiz-next").textContent = "فهمت، متابعة";
             }
         }
@@ -2039,6 +2403,7 @@
             const saved = loadLocal();
             if (saved && saved.state) {
                 state = { ...createDefaultState(), ...saved.state };
+                if (!state.examScores) state.examScores = {};
                 customName = saved.customName || "";
             } else {
                 state = createDefaultState();
@@ -2108,6 +2473,14 @@
             openModal("modal-shop");
         };
 
+        document.getElementById("btn-start-exam").onclick = () => startFinalExam();
+
+        document.getElementById("btn-exam-retry").onclick = () => {
+            closeModal("modal-exam-result");
+            startFinalExam();
+        };
+        document.getElementById("btn-exam-close").onclick = () => closeModal("modal-exam-result");
+
         document.getElementById("btn-subject-picker").onclick = () => {
             SFX.click();
             renderSubjectsModal();
@@ -2157,12 +2530,16 @@
         };
 
         document.getElementById("btn-quiz-next").onclick = () => {
-            if (state.hearts <= 0) {
+            if (!quiz.isExam && state.hearts <= 0) {
                 openHeartsModal("نفدت أرواحك! استعد الأرواح لتكمل السؤال التالي");
                 return;
             }
             if (quiz.index + 1 >= quiz.questions.length) {
-                finishLesson();
+                if (quiz.isExam) {
+                    finishFinalExam();
+                } else {
+                    finishLesson();
+                }
             } else {
                 quiz.index += 1;
                 renderQuizQuestion();
