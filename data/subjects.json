@@ -1,17 +1,24 @@
 {
-    "grades": [
+  "grades": [
+    {
+      "id": "g3",
+      "title": "الصف الثالث",
+      "subjects": [
         {
-            "id": "g3",
-            "title": "الصف الثالث",
-            "subjects": [
-                {
-                    "id": "science",
-                    "title": "العلوم",
-                    "icon": "🔬",
-                    "color": "#10b981",
-                    "file": "./data/g3_science.json"
-                }
-            ]
+          "id": "science",
+          "title": "العلوم",
+          "icon": "🔬",
+          "color": "#10b981",
+          "file": "./data/g3_science.json"
+        },
+        {
+          "id": "math",
+          "title": "الرياضيات",
+          "icon": "📐",
+          "color": "#3b82f6",
+          "file": "./data/g3_math.json"
         }
-    ]
+      ]
+    }
+  ]
 }
