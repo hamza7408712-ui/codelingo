@@ -1,0 +1,1643 @@
+{
+  "grade": "الصف الثالث",
+  "subject": "اللغة الإنجليزية",
+  "term": "الفصل الثاني",
+  "icon": "🇬🇧",
+  "finalExam": {
+    "id": "g3_eng_t2_exam",
+    "title": "الامتحان الشامل — اللغة الإنجليزية (الفصل الثاني)",
+    "subtitle": "20 سؤالاً تغطي الوحدات 4–6 (الأشكال وحروف الجر، الاختراعات والماضي غير المنتظم، والديناصورات)",
+    "gemsReward": 40,
+    "passScore": 12,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "Which 2D shape has three sides and three corners?",
+        "options": [
+          "triangle 🔺",
+          "square 🟦",
+          "circle ⚪",
+          "rectangle ▭"
+        ],
+        "answer": 0,
+        "explanation": "المثلث (triangle) له 3 أضلاع و3 زوايا."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The cat is sleeping ___ the table.",
+        "options": [
+          "under 🐱",
+          "between 🐱",
+          "through 🐱",
+          "tall 🐱"
+        ],
+        "answer": 0,
+        "explanation": "القطة نائمة تحت الطاولة ← under the table."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: Maze — 'Look at the picture! The ball is ___ the box and the chair.'",
+        "options": [
+          "between ⚽",
+          "on ⚽",
+          "in ⚽",
+          "under ⚽"
+        ],
+        "answer": 0,
+        "explanation": "عندما يكون الشيء وسط شيئين (and) نستخدم between (بين)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What do we call a picture that tricks your eyes?",
+        "options": [
+          "optical illusion 🌀",
+          "fossil 🦴",
+          "invention 💡",
+          "calendar 📅"
+        ],
+        "answer": 0,
+        "explanation": "الخداع البصري يُسمّى optical illusion."
+      },
+      {
+        "type": "mcq",
+        "prompt": "This is Sara's bag. It is ___.",
+        "options": [
+          "hers 🎒",
+          "his 🎒",
+          "mine 🎒",
+          "theirs 🎒"
+        ],
+        "answer": 0,
+        "explanation": "للملكية للمؤنث (Sara) نستخدم ضمير الملكية hers."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A ___ is a 3D shape that looks like a ball.",
+        "options": [
+          "sphere ⚽",
+          "cube 🧊",
+          "square 🟦",
+          "triangle 🔺"
+        ],
+        "answer": 0,
+        "explanation": "الكرة ثلاثية الأبعاد تُسمّى sphere."
+      },
+      {
+        "type": "tf",
+        "prompt": "The preposition 'behind' is the opposite of 'in front of'.",
+        "options": [
+          "True ✅",
+          "False ❌"
+        ],
+        "answer": 0,
+        "explanation": "صحيح! Behind (خلف) عكسها in front of (أمام)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A person who creates something brand new is called an ___.",
+        "options": [
+          "inventor 💡",
+          "dinosaur 🦕",
+          "desert 🏜️",
+          "driver 🚗"
+        ],
+        "answer": 0,
+        "explanation": "المخترع يُسمّى inventor."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Windows are usually made of ___ so light can pass through.",
+        "options": [
+          "glass 🪟",
+          "wood 🪵",
+          "paper 📄",
+          "wool 🧶"
+        ],
+        "answer": 0,
+        "explanation": "النوافذ تُصنع من الزجاج (glass) ليمر الضوء."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: Maze — 'Yesterday, Ali ___ a model robot for the science fair.'",
+        "options": [
+          "made 🤖",
+          "make 🤖",
+          "making 🤖",
+          "makes 🤖"
+        ],
+        "answer": 0,
+        "explanation": "الفعل make غير منتظم، وفي الماضي البسيط (Yesterday) يصبح made."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the past simple of the irregular verb 'go'?",
+        "options": [
+          "went 🚶",
+          "goed 🚶",
+          "going 🚶",
+          "goes 🚶"
+        ],
+        "answer": 0,
+        "explanation": "ماضي الفعل go هو went."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Last week, my father ___ a new bicycle for my sister.",
+        "options": [
+          "bought 🚲",
+          "buy 🚲",
+          "buying 🚲",
+          "buys 🚲"
+        ],
+        "answer": 0,
+        "explanation": "ماضي الفعل buy (يشتري) هو bought."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word helps us put steps in order at the beginning?",
+        "options": [
+          "First 1️⃣",
+          "Finally 🔚",
+          "Yesterday ⏳",
+          "Never ❌"
+        ],
+        "answer": 0,
+        "explanation": "نبدأ خطوات التسلسل بكلمة First (أولاً) ثم Next ثم Finally."
+      },
+      {
+        "type": "tf",
+        "prompt": "Chairs and tables are often made of wood or metal.",
+        "options": [
+          "True ✅",
+          "False ❌"
+        ],
+        "answer": 0,
+        "explanation": "صحيح! الكراسي والطاولات تُصنع عادةً من الخشب (wood) أو المعدن (metal)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Dinosaurs lived on Earth millions of years ___.",
+        "options": [
+          "ago 🦕",
+          "tomorrow 🌅",
+          "now ⏱️",
+          "next week 📅"
+        ],
+        "answer": 0,
+        "explanation": "نستخدم ago (مضت/منذ) مع الماضي البعيد: millions of years ago."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Scientists study ___ in rocks to learn about dinosaurs.",
+        "options": [
+          "fossils 🦴",
+          "balloons 🎈",
+          "pencils ✏️",
+          "ice cream 🍦"
+        ],
+        "answer": 0,
+        "explanation": "الأحافير (fossils) هي بقايا وآثار الكائنات القديمة في الصخور."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: '___ dinosaurs live with humans? — No, they didn't.'",
+        "options": [
+          "Did 🦖",
+          "Do 🦖",
+          "Are 🦖",
+          "Was 🦖"
+        ],
+        "answer": 0,
+        "explanation": "في السؤال بالماضي البسيط مع الفعل (live) نبدأ بـ Did."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Plant-eating dinosaurs ___ eat meat.",
+        "options": [
+          "didn't 🌿",
+          "doesn't 🌿",
+          "isn't 🌿",
+          "aren't 🌿"
+        ],
+        "answer": 0,
+        "explanation": "لنفي الفعل في الماضي البسيط نستخدم didn't + الفعل المجرد (didn't eat)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: Read: 'T-Rex had very sharp teeth and strong legs, so it could run fast and hunt.' What did T-Rex have?",
+        "options": [
+          "Sharp teeth and strong legs 🦖",
+          "Big wings and feathers 🦅",
+          "Long trunks and tusks 🐘",
+          "Fins and gills 🐟"
+        ],
+        "answer": 0,
+        "explanation": "من النص مباشرة: كان له أسنان حادة وأرجل قوية (sharp teeth and strong legs)."
+      },
+      {
+        "type": "tf",
+        "prompt": "An 'extinct' animal is an animal that is no longer alive anywhere on Earth.",
+        "options": [
+          "True ✅",
+          "False ❌"
+        ],
+        "answer": 0,
+        "explanation": "صحيح! Extinct تعني منقرض لم يعد منه أي أفراد أحياء."
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": "e2_u4",
+      "title": "Unit 4: Look Again! (انظر مجدداً)",
+      "description": "الأشكال الثنائية والثلاثية الأبعاد، حروف جر المكان، الخداع البصري، وضمائر الملكية!",
+      "color": "#8b5cf6",
+      "quickGuide": [
+        "2D & 3D Shapes: circle (دائرة)، square (مربع)، triangle (مثلث)، rectangle (مستطيل)، cube (مكعب)، sphere (كرة)، cone (مخروط).",
+        "Prepositions of Place (حروف جر المكان): in (في)، on (على)، under (تحت)، next to (بجانب)، behind (خلف)، in front of (أمام)، between (بين).",
+        "Possessive Pronouns (ضمائر الملكية): mine (لي)، yours (لك)، his (له)، hers (لها)، ours (لنا)، theirs (لهم).",
+        "There is / There are: نستخدم There is للمفرد، وThere are للجمع عند وصف الصور."
+      ],
+      "lessons": [
+        {
+          "id": "g3_eng_t2_u4_l1",
+          "title": "Lesson 1: 2D & 3D Shapes Vocabulary",
+          "icon": "🔷",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Which shape is round and has NO straight sides?",
+              "options": [
+                "circle ⚪",
+                "square 🟦",
+                "triangle 🔺",
+                "rectangle ▭"
+              ],
+              "answer": 0,
+              "explanation": "الدائرة (circle) مستديرة وليس لها أضلاع مستقيمة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A ___ has four equal sides and four right corners.",
+              "options": [
+                "square 🟦",
+                "triangle 🔺",
+                "circle ⚪",
+                "star ⭐"
+              ],
+              "answer": 0,
+              "explanation": "المربع (square) له 4 أضلاع متساوية."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A dice or a box has the 3D shape of a ___.",
+              "options": [
+                "cube 🧊",
+                "circle ⚪",
+                "triangle 🔺",
+                "line ➖"
+              ],
+              "answer": 0,
+              "explanation": "حجر النرد والصندوق شكلهما مكعب (cube)."
+            },
+            {
+              "type": "tf",
+              "prompt": "A triangle has 3 sides and 3 corners.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! المثلث له 3 أضلاع و3 زوايا."
+            },
+            {
+              "type": "mcq",
+              "prompt": "An ice cream ___ is a famous 3D shape pointed at the bottom.",
+              "options": [
+                "cone 🍦",
+                "square 🟦",
+                "rectangle ▭",
+                "cube 🧊"
+              ],
+              "answer": 0,
+              "explanation": "مخروط الآيس كريم اسمه cone."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct shape: 'A book or a door usually has the shape of a ___.'",
+              "options": [
+                "rectangle 🚪",
+                "circle ⚪",
+                "sphere ⚽",
+                "triangle 🔺"
+              ],
+              "answer": 0,
+              "explanation": "الباب والكتاب لهما شكل مستطيل (rectangle)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Look at this shape. It is 3D and looks just like a football or the Earth.' What shape is it?",
+              "options": [
+                "A sphere 🌍",
+                "A cube 🧊",
+                "A square 🟦",
+                "A triangle 🔺"
+              ],
+              "answer": 0,
+              "explanation": "الكرة الأرضية وكرة القدم شكلهما كروي ثلاثي الأبعاد (sphere)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u4_l2",
+          "title": "Lesson 2: Prepositions of Place (in, on, under, next to)",
+          "icon": "📍",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "The pencil is ___ the pencil case.",
+              "options": [
+                "in ✏️",
+                "between ✏️",
+                "behind ✏️",
+                "tall ✏️"
+              ],
+              "answer": 0,
+              "explanation": "القلم داخل المقلمة ← in the pencil case."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The book is ___ the desk.",
+              "options": [
+                "on 📘",
+                "between 📘",
+                "fast 📘",
+                "blue 📘"
+              ],
+              "answer": 0,
+              "explanation": "الكتاب فوق سطح الطاولة ← on the desk."
+            },
+            {
+              "type": "mcq",
+              "prompt": "My friend Omar sits ___ me in class.",
+              "options": [
+                "next to 🧑‍🤝‍🧑",
+                "in 🧑‍🤝‍🧑",
+                "under 🧑‍🤝‍🧑",
+                "on 🧑‍🤝‍🧑"
+              ],
+              "answer": 0,
+              "explanation": "Next to تعني بجانب."
+            },
+            {
+              "type": "tf",
+              "prompt": "If a ball is hidden at the back of a chair, it is 'behind' the chair.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! Behind تعني خلف."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The red apple is ___ the banana and the orange.",
+              "options": [
+                "between 🍎",
+                "on 🍎",
+                "under 🍎",
+                "in 🍎"
+              ],
+              "answer": 0,
+              "explanation": "عند ذكر شيئين مع (and) نستخدم between (بين)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Don't stand ___ the TV! I cannot see the screen.'",
+              "options": [
+                "in front of 📺",
+                "behind 📺",
+                "under 📺",
+                "inside 📺"
+              ],
+              "answer": 0,
+              "explanation": "الوقوف أمام الشاشة يحجب الرؤية ← in front of (أمام)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Where are your shoes? — They are ___ the bed.",
+              "options": [
+                "under 👟",
+                "between 👟",
+                "happy 👟",
+                "run 👟"
+              ],
+              "answer": 0,
+              "explanation": "الأحذية تحت السرير ← under the bed."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u4_l3",
+          "title": "Lesson 3: Describing Pictures (There is / There are)",
+          "icon": "🖼️",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "___ a big yellow sun in the picture.",
+              "options": [
+                "There is ☀️",
+                "There are ☀️",
+                "They is ☀️",
+                "Are there ☀️"
+              ],
+              "answer": 0,
+              "explanation": "للمفرد (a big yellow sun) نستخدم There is."
+            },
+            {
+              "type": "mcq",
+              "prompt": "___ five colourful stars on the wall.",
+              "options": [
+                "There are ⭐",
+                "There is ⭐",
+                "Is there ⭐",
+                "There am ⭐"
+              ],
+              "answer": 0,
+              "explanation": "للجمع (five stars) نستخدم There are."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Look carefully! ___ there a hidden bird in the tree?",
+              "options": [
+                "Is 🐦",
+                "Are 🐦",
+                "Am 🐦",
+                "Do 🐦"
+              ],
+              "answer": 0,
+              "explanation": "في السؤال مع المفرد (a hidden bird) نبدأ بـ Is there."
+            },
+            {
+              "type": "tf",
+              "prompt": "We use 'There aren't any...' to say that zero plural things are in the picture.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! لنفي الجمع نستخدم There aren't any."
+            },
+            {
+              "type": "mcq",
+              "prompt": "In this picture, ___ two triangles and one circle.",
+              "options": [
+                "there are 🔺",
+                "there is 🔺",
+                "is there 🔺",
+                "there was 🔺"
+              ],
+              "answer": 0,
+              "explanation": "بعد الفراغ يوجد جمع (two triangles)، فنستخدم there are."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — '___ any clouds in the sky today? — No, it is clear.'",
+              "options": [
+                "Are there ☁️",
+                "Is there ☁️",
+                "There are ☁️",
+                "There is ☁️"
+              ],
+              "answer": 0,
+              "explanation": "في السؤال مع الجمع (any clouds) نستخدم Are there."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct sentence to describe a photo:",
+              "options": [
+                "There are three horses next to the tree. 🐴",
+                "There is three horses next to the tree. 🐴",
+                "There are one horse next to the tree. 🐴",
+                "There am three horses next to the tree. 🐴"
+              ],
+              "answer": 0,
+              "explanation": "مع الجمع (three horses) نستخدم There are."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u4_l4",
+          "title": "Lesson 4: Possessive Pronouns (mine, yours, his, hers)",
+          "icon": "🎒",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "This red pen belongs to me. It is ___.",
+              "options": [
+                "mine 🖊️",
+                "my 🖊️",
+                "yours 🖊️",
+                "his 🖊️"
+              ],
+              "answer": 0,
+              "explanation": "ضمير الملكية الذي يأتي في نهاية الجملة بدون اسم بعده للمتكلم هو mine."
+            },
+            {
+              "type": "mcq",
+              "prompt": "That blue cap belongs to Ali. It is ___.",
+              "options": [
+                "his 🧢",
+                "hers 🧢",
+                "mine 🧢",
+                "ours 🧢"
+              ],
+              "answer": 0,
+              "explanation": "للمذكر المفرد (Ali) نستخدم his."
+            },
+            {
+              "type": "mcq",
+              "prompt": "This notebook belongs to Fatima. It is ___.",
+              "options": [
+                "hers 📓",
+                "his 📓",
+                "theirs 📓",
+                "yours 📓"
+              ],
+              "answer": 0,
+              "explanation": "للمؤنث المفرد (Fatima) نستخدم hers."
+            },
+            {
+              "type": "tf",
+              "prompt": "We say 'This is my book' OR 'This book is mine.' Both are correct.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! My يأتي بعدها اسم (my book)، أما mine فتأتي وحدها في النهاية."
+            },
+            {
+              "type": "mcq",
+              "prompt": "We painted this big poster together! It is ___.",
+              "options": [
+                "ours 🖼️",
+                "mine 🖼️",
+                "hers 🖼️",
+                "his 🖼️"
+              ],
+              "answer": 0,
+              "explanation": "مع الجمع المتكلم (We) نستخدم ضمير الملكية ours (لنا)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Whose ruler is this? — It belongs to you, so it is ___.'",
+              "options": [
+                "yours 📏",
+                "your 📏",
+                "mine 📏",
+                "theirs 📏"
+              ],
+              "answer": 0,
+              "explanation": "في نهاية الجملة بدون اسم بعده نختار yours."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Complete: 'Those bicycles belong to Omar and Rashid. They are ___.'",
+              "options": [
+                "theirs 🚲",
+                "hers 🚲",
+                "ours 🚲",
+                "his 🚲"
+              ],
+              "answer": 0,
+              "explanation": "عمر وراشد جمع غائب (they)، فضمير الملكية لهم هو theirs."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u4_l5",
+          "title": "Lesson 5: Optical Illusions & Camouflage Reading",
+          "icon": "🦎",
+          "gemsReward": 20,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "When an animal's colour matches its background to hide, it is called ___.",
+              "options": [
+                "camouflage 🦎",
+                "celebration 🎉",
+                "invention 💡",
+                "direction 🧭"
+              ],
+              "answer": 0,
+              "explanation": "التمويه يُسمّى camouflage."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which insect looks just like a green leaf to hide from birds?",
+              "options": [
+                "leaf insect 🍃",
+                "polar bear 🐻‍❄️",
+                "elephant 🐘",
+                "shark 🦈"
+              ],
+              "answer": 0,
+              "explanation": "حشرة الورقة (leaf insect) تتخفى بشكل ورقة خضراء."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Look again! Sometimes one picture can show ___ different things.",
+              "options": [
+                "two 👀",
+                "zero 👀",
+                "eat 👀",
+                "fast 👀"
+              ],
+              "answer": 0,
+              "explanation": "صور الخداع البصري تُظهر أحياناً شيئين مختلفين عند النظر بدقة."
+            },
+            {
+              "type": "tf",
+              "prompt": "Your eyes and your brain work together to help you see shapes and colours.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! العينان والدماغ يعملان معاً لتفسير الصور والألوان."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A chameleon can change its ___ to blend in with branches and leaves.",
+              "options": [
+                "colour 🦎",
+                "name 🦎",
+                "school 🦎",
+                "bicycle 🦎"
+              ],
+              "answer": 0,
+              "explanation": "الحرباء (chameleon) تغيّر لونها (colour) للتمويه."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Look closely at the striped lines. Both grey squares are actually the exact same size, even though one looks bigger!' What is true about the two squares?",
+              "options": [
+                "They are the exact same size 🟦",
+                "One is much taller 🟦",
+                "They are circles ⚪",
+                "They are green 🟩"
+              ],
+              "answer": 0,
+              "explanation": "النص يوضح أنهما بنفس الحجم تماماً (exact same size) رغم الخداع البصري."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Why do some animals use camouflage in nature?",
+              "options": [
+                "To hide from predators and stay safe 🦎",
+                "To look brighter at night 💡",
+                "To fly faster 🦅",
+                "To make loud noises 🔊"
+              ],
+              "answer": 0,
+              "explanation": "التمويه يحمي الحيوانات بالاختباء من المفترسات."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2_u5",
+      "title": "Unit 5: Inventors and Inventions (المخترعون والاختراعات)",
+      "description": "الاختراعات والمواد (wood, metal, glass)، الماضي غير المنتظم، وكلمات الترتيب!",
+      "color": "#0ea5e9",
+      "quickGuide": [
+        "Inventions & Materials: invention (اختراع)، wheel (عجلة)، light bulb (مصباح)، wood (خشب)، metal (معدن)، plastic (بلاستيك)، glass (زجاج)، paper (ورق).",
+        "Irregular Past Verbs (أفعال غير منتظمة في الماضي): go→went، make→made، see→saw، have→had، buy→bought، write→wrote، build→built.",
+        "Infinitive of Purpose: نستخدم (to + verb) لبيان السبب أو الوظيفة (مثل: We use a pen to write).",
+        "Sequencing Words: لترتيب الخطوات نستخدم First (أولاً)، Next (ثانياً)، Then (ثم)، Finally (أخيراً)."
+      ],
+      "lessons": [
+        {
+          "id": "g3_eng_t2_u5_l1",
+          "title": "Lesson 1: Famous Inventions Vocabulary",
+          "icon": "💡",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Which invention helps us see in the dark at night?",
+              "options": [
+                "light bulb 💡",
+                "umbrella ☂️",
+                "spoon 🥄",
+                "pillow 🛏️"
+              ],
+              "answer": 0,
+              "explanation": "المصباح الكهربائي (light bulb) يضيء لنا في الظلام."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which invention helps cars and bicycles move smoothly on roads?",
+              "options": [
+                "wheel 🛞",
+                "window 🪟",
+                "book 📖",
+                "hat 🎩"
+              ],
+              "answer": 0,
+              "explanation": "العجلة (wheel) من أهم الاختراعات في التاريخ."
+            },
+            {
+              "type": "mcq",
+              "prompt": "We use a ___ to talk to people who live far away.",
+              "options": [
+                "telephone 📱",
+                "scissors ✂️",
+                "chair 🪑",
+                "ruler 📏"
+              ],
+              "answer": 0,
+              "explanation": "الهاتف (telephone) للتواصل مع البعيدين."
+            },
+            {
+              "type": "tf",
+              "prompt": "An 'invention' is a new machine, tool, or idea created to solve a problem.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! الاختراع فكرة أو أداة جديدة تُسهّل حياة الناس."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The Wright brothers invented the first working ___ that flew in the sky.",
+              "options": [
+                "aeroplane ✈️",
+                "submarine 🚤",
+                "compass 🧭",
+                "clock ⏰"
+              ],
+              "answer": 0,
+              "explanation": "الأخوان رايت اخترعا الطائرة (aeroplane)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'A compass is a clever invention that helps sailors and travellers find north.' What does a compass help people do?",
+              "options": [
+                "Find directions (north) 🧭",
+                "Cook dinner 🍲",
+                "Paint walls 🎨",
+                "Grow plants 🌱"
+              ],
+              "answer": 0,
+              "explanation": "من النص: البوصلة تساعد المسافرين على معرفة الاتجاهات (الشمال)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the best word: 'Thomas Edison was a famous ___ who worked hard on electric lights.'",
+              "options": [
+                "inventor 💡",
+                "baker 🧁",
+                "farmer 🌾",
+                "pilot ✈️"
+              ],
+              "answer": 0,
+              "explanation": "توماس إديسون مخترع (inventor) شهير."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u5_l2",
+          "title": "Lesson 2: Materials (made of...)",
+          "icon": "🧱",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Books and notebooks are made of ___.",
+              "options": [
+                "paper 📄",
+                "metal 🔩",
+                "glass 🪟",
+                "rubber 🧽"
+              ],
+              "answer": 0,
+              "explanation": "الكتب والدفاتر مصنوعة من الورق (paper)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Keys, coins, and spoons are usually made of strong ___.",
+              "options": [
+                "metal 🔑",
+                "paper 📄",
+                "wool 🧶",
+                "cloth 👕"
+              ],
+              "answer": 0,
+              "explanation": "المفاتيح والعملات المعدنية مصنوعة من المعدن (metal)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A bottle of water or a lunchbox is often made of light ___.",
+              "options": [
+                "plastic 🧴",
+                "rock 🪨",
+                "ice 🧊",
+                "sand 🏜️"
+              ],
+              "answer": 0,
+              "explanation": "الزجاجات الخفيفة وعلب الطعام غالباً مصنوعة من البلاستيك (plastic)."
+            },
+            {
+              "type": "tf",
+              "prompt": "We use 'is made of' for singular objects (The desk is made of wood) and 'are made of' for plural objects.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! المفرد يأخذ is made of، والجمع يأخذ are made of."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A sweater keeps you warm in winter because it is made of soft ___.",
+              "options": [
+                "wool 🧶",
+                "glass 🪟",
+                "metal 🔩",
+                "stone 🪨"
+              ],
+              "answer": 0,
+              "explanation": "السترة الشتوية مصنوعة من الصوف (wool)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'These sunglasses ___ made of plastic and glass.'",
+              "options": [
+                "are 🕶️",
+                "is 🕶️",
+                "am 🕶️",
+                "was 🕶️"
+              ],
+              "answer": 0,
+              "explanation": "كلمة sunglasses (النظارة) تُعامل معاملة الجمع دائماً، فنختار are."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Why are rain boots made of rubber?",
+              "options": [
+                "Because rubber is waterproof and keeps feet dry 🥾",
+                "Because rubber melts in water 💧",
+                "Because rubber is made of paper 📄",
+                "Because rubber breaks like glass 🪟"
+              ],
+              "answer": 0,
+              "explanation": "المطاط (rubber) مقاوم للماء فيحافظ على جفاف القدمين."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u5_l3",
+          "title": "Lesson 3: Past Simple Irregular Verbs",
+          "icon": "⚡",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "What is the past simple of 'make'?",
+              "options": [
+                "made 🛠️",
+                "maked 🛠️",
+                "making 🛠️",
+                "makes 🛠️"
+              ],
+              "answer": 0,
+              "explanation": "الفعل make غير منتظم، وماضيه made."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Yesterday, I ___ a very cool robot at the museum.",
+              "options": [
+                "saw 👀",
+                "see 👀",
+                "seed 👀",
+                "seeing 👀"
+              ],
+              "answer": 0,
+              "explanation": "ماضي الفعل see (يرى) هو saw."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Last year, they ___ a new science lab at our school.",
+              "options": [
+                "built 🏗️",
+                "builded 🏗️",
+                "building 🏗️",
+                "builds 🏗️"
+              ],
+              "answer": 0,
+              "explanation": "ماضي الفعل build (يبني) هو built."
+            },
+            {
+              "type": "tf",
+              "prompt": "The past simple of 'write' is 'wrote', and the past simple of 'have' is 'had'.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! كلاهما من الأفعال غير المنتظمة المهمة في الصف الثالث."
+            },
+            {
+              "type": "mcq",
+              "prompt": "My cousin ___ to the Museum of the Future in Dubai last weekend.",
+              "options": [
+                "went 🚀",
+                "goed 🚀",
+                "go 🚀",
+                "going 🚀"
+              ],
+              "answer": 0,
+              "explanation": "ماضي الفعل go هو went."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Yesterday, Fatima ___ a brilliant idea for a solar toy car and ___ it in her notebook.'",
+              "options": [
+                "had / wrote 💡",
+                "have / write 💡",
+                "haved / writed 💡",
+                "has / writes 💡"
+              ],
+              "answer": 0,
+              "explanation": "الجملة في الماضي (Yesterday)، فماضي have هو had وماضي write هو wrote."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the sentence with the CORRECT past simple verb:",
+              "options": [
+                "He bought new batteries for his invention yesterday. 🔋",
+                "He buyed new batteries for his invention yesterday. 🔋",
+                "He buy new batteries for his invention yesterday. 🔋",
+                "He buying new batteries for his invention yesterday. 🔋"
+              ],
+              "answer": 0,
+              "explanation": "ماضي buy هو bought وليس buyed."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u5_l4",
+          "title": "Lesson 4: How Things Work (Infinitive of Purpose)",
+          "icon": "⚙️",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "We use scissors ___ paper.",
+              "options": [
+                "to cut ✂️",
+                "cutting ✂️",
+                "cutted ✂️",
+                "cuts ✂️"
+              ],
+              "answer": 0,
+              "explanation": "لبيان الغرض أو الوظيفة نستخدم to + الفعل المجرد ← to cut."
+            },
+            {
+              "type": "mcq",
+              "prompt": "People use an umbrella ___ dry in the rain.",
+              "options": [
+                "to stay ☂️",
+                "staying ☂️",
+                "stayed ☂️",
+                "stays ☂️"
+              ],
+              "answer": 0,
+              "explanation": "To stay تعني لكي نبقى جافين."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Why do we use a refrigerator (fridge)? — We use it ___ food cold and fresh.",
+              "options": [
+                "to keep 🧊",
+                "keeping 🧊",
+                "kept 🧊",
+                "keeps 🧊"
+              ],
+              "answer": 0,
+              "explanation": "نستخدم to + keep (للحفاظ على الطعام بارداً)."
+            },
+            {
+              "type": "tf",
+              "prompt": "After 'to' when giving a reason (purpose), we always use the base form of the verb.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! بعد to يأتي الفعل في المصدر دون إضافات مثل to read, to write."
+            },
+            {
+              "type": "mcq",
+              "prompt": "She turned on the lamp ___ her book at night.",
+              "options": [
+                "to read 📖",
+                "reading 📖",
+                "reads 📖",
+                "red 📖"
+              ],
+              "answer": 0,
+              "explanation": "لبيان السبب: to read (لكي تقرأ)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Scientists use a telescope ___ stars and planets far away.'",
+              "options": [
+                "to see 🔭",
+                "seeing 🔭",
+                "saw 🔭",
+                "sees 🔭"
+              ],
+              "answer": 0,
+              "explanation": "لبيان وظيفة التلسكوب نستخدم to + الفعل المجرد ← to see."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Match the tool to its purpose: 'We use a ruler ___.'",
+              "options": [
+                "to measure length 📏",
+                "to eat soup 🍲",
+                "to cut bread 🍞",
+                "to wash hands 🧼"
+              ],
+              "answer": 0,
+              "explanation": "المسطرة (ruler) تُستخدم لقياس الطول (to measure length)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u5_l5",
+          "title": "Lesson 5: Sequencing Steps & Young Inventors",
+          "icon": "🤖",
+          "gemsReward": 20,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Which word do we use for the LAST step of making something?",
+              "options": [
+                "Finally 🏁",
+                "First 1️⃣",
+                "Second 2️⃣",
+                "Before ⏪"
+              ],
+              "answer": 0,
+              "explanation": "Finally تعني أخيراً وتأتي في آخر خطوة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Put the sequence words in the right order:",
+              "options": [
+                "First → Next → Then → Finally 📋",
+                "Finally → First → Next → Then 📋",
+                "Next → Finally → First → Then 📋",
+                "Then → First → Finally → Next 📋"
+              ],
+              "answer": 0,
+              "explanation": "الترتيب الصحيح لخطوات الكتابة: First, Next, Then, Finally."
+            },
+            {
+              "type": "mcq",
+              "prompt": "___, draw a picture of your invention. Next, collect the materials.",
+              "options": [
+                "First ✏️",
+                "Finally 🏁",
+                "Last 🔚",
+                "Never ❌"
+              ],
+              "answer": 0,
+              "explanation": "الخطوة الأولى تبدأ دائماً بـ First (أولاً)."
+            },
+            {
+              "type": "tf",
+              "prompt": "Good inventors test their ideas and fix mistakes to make their inventions better.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! التجربة وتصحيح الأخطاء جزء أساسي من عمل المخترع."
+            },
+            {
+              "type": "mcq",
+              "prompt": "What is a 'prototype' or 'model' of an invention?",
+              "options": [
+                "A first sample we build to test an idea 🤖",
+                "A type of sandwich 🥪",
+                "A wild animal 🦁",
+                "A rainy cloud 🌧️"
+              ],
+              "answer": 0,
+              "explanation": "النموذج الأولي يُبنى لاختبار فكرة الاختراع."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'First, Zaid cut a cardboard box. Next, he glued four bottle caps as wheels. Finally, he painted his toy car blue.' What did Zaid do SECOND?",
+              "options": [
+                "He glued four bottle caps as wheels 🚗",
+                "He painted the car blue 🎨",
+                "He cut a cardboard box 📦",
+                "He threw the box away 🗑️"
+              ],
+              "answer": 0,
+              "explanation": "الخطوة الثانية (Next) كانت لصق الأغطية الأربعة كعجلات."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the best connector for the final step: '___, test your paper plane to see how far it flies!'",
+              "options": [
+                "Finally ✈️",
+                "First 1️⃣",
+                "Yesterday ⏳",
+                "Because 💡"
+              ],
+              "answer": 0,
+              "explanation": "اختبار الطائرة الورقية هو الخطوة الأخيرة ← Finally."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e2_u6",
+      "title": "Unit 6: Dinosaurs (الديناصورات)",
+      "description": "أسرار الديناصورات والأحافير، النفي والسؤال في الماضي (didn't / Did)، والأعداد الكبيرة!",
+      "color": "#f97316",
+      "quickGuide": [
+        "Dinosaur Vocabulary: dinosaur (ديناصور)، fossil (أحفورة)، skeleton (هيكل عظمي)، sharp teeth (أسنان حادة)، tail (ذيل)، claws (مخالب)، extinct (منقرض).",
+        "Past Simple Negative (النفي في الماضي): نستخدم didn't + base verb (مثل: Dinosaurs didn't drive cars).",
+        "Past Simple Questions (السؤال في الماضي): نبدأ بـ Did + subject + base verb (مثل: Did T-Rex eat meat? Yes, it did / No, it didn't).",
+        "Could / Couldn't: ماضي can للتعبير عن الاستطاعة في الماضي (مثل: Some dinosaurs could run very fast)."
+      ],
+      "lessons": [
+        {
+          "id": "g3_eng_t2_u6_l1",
+          "title": "Lesson 1: Dinosaur Body Parts & Fossils",
+          "icon": "🦕",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "All the bones of a dinosaur put together in a museum are called a ___.",
+              "options": [
+                "skeleton 🦴",
+                "feather 🪶",
+                "leaf 🍃",
+                "window 🪟"
+              ],
+              "answer": 0,
+              "explanation": "مجموعة العظام معاً تُسمّى skeleton (هيكل عظمي)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Meat-eating dinosaurs like T-Rex had very ___ teeth.",
+              "options": [
+                "sharp 🦖",
+                "soft ☁️",
+                "sweet 🍬",
+                "flat 🌿"
+              ],
+              "answer": 0,
+              "explanation": "الديناصورات آكلة اللحوم كانت لها أسنان حادة (sharp teeth)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A Diplodocus had a very long ___ to reach leaves high in the trees.",
+              "options": [
+                "neck 🦕",
+                "wing 🪽",
+                "fin 🐟",
+                "beak 🐦"
+              ],
+              "answer": 0,
+              "explanation": "كان له رقبة طويلة جداً (long neck) ليصل لأوراق الأشجار العالية."
+            },
+            {
+              "type": "tf",
+              "prompt": "Scientists who dig up and study dinosaur fossils are called palaeontologists.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! علماء الأحافير يُسمّون palaeontologists."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Dinosaurs used their strong ___ to keep balance while running.",
+              "options": [
+                "tail 🦖",
+                "glasses 👓",
+                "shoes 👟",
+                "bag 🎒"
+              ],
+              "answer": 0,
+              "explanation": "الذيل القوي (tail) كان يساعد الديناصور على التوازن."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Ankylosaurus had hard armour plates on its back and a heavy club at the end of its tail to protect itself.' How did Ankylosaurus protect itself?",
+              "options": [
+                "With armour plates and a heavy tail club 🛡️",
+                "By flying into the clouds ☁️",
+                "By swimming deep in the ocean 🌊",
+                "By hiding inside small houses 🏠"
+              ],
+              "answer": 0,
+              "explanation": "من النص: كان يحمي نفسه بدرع صلب وذيل ثقيل."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Which word means 'a footprint or bone saved in rock for millions of years'?",
+              "options": [
+                "fossil 🦴",
+                "plastic 🧴",
+                "balloon 🎈",
+                "candle 🕯️"
+              ],
+              "answer": 0,
+              "explanation": "الأحفورة هي fossil."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u6_l2",
+          "title": "Lesson 2: Past Simple Negative (didn't + verb)",
+          "icon": "🚫",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Dinosaurs ___ live at the same time as people.",
+              "options": [
+                "didn't 🦕",
+                "don't 🦕",
+                "isn't 🦕",
+                "aren't 🦕"
+              ],
+              "answer": 0,
+              "explanation": "للنفي في الماضي البسيط نستخدم didn't."
+            },
+            {
+              "type": "mcq",
+              "prompt": "After 'didn't', we use the base verb: 'T-Rex didn't ___ grass.'",
+              "options": [
+                "eat 🌿",
+                "ate 🌿",
+                "eating 🌿",
+                "eats 🌿"
+              ],
+              "answer": 0,
+              "explanation": "بعد didn't يعود الفعل للمصدر المجرد (eat) بدون أي تغيير!"
+            },
+            {
+              "type": "mcq",
+              "prompt": "Stegosaurus ___ fly because it had no wings.",
+              "options": [
+                "didn't 🦕",
+                "wasn't 🦕",
+                "doesn't 🦕",
+                "haven't 🦕"
+              ],
+              "answer": 0,
+              "explanation": "لنفي الفعل fly في الماضي نستخدم didn't fly."
+            },
+            {
+              "type": "tf",
+              "prompt": "The sentence 'I didn't went to the museum' is grammatically correct.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 1,
+              "explanation": "خطأ! بعد didn't نعيد الفعل لأصله، والصحيح: I didn't go to the museum."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Yesterday, Ali ___ watch TV because he read a dinosaur book.",
+              "options": [
+                "didn't 📖",
+                "don't 📖",
+                "isn't 📖",
+                "weren't 📖"
+              ],
+              "answer": 0,
+              "explanation": "Yesterday تدل على الماضي، فننفي بـ didn't watch."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Plant-eating dinosaurs didn't ___ sharp claws for hunting meat.'",
+              "options": [
+                "have 🌿",
+                "had 🌿",
+                "having 🌿",
+                "has 🌿"
+              ],
+              "answer": 0,
+              "explanation": "بعد didn't نختار الفعل في صورته الأساسية ← have."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the CORRECT negative sentence in the past:",
+              "options": [
+                "Triceratops didn't eat meat. 🦕",
+                "Triceratops didn't ate meat. 🦕",
+                "Triceratops doesn't ate meat. 🦕",
+                "Triceratops wasn't eat meat. 🦕"
+              ],
+              "answer": 0,
+              "explanation": "الصيغة الصحيحة: didn't + الفعل المجرد (eat)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u6_l3",
+          "title": "Lesson 3: Past Simple Questions (Did...?)",
+          "icon": "❓",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "___ dinosaurs lay eggs? — Yes, they did.",
+              "options": [
+                "Did 🥚",
+                "Do 🥚",
+                "Are 🥚",
+                "Were 🥚"
+              ],
+              "answer": 0,
+              "explanation": "للسؤال في الماضي مع فعل أساسي (lay) نبدأ بـ Did."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Did T-Rex ___ very fast? — Yes, it did.",
+              "options": [
+                "run 🦖",
+                "ran 🦖",
+                "running 🦖",
+                "runs 🦖"
+              ],
+              "answer": 0,
+              "explanation": "في السؤال بعد Did يأتي الفعل في مصدره الأصلي ← run."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Did Brontosaurus eat meat? — No, it ___.",
+              "options": [
+                "didn't 🌿",
+                "did 🌿",
+                "wasn't 🌿",
+                "doesn't 🌿"
+              ],
+              "answer": 0,
+              "explanation": "الإجابة القصيرة المنفية لسؤال Did تكون No, it didn't."
+            },
+            {
+              "type": "tf",
+              "prompt": "We use 'Did + subject + base verb?' to ask questions about the past.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! مثلاً: Did you see the fossil?"
+            },
+            {
+              "type": "mcq",
+              "prompt": "What ___ dinosaurs eat millions of years ago?",
+              "options": [
+                "did 🦕",
+                "do 🦕",
+                "are 🦕",
+                "is 🦕"
+              ],
+              "answer": 0,
+              "explanation": "وجود ago يدل على الماضي، فنستخدم أداة السؤال did."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — '___ you ___ the dinosaur skeletons at the museum last week?'",
+              "options": [
+                "Did / see 🦴",
+                "Did / saw 🦴",
+                "Do / see 🦴",
+                "Were / see 🦴"
+              ],
+              "answer": 0,
+              "explanation": "في الماضي (last week) نستخدم Did + الفعل المجرد (see)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct question in the past simple:",
+              "options": [
+                "Where did dinosaurs live? 🌍",
+                "Where did dinosaurs lived? 🌍",
+                "Where do dinosaurs lived? 🌍",
+                "Where was dinosaurs live? 🌍"
+              ],
+              "answer": 0,
+              "explanation": "بعد Did يبقى الفعل في مصدره (live) بدون ed."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u6_l4",
+          "title": "Lesson 4: Past Abilities (could / couldn't)",
+          "icon": "🦖",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Some small dinosaurs ___ run as fast as a car!",
+              "options": [
+                "could ⚡",
+                "can't ⚡",
+                "is ⚡",
+                "was ⚡"
+              ],
+              "answer": 0,
+              "explanation": "للتعبير عن الاستطاعة في الماضي نستخدم could (ماضي can)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Heavy dinosaurs with short legs ___ jump high.",
+              "options": [
+                "couldn't 🦕",
+                "could 🦕",
+                "aren't 🦕",
+                "didn't 🦕"
+              ],
+              "answer": 0,
+              "explanation": "لم تكن تستطيع القفز عالياً ← couldn't jump."
+            },
+            {
+              "type": "mcq",
+              "prompt": "After 'could' or 'couldn't', we use the base verb: 'T-Rex could ___ very loudly.'",
+              "options": [
+                "roar 🦖",
+                "roared 🦖",
+                "roaring 🦖",
+                "roars 🦖"
+              ],
+              "answer": 0,
+              "explanation": "بعد could يأتي الفعل المجرد دون إضافات ← roar."
+            },
+            {
+              "type": "tf",
+              "prompt": "'Could' is the past simple form of 'can'.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! Can للمضارع وCould للماضي."
+            },
+            {
+              "type": "mcq",
+              "prompt": "When I was 4 years old, I ___ read big English books, but now I can!",
+              "options": [
+                "couldn't 📖",
+                "could 📖",
+                "can 📖",
+                "wasn't 📖"
+              ],
+              "answer": 0,
+              "explanation": "في سن الرابعة لم أكن أستطيع (couldn't)، والآن أستطيع (can)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'A flying reptile like Pterosaur ___ fly over the ancient sea.'",
+              "options": [
+                "could 🦅",
+                "couldn't 🦅",
+                "was 🦅",
+                "were 🦅"
+              ],
+              "answer": 0,
+              "explanation": "كانت تستطيع الطيران فوق البحر القديم ← could fly."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct sentence:",
+              "options": [
+                "Diplodocus could reach tall trees with its long neck. 🦕",
+                "Diplodocus could reached tall trees. 🦕",
+                "Diplodocus could reaching tall trees. 🦕",
+                "Diplodocus could reaches tall trees. 🦕"
+              ],
+              "answer": 0,
+              "explanation": "بعد could نستخدم الفعل المجرد (reach)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t2_u6_l5",
+          "title": "Lesson 5: Big Numbers, Measurements & Dinosaur Facts",
+          "icon": "📏",
+          "gemsReward": 20,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "How do we write 'one thousand' in numbers?",
+              "options": [
+                "1,000 🔢",
+                "100 🔢",
+                "10,000 🔢",
+                "1,000,000 🔢"
+              ],
+              "answer": 0,
+              "explanation": "One thousand تعني ألف واحد = 1,000."
+            },
+            {
+              "type": "mcq",
+              "prompt": "How do we say the number '1,000,000' in English?",
+              "options": [
+                "one million 🌟",
+                "one hundred 🌟",
+                "one thousand 🌟",
+                "ten thousand 🌟"
+              ],
+              "answer": 0,
+              "explanation": "الواحد أمامه 6 أصفار هو مليون (one million)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Some huge dinosaurs were 25 ___ long — longer than two school buses!",
+              "options": [
+                "metres 📏",
+                "litres 💧",
+                "minutes ⏰",
+                "grams ⚖️"
+              ],
+              "answer": 0,
+              "explanation": "الطول الكبير يُقاس بالأمتار (metres)."
+            },
+            {
+              "type": "tf",
+              "prompt": "Scientists can tell what a dinosaur ate by looking at the shape of its fossil teeth.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! الأسنان الحادة تدل على أكل اللحوم، والمسطحة العريضة على أكل النباتات."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which dinosaur had three horns on its head?",
+              "options": [
+                "Triceratops 🦕",
+                "T-Rex 🦖",
+                "Falcon 🦅",
+                "Camel 🐪"
+              ],
+              "answer": 0,
+              "explanation": "كلمة Tri تعني ثلاثة، وترايسيراتوبس (Triceratops) كان له 3 قرون."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Most scientists believe a giant space rock (asteroid) hit Earth 65 million years ago, changing the climate so dinosaurs became extinct.' When did dinosaurs become extinct?",
+              "options": [
+                "65 million years ago 🌍",
+                "65 years ago 🌍",
+                "Last month 🌍",
+                "100 years ago 🌍"
+              ],
+              "answer": 0,
+              "explanation": "من النص مباشرة: قبل 65 مليون سنة (65 million years ago)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read the clue: 'I was huge, ate only plants, and had flat teeth.' Which word describes this dinosaur?",
+              "options": [
+                "A herbivore (plant-eater) 🌿",
+                "A carnivore (meat-eater) 🥩",
+                "A fish 🐟",
+                "An inventor 💡"
+              ],
+              "answer": 0,
+              "explanation": "آكل النباتات يُسمّى plant-eater أو herbivore."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

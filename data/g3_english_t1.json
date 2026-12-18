@@ -1,0 +1,1643 @@
+{
+  "grade": "الصف الثالث",
+  "subject": "اللغة الإنجليزية",
+  "term": "الفصل الأول",
+  "icon": "🇬🇧",
+  "finalExam": {
+    "id": "g3_eng_t1_exam",
+    "title": "الامتحان الشامل — اللغة الإنجليزية (الفصل الأول)",
+    "subtitle": "20 سؤالاً تغطي الوحدات 1–3 (المفردات، القواعد، الصوتيات، والقراءة ونمط Maze الوزاري)",
+    "gemsReward": 40,
+    "passScore": 12,
+    "questions": [
+      {
+        "type": "mcq",
+        "prompt": "Look! The children ___ football in the playground now.",
+        "options": [
+          "are playing ⚽",
+          "play ⚽",
+          "played ⚽",
+          "is playing ⚽"
+        ],
+        "answer": 0,
+        "explanation": "كلمة (now) و(Look!) تدل على المضارع المستمر، ومع الجمع (children) نستخدم are + verb-ing."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word means 'working nicely with your friends'?",
+        "options": [
+          "teamwork 🤝",
+          "desert 🏜️",
+          "cactus 🌵",
+          "lantern 🏮"
+        ],
+        "answer": 0,
+        "explanation": "Teamwork تعني العمل الجماعي والتعاون مع الأصدقاء."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: Choose the correct sentence: 'My brother ___ reading a story right now.'",
+        "options": [
+          "is 📖",
+          "are 📖",
+          "am 📖",
+          "were 📖"
+        ],
+        "answer": 0,
+        "explanation": "My brother مفرد (he)، لذلك نستخدم معه is في المضارع المستمر."
+      },
+      {
+        "type": "mcq",
+        "prompt": "What is the opposite of 'turn left'?",
+        "options": [
+          "turn right ➡️",
+          "go up ⬆️",
+          "sit down 🪑",
+          "stand up 🧍"
+        ],
+        "answer": 0,
+        "explanation": "عكس اليسار (left) هو اليمين (right)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "I ___ very good at drawing pictures.",
+        "options": [
+          "am 🎨",
+          "is 🎨",
+          "are 🎨",
+          "be 🎨"
+        ],
+        "answer": 0,
+        "explanation": "الضمير I يأخذ دائماً am."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which word starts with the same sound as 'chair'?",
+        "options": [
+          "cheese 🧀",
+          "cat 🐱",
+          "sun ☀️",
+          "dog 🐶"
+        ],
+        "answer": 0,
+        "explanation": "كلتا الكلمتين chair وcheese تبدآن بصوت (ch)."
+      },
+      {
+        "type": "tf",
+        "prompt": "We use 'like + verb-ing' to talk about hobbies, such as 'I like swimming.'",
+        "options": [
+          "True ✅",
+          "False ❌"
+        ],
+        "answer": 0,
+        "explanation": "صحيح! بعد like نضيف ing للفعل عند الحديث عن الهوايات."
+      },
+      {
+        "type": "mcq",
+        "prompt": "My father's mother is my ___.",
+        "options": [
+          "grandmother 👵",
+          "aunt 👩",
+          "sister 👧",
+          "cousin 🧒"
+        ],
+        "answer": 0,
+        "explanation": "أم الأب أو أم الأم تُسمّى grandmother (الجدة)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Yesterday, we ___ at the beach with our family.",
+        "options": [
+          "were 🏖️",
+          "was 🏖️",
+          "are 🏖️",
+          "is 🏖️"
+        ],
+        "answer": 0,
+        "explanation": "كلمة Yesterday تدل على الماضي، ومع الضمير we نستخدم were."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: Maze — 'Last Friday, Sara ___ her grandmother and helped her bake a cake.'",
+        "options": [
+          "visited 🎂",
+          "visit 🎂",
+          "visiting 🎂",
+          "visits 🎂"
+        ],
+        "answer": 0,
+        "explanation": "Last Friday تدل على الماضي البسيط، والفعل المنتظم نضيف له ed ← visited."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Which month comes after March?",
+        "options": [
+          "April 📅",
+          "February 📅",
+          "January 📅",
+          "June 📅"
+        ],
+        "answer": 0,
+        "explanation": "ترتيب الأشهر: January, February, March, April."
+      },
+      {
+        "type": "mcq",
+        "prompt": "At the UAE National Day celebration, people wave ___.",
+        "options": [
+          "flags 🇦🇪",
+          "pencils ✏️",
+          "shoes 👟",
+          "pillows 🛏️"
+        ],
+        "answer": 0,
+        "explanation": "في احتفالات اليوم الوطني يرفع الناس الأعلام (flags)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Last night, Ali ___ very happy about his birthday gift.",
+        "options": [
+          "was 🎁",
+          "were 🎁",
+          "is 🎁",
+          "are 🎁"
+        ],
+        "answer": 0,
+        "explanation": "Ali مفرد في الماضي (Last night)، لذلك نستخدم was."
+      },
+      {
+        "type": "tf",
+        "prompt": "The past simple of the regular verb 'play' is 'played'.",
+        "options": [
+          "True ✅",
+          "False ❌"
+        ],
+        "answer": 0,
+        "explanation": "صحيح! الأفعال المنتظمة في الماضي البسيط نضيف لها ed مثل played."
+      },
+      {
+        "type": "mcq",
+        "prompt": "The camel is a famous animal that lives in the ___.",
+        "options": [
+          "desert 🐪",
+          "ocean 🌊",
+          "Arctic ❄️",
+          "jungle 🌴"
+        ],
+        "answer": 0,
+        "explanation": "الجمل يعيش في الصحراء (desert)."
+      },
+      {
+        "type": "mcq",
+        "prompt": "A giraffe is ___ than a fox.",
+        "options": [
+          "taller 🦒",
+          "tall 🦒",
+          "tallest 🦒",
+          "more tall 🦒"
+        ],
+        "answer": 0,
+        "explanation": "عند المقارنة بين شيئين (وجود than) نضيف er للصفة القصيرة ← taller."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: 'The cheetah is the ___ land animal in the world.'",
+        "options": [
+          "fastest 🐆",
+          "faster 🐆",
+          "fast 🐆",
+          "more fast 🐆"
+        ],
+        "answer": 0,
+        "explanation": "عند التفضيل (وجود the) نضيف est للصفة القصيرة ← the fastest."
+      },
+      {
+        "type": "mcq",
+        "prompt": "Camels ___ live for many days without drinking water.",
+        "options": [
+          "can 💧",
+          "can't 💧",
+          "is 💧",
+          "are 💧"
+        ],
+        "answer": 0,
+        "explanation": "الجمل يستطيع (can) البقاء أياماً طويلة دون ماء."
+      },
+      {
+        "type": "mcq",
+        "prompt": "🏛️ سؤال وزاري: Read: 'The ghaf tree has very long roots to find water under the sand.' Why does the ghaf tree have long roots?",
+        "options": [
+          "To find water under the sand 🌳",
+          "To fly in the sky 🦅",
+          "To swim in the sea 🐟",
+          "To make snow ❄️"
+        ],
+        "answer": 0,
+        "explanation": "من النص مباشرة: جذور شجرة الغاف الطويلة تساعدها في إيجاد الماء تحت الرمل."
+      },
+      {
+        "type": "tf",
+        "prompt": "A cactus stores water in its thick stem to survive in hot weather.",
+        "options": [
+          "True ✅",
+          "False ❌"
+        ],
+        "answer": 0,
+        "explanation": "صحيح! نبات الصبّار (cactus) يخزّن الماء في ساقه السميكة."
+      }
+    ]
+  },
+  "units": [
+    {
+      "id": "e1_u1",
+      "title": "Unit 1: Working Together (العمل معاً)",
+      "description": "المفردات المدرسية، الأفعال الحركية، المضارع المستمر (Present Continuous)، والاتجاهات!",
+      "color": "#ec4899",
+      "quickGuide": [
+        "Action Verbs & Teamwork: كلمات التعاون واللعب مثل share (يشارك)، help (يساعد)، clap (يصفق)، jump (يقفز)، climb (يتسلق).",
+        "Present Continuous (المضارع المستمر): نستخدم am / is / are + verb-ing لوصف ما يحدث الآن (now / Look!).",
+        "Likes & Abilities: نستخدم (I like + verb-ing) للتعبير عن الهوايات، و(good at + verb-ing) للمهارات.",
+        "Directions: الاتجاهات الأساسية: up (أعلى)، down (أسفل)، left (يسار)، right (يمين)."
+      ],
+      "lessons": [
+        {
+          "id": "g3_eng_t1_u1_l1",
+          "title": "Lesson 1: Classroom & Teamwork Vocabulary",
+          "icon": "🤝",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "When we work together and help each other, we show ___.",
+              "options": [
+                "teamwork 🤝",
+                "sleep 😴",
+                "rain 🌧️",
+                "sand 🏜️"
+              ],
+              "answer": 0,
+              "explanation": "Teamwork تعني العمل الجماعي والتعاون."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which action means hitting your hands together to show you are happy?",
+              "options": [
+                "clap 👏",
+                "climb 🧗",
+                "sleep 😴",
+                "eat 🍎"
+              ],
+              "answer": 0,
+              "explanation": "Clap تعني يصفّق."
+            },
+            {
+              "type": "mcq",
+              "prompt": "In our classroom, we ___ our crayons with our friends.",
+              "options": [
+                "share 🖍️",
+                "throw 🗑️",
+                "break 💔",
+                "hide 🙈"
+              ],
+              "answer": 0,
+              "explanation": "Share تعني يتشارك مع الأصدقاء."
+            },
+            {
+              "type": "tf",
+              "prompt": "The word 'playground' means the place at school where children play.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! Playground هي ساحة اللعب في المدرسة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which word is an action verb (فعل حركة)?",
+              "options": [
+                "jump 🦘",
+                "table 🪑",
+                "blue 🔵",
+                "pencil ✏️"
+              ],
+              "answer": 0,
+              "explanation": "Jump (يقفز) فعل حركة، بينما الباقي أسماء وألوان."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the best word: 'Please ___ me carry these heavy books.'",
+              "options": [
+                "help 📚",
+                "jump 📚",
+                "clap 📚",
+                "swim 📚"
+              ],
+              "answer": 0,
+              "explanation": "Help تعني يساعد: ساعدني من فضلك في حمل الكتب الثقيلة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Omar and Zaid are building a big tower together. Omar gives Zaid the blocks.' What are they doing?",
+              "options": [
+                "Working together as a team 🧱",
+                "Going to sleep 😴",
+                "Eating lunch 🥪",
+                "Driving a bus 🚌"
+              ],
+              "answer": 0,
+              "explanation": "من النص: عمر وزيد يتعاونان معاً لبناء برج كفريق واحد."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u1_l2",
+          "title": "Lesson 2: Present Continuous (am / is / are + ing)",
+          "icon": "🏃",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Look! The boy ___ running very fast.",
+              "options": [
+                "is 🏃",
+                "are 🏃",
+                "am 🏃",
+                "be 🏃"
+              ],
+              "answer": 0,
+              "explanation": "The boy مفرد (he)، فنستخدم is + verb-ing."
+            },
+            {
+              "type": "mcq",
+              "prompt": "I ___ doing my English homework now.",
+              "options": [
+                "am 📝",
+                "is 📝",
+                "are 📝",
+                "were 📝"
+              ],
+              "answer": 0,
+              "explanation": "الضمير I يأخذ دائماً am."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The students ___ singing a nice song in class.",
+              "options": [
+                "are 🎵",
+                "is 🎵",
+                "am 🎵",
+                "was 🎵"
+              ],
+              "answer": 0,
+              "explanation": "The students جمع (they)، فنستخدم are."
+            },
+            {
+              "type": "tf",
+              "prompt": "We add '-ing' to the verb in the Present Continuous, such as 'She is reading.'",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! المضارع المستمر يتكون من am/is/are + الفعل مضافاً له ing."
+            },
+            {
+              "type": "mcq",
+              "prompt": "What are they doing? — They ___ painting a picture.",
+              "options": [
+                "are painting 🎨",
+                "is painting 🎨",
+                "paints 🎨",
+                "painted 🎨"
+              ],
+              "answer": 0,
+              "explanation": "مع الضمير They نستخدم are painting."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Listen! The birds ___ in the tree right now.'",
+              "options": [
+                "are singing 🐦",
+                "is singing 🐦",
+                "sing 🐦",
+                "sang 🐦"
+              ],
+              "answer": 0,
+              "explanation": "كلمة Listen! وright now تدلان على المضارع المستمر، وbirds جمع فنختار are singing."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct question: '___ Sara playing with her rope?'",
+              "options": [
+                "Is 🪢",
+                "Are 🪢",
+                "Am 🪢",
+                "Do 🪢"
+              ],
+              "answer": 0,
+              "explanation": "في السؤال بالمضارع المستمر مع المفرد (Sara) نبدأ بـ Is."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u1_l3",
+          "title": "Lesson 3: Likes, Hobbies & Good At",
+          "icon": "🎨",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "I like ___ football with my friends after school.",
+              "options": [
+                "playing ⚽",
+                "play ⚽",
+                "played ⚽",
+                "plays ⚽"
+              ],
+              "answer": 0,
+              "explanation": "بعد like نستخدم الفعل مع ing ← like playing."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Huda is very good ___ swimming.",
+              "options": [
+                "at 🏊",
+                "on 🏊",
+                "under 🏊",
+                "between 🏊"
+              ],
+              "answer": 0,
+              "explanation": "التعبير الصحيح هو good at (جيد في)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which sentence is correct?",
+              "options": [
+                "He likes drawing animals. 🦁",
+                "He like drawing animals. 🦁",
+                "He likes draw animals. 🦁",
+                "He liking draw animals. 🦁"
+              ],
+              "answer": 0,
+              "explanation": "مع He نضيف s للفعل (likes) ثم الفعل مع ing (drawing)."
+            },
+            {
+              "type": "tf",
+              "prompt": "The question 'What do you like doing?' asks about your favourite activities.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! هذا السؤال يسأل عما تحب فعله من أنشطة وهوايات."
+            },
+            {
+              "type": "mcq",
+              "prompt": "My sister doesn't like ___ early on Saturday.",
+              "options": [
+                "waking up ⏰",
+                "wake up ⏰",
+                "wakes up ⏰",
+                "woke up ⏰"
+              ],
+              "answer": 0,
+              "explanation": "بعد doesn't like أيضاً نستخدم الفعل مع ing ← waking up."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Ali is good at ___ fast in races.'",
+              "options": [
+                "running 🏃",
+                "run 🏃",
+                "runs 🏃",
+                "ran 🏃"
+              ],
+              "answer": 0,
+              "explanation": "بعد good at يأتي الفعل مضافاً له ing ← running."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Mona likes reading and painting, but she doesn't like climbing.' What does Mona enjoy?",
+              "options": [
+                "Reading and painting 📖",
+                "Climbing trees 🌳",
+                "Playing tennis 🎾",
+                "Cooking soup 🍲"
+              ],
+              "answer": 0,
+              "explanation": "النص يذكر بوضوح أن منى تحب القراءة والرسم (reading and painting)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u1_l4",
+          "title": "Lesson 4: Directions & Movement",
+          "icon": "🧭",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "What is the opposite of 'up' (أعلى)?",
+              "options": [
+                "down ⬇️",
+                "left ⬅️",
+                "right ➡️",
+                "fast ⚡"
+              ],
+              "answer": 0,
+              "explanation": "عكس up (أعلى) هو down (أسفل)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "To go to the library, walk straight and turn ___.",
+              "options": [
+                "left ⬅️",
+                "blue 🔵",
+                "apple 🍎",
+                "happy 😊"
+              ],
+              "answer": 0,
+              "explanation": "Turn left تعني انعطف يساراً."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Look ___! There is a colourful bird in the sky.",
+              "options": [
+                "up ⬆️",
+                "under ⬇️",
+                "between ↔️",
+                "inside 📦"
+              ],
+              "answer": 0,
+              "explanation": "الطائر في السماء، فنقول Look up (انظر للأعلى)."
+            },
+            {
+              "type": "tf",
+              "prompt": "The words 'left' and 'right' help us give directions.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! Left (يسار) وRight (يمين) تُستخدمان لإعطاء الاتجاهات."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Move ___ the circle to play the game.",
+              "options": [
+                "around 🔄",
+                "apple 🍎",
+                "chair 🪑",
+                "desk 🏫"
+              ],
+              "answer": 0,
+              "explanation": "Around تعني حول الدائرة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: 'Go ___ the stairs carefully so you don't fall.'",
+              "options": [
+                "down 🪜",
+                "left 🪜",
+                "purple 🪜",
+                "quiet 🪜"
+              ],
+              "answer": 0,
+              "explanation": "انزل الدرج بحذر (Go down the stairs)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Where is the red ball? It is moving ___ and down.",
+              "options": [
+                "up ⚽",
+                "yellow ⚽",
+                "pen ⚽",
+                "book ⚽"
+              ],
+              "answer": 0,
+              "explanation": "التعبير المتلازم هو up and down (صعوداً وهبوطاً)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u1_l5",
+          "title": "Lesson 5: Phonics (ch / sh) & Reading Comprehension",
+          "icon": "📖",
+          "gemsReward": 20,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Which word starts with the 'sh' sound?",
+              "options": [
+                "ship 🚢",
+                "chair 🪑",
+                "cat 🐱",
+                "hat 🎩"
+              ],
+              "answer": 0,
+              "explanation": "كلمة ship (سفينة) تبدأ بصوت (sh)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which word ends with the 'ch' sound?",
+              "options": [
+                "lunch 🥪",
+                "fish 🐟",
+                "wash 🧼",
+                "brush 🪥"
+              ],
+              "answer": 0,
+              "explanation": "كلمة lunch (غداء) تنتهي بصوت (ch)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Complete the spelling: '___oes' (أحذية).",
+              "options": [
+                "sh (shoes) 👟",
+                "ch 👟",
+                "th 👟",
+                "wh 👟"
+              ],
+              "answer": 0,
+              "explanation": "الأحذية تُكتب shoes وتبدأ بـ sh."
+            },
+            {
+              "type": "tf",
+              "prompt": "The words 'fish', 'dish', and 'wish' all rhyme and end with 'sh'.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! جميعها تنتهي بـ ish ولها نفس القافية وصوت sh."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which word has the 'ch' sound?",
+              "options": [
+                "teacher 👩‍🏫",
+                "shoe 👟",
+                "shell 🐚",
+                "sheep 🐑"
+              ],
+              "answer": 0,
+              "explanation": "كلمة teacher (معلمة) تحتوي في وسطها على صوت ch."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Every morning, Grade 3 students stand in a line and sing the UAE National Anthem together.' When do they sing the anthem?",
+              "options": [
+                "Every morning 🌅",
+                "At midnight 🌙",
+                "On Friday night 🌌",
+                "During lunch 🥪"
+              ],
+              "answer": 0,
+              "explanation": "من النص مباشرة: يغنون النشيد الوطني كل صباح (Every morning)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correctly spelled word for (معلم):",
+              "options": [
+                "teacher 👩‍🏫",
+                "teasher 👩‍🏫",
+                "teacer 👩‍🏫",
+                "teecher 👩‍🏫"
+              ],
+              "answer": 0,
+              "explanation": "الإملاء الصحيح لكلمة معلم هو teacher."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1_u2",
+      "title": "Unit 2: Family and Memories (العائلة والذكريات)",
+      "description": "أفراد العائلة، الاحتفالات، الفعل الماضي البسيط (was / were و -ed)، والأشهر والتواريخ!",
+      "color": "#f59e0b",
+      "quickGuide": [
+        "Family Vocabulary: grandfather (جد)، grandmother (جدة)، uncle (عم/خال)، aunt (عمة/خالة)، cousin (ابن/بنت العم أو الخال).",
+        "Past Simple (was / were): نستخدم was مع المفرد (I, he, she, it)، وwere مع الجمع (you, we, they).",
+        "Regular Past Verbs: نضيف -ed للفعل المنتظم للتعبير عن الماضي (yesterday / last week) مثل played, visited, watched.",
+        "Months & Ordinal Numbers: نستخدم الأعداد الترتيبية للتواريخ: 1st (first), 2nd (second), 3rd (third)."
+      ],
+      "lessons": [
+        {
+          "id": "g3_eng_t1_u2_l1",
+          "title": "Lesson 1: Family Tree Vocabulary",
+          "icon": "👨‍👩‍👧‍👦",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "My mother's brother is my ___.",
+              "options": [
+                "uncle 👨",
+                "aunt 👩",
+                "grandfather 👴",
+                "sister 👧"
+              ],
+              "answer": 0,
+              "explanation": "أخ الأم (الخال) أو أخ الأب (العم) يُسمّى uncle."
+            },
+            {
+              "type": "mcq",
+              "prompt": "My father's sister is my ___.",
+              "options": [
+                "aunt 👩",
+                "uncle 👨",
+                "brother 👦",
+                "grandmother 👵"
+              ],
+              "answer": 0,
+              "explanation": "أخت الأب (العمة) أو أخت الأم (الخالة) تُسمّى aunt."
+            },
+            {
+              "type": "mcq",
+              "prompt": "My uncle's son or daughter is my ___.",
+              "options": [
+                "cousin 🧒",
+                "parent 👨",
+                "teacher 👩‍🏫",
+                "grandfather 👴"
+              ],
+              "answer": 0,
+              "explanation": "ابن أو ابنة العم أو الخال يُسمّى cousin."
+            },
+            {
+              "type": "tf",
+              "prompt": "Your 'grandparents' are your grandmother and your grandfather.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! Grandparents تعني الجد والجدة معاً."
+            },
+            {
+              "type": "mcq",
+              "prompt": "My mother and my father are my ___.",
+              "options": [
+                "parents 👨‍👩‍👧",
+                "cousins 🧒",
+                "aunts 👩",
+                "friends 🤝"
+              ],
+              "answer": 0,
+              "explanation": "الأب والأم معاً يُسمّيان parents (الوالدان)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Rashid has two brothers and one sister. His grandfather lives in Al Ain.' Where does Rashid's grandfather live?",
+              "options": [
+                "In Al Ain 🌴",
+                "In London 🇬🇧",
+                "At school 🏫",
+                "In the sea 🌊"
+              ],
+              "answer": 0,
+              "explanation": "النص يذكر بوضوح أن جد راشد يعيش في العين (In Al Ain)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct word: 'My ___ is very kind. He tells us old stories about the UAE.'",
+              "options": [
+                "grandfather 👴",
+                "sister 👧",
+                "aunt 👩",
+                "mother 👩"
+              ],
+              "answer": 0,
+              "explanation": "وجود الضمير He (للمذكر) وكلمة قصص قديمة يدل على grandfather (الجد)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u2_l2",
+          "title": "Lesson 2: Past Simple (was / were)",
+          "icon": "⏳",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Yesterday, I ___ at my grandmother's house.",
+              "options": [
+                "was 🏠",
+                "were 🏠",
+                "am 🏠",
+                "are 🏠"
+              ],
+              "answer": 0,
+              "explanation": "في الماضي مع الضمير I نستخدم was."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Last week, my friends ___ in the park.",
+              "options": [
+                "were 🌳",
+                "was 🌳",
+                "is 🌳",
+                "am 🌳"
+              ],
+              "answer": 0,
+              "explanation": "My friends جمع في الماضي، فنستخدم were."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The weather ___ sunny and warm yesterday.",
+              "options": [
+                "was ☀️",
+                "were ☀️",
+                "are ☀️",
+                "be ☀️"
+              ],
+              "answer": 0,
+              "explanation": "The weather مفرد (it) في الماضي ← was."
+            },
+            {
+              "type": "tf",
+              "prompt": "The negative of 'was' is 'wasn't', and the negative of 'were' is 'weren't'.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! للنفي نستخدم wasn't للمفرد وweren't للجمع."
+            },
+            {
+              "type": "mcq",
+              "prompt": "___ you at school yesterday? — Yes, I was.",
+              "options": [
+                "Were 🏫",
+                "Was 🏫",
+                "Is 🏫",
+                "Am 🏫"
+              ],
+              "answer": 0,
+              "explanation": "الضمير you يأخذ دائماً were في الماضي."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Last Friday, the party ___ amazing and all the children ___ happy.'",
+              "options": [
+                "was / were 🎉",
+                "were / was 🎉",
+                "is / are 🎉",
+                "was / was 🎉"
+              ],
+              "answer": 0,
+              "explanation": "The party مفرد ← was، وall the children جمع ← were."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct sentence in the past:",
+              "options": [
+                "We were at the museum last Monday. 🏛️",
+                "We was at the museum last Monday. 🏛️",
+                "We are at the museum last Monday. 🏛️",
+                "We is at the museum last Monday. 🏛️"
+              ],
+              "answer": 0,
+              "explanation": "مع We في الماضي (last Monday) نستخدم were."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u2_l3",
+          "title": "Lesson 3: Regular Past Simple Verbs (-ed)",
+          "icon": "📝",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Yesterday, Hamad ___ football with his cousins.",
+              "options": [
+                "played ⚽",
+                "play ⚽",
+                "playing ⚽",
+                "plays ⚽"
+              ],
+              "answer": 0,
+              "explanation": "Yesterday تدل على الماضي البسيط، فنضيف ed للفعل ← played."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Last night, we ___ a funny cartoon on TV.",
+              "options": [
+                "watched 📺",
+                "watch 📺",
+                "watching 📺",
+                "watches 📺"
+              ],
+              "answer": 0,
+              "explanation": "Last night ماضٍ، إذن watched."
+            },
+            {
+              "type": "mcq",
+              "prompt": "My mother ___ delicious luqaimat for Eid.",
+              "options": [
+                "cooked 🍯",
+                "cook 🍯",
+                "cooking 🍯",
+                "cooks 🍯"
+              ],
+              "answer": 0,
+              "explanation": "الفعل المنتظم cook في الماضي يصبح cooked."
+            },
+            {
+              "type": "tf",
+              "prompt": "We add '-ed' to regular verbs like 'help → helped' and 'walk → walked' to talk about the past.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! الأفعال المنتظمة تأخذ -ed في الماضي البسيط."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Last weekend, Mariam ___ her room and helped her mum.",
+              "options": [
+                "cleaned 🧹",
+                "clean 🧹",
+                "cleaning 🧹",
+                "cleans 🧹"
+              ],
+              "answer": 0,
+              "explanation": "Last weekend تدل على الماضي ← cleaned."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'On Eid morning, Ali ___ his grandparents and kissed their heads.'",
+              "options": [
+                "visited 🌙",
+                "visit 🌙",
+                "visiting 🌙",
+                "visits 🌙"
+              ],
+              "answer": 0,
+              "explanation": "الجملة في الماضي (kissed)، إذن نختار visited."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Which sentence is in the Past Simple?",
+              "options": [
+                "She painted a UAE flag yesterday. 🇦🇪",
+                "She is painting a UAE flag now. 🇦🇪",
+                "She paints flags every day. 🇦🇪",
+                "She will paint a flag tomorrow. 🇦🇪"
+              ],
+              "answer": 0,
+              "explanation": "وجود painted وyesterday يدل على الماضي البسيط."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u2_l4",
+          "title": "Lesson 4: Celebrations & Traditions",
+          "icon": "🎉",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "What do we celebrate on December 2nd in the UAE?",
+              "options": [
+                "UAE National Day (Eid Al Etihad) 🇦🇪",
+                "First day of winter ❄️",
+                "April Fools' Day 🤡",
+                "Summer holiday ☀️"
+              ],
+              "answer": 0,
+              "explanation": "نحتفل بعيد الاتحاد (اليوم الوطني الإماراتي) في الثاني من ديسمبر."
+            },
+            {
+              "type": "mcq",
+              "prompt": "At a birthday party, people often blow out ___ on the cake.",
+              "options": [
+                "candles 🎂",
+                "pencils ✏️",
+                "spoons 🥄",
+                "books 📚"
+              ],
+              "answer": 0,
+              "explanation": "نطفئ الشموع (candles) فوق كعكة عيد الميلاد."
+            },
+            {
+              "type": "mcq",
+              "prompt": "During Eid celebrations, children receive nice ___ and wear new clothes.",
+              "options": [
+                "gifts 🎁",
+                "homework 📝",
+                "storms ⛈️",
+                "rocks 🪨"
+              ],
+              "answer": 0,
+              "explanation": "يتبادل الناس الهدايا (gifts) في الأعياد."
+            },
+            {
+              "type": "tf",
+              "prompt": "Fireworks light up the sky at night during big celebrations.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! الألعاب النارية (fireworks) تضيء السماء في الاحتفالات الكبرى."
+            },
+            {
+              "type": "mcq",
+              "prompt": "People sit together and eat traditional ___ with their family.",
+              "options": [
+                "food 🍽️",
+                "shoes 👟",
+                "cars 🚗",
+                "clouds ☁️"
+              ],
+              "answer": 0,
+              "explanation": "Traditional food تعني الطعام الشعبي التقليدي."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'On Eid Al Fitr, Fatima wore a new dress and shared sweets with her neighbours.' What did Fatima share?",
+              "options": [
+                "Sweets 🍬",
+                "Books 📚",
+                "Toys 🧸",
+                "Flags 🇦🇪"
+              ],
+              "answer": 0,
+              "explanation": "النص يذكر أنها شاركت الحلويات (sweets) مع جيرانها."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the best word: 'We decorated our house with red, green, white, and black ___.'",
+              "options": [
+                "balloons 🎈",
+                "fish 🐟",
+                "sandals 🩴",
+                "trees 🌳"
+              ],
+              "answer": 0,
+              "explanation": "الألوان الأربعة هي ألوان علم الإمارات، ونزيّن المنزل بالبالونات (balloons)."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u2_l5",
+          "title": "Lesson 5: Months, Dates & Ordinal Numbers",
+          "icon": "📅",
+          "gemsReward": 20,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "How many months are there in one year?",
+              "options": [
+                "12 months 📅",
+                "7 months 📅",
+                "10 months 📅",
+                "30 months 📅"
+              ],
+              "answer": 0,
+              "explanation": "في السنة الواحدة 12 شهراً."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which month is the FIRST month of the year?",
+              "options": [
+                "January 1️⃣",
+                "December 🎄",
+                "May 🌸",
+                "July ☀️"
+              ],
+              "answer": 0,
+              "explanation": "يناير (January) هو الشهر الأول في السنة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "How do we write the ordinal number for '1st' in words?",
+              "options": [
+                "first 🥇",
+                "one 1️⃣",
+                "second 🥈",
+                "third 🥉"
+              ],
+              "answer": 0,
+              "explanation": "1st تُكتب first، و2nd تُكتب second، و3rd تُكتب third."
+            },
+            {
+              "type": "tf",
+              "prompt": "December is the last (12th) month of the year.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! ديسمبر هو الشهر الثاني عشر والأخير في السنة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "What comes right after 'second (2nd)'?",
+              "options": [
+                "third (3rd) 🥉",
+                "first (1st) 🥇",
+                "fifth (5th) 5️⃣",
+                "tenth (10th) 🔟"
+              ],
+              "answer": 0,
+              "explanation": "الترتيب: first, second, third."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Which month comes between June and August?",
+              "options": [
+                "July 📅",
+                "May 📅",
+                "September 📅",
+                "April 📅"
+              ],
+              "answer": 0,
+              "explanation": "ترتيب أشهر الصيف: June, July, August."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct date for UAE National Day:",
+              "options": [
+                "2nd of December 🇦🇪",
+                "1st of January 🇦🇪",
+                "5th of May 🇦🇪",
+                "10th of March 🇦🇪"
+              ],
+              "answer": 0,
+              "explanation": "عيد الاتحاد الإماراتي في الثاني من ديسمبر (2nd of December)."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e1_u3",
+      "title": "Unit 3: The UAE Desert (صحراء الإمارات)",
+      "description": "حيوانات ونباتات الصحراء، صفات المقارنة والتفضيل (-er / -est)، واستخدام (can / can't)!",
+      "color": "#10b981",
+      "quickGuide": [
+        "Desert Wildlife: camel (جمل)، Arabian oryx (المها العربي)، fennec fox (ثعلب الصحراء)، falcon (صقر)، ghaf tree (شجرة الغاف)، cactus (صبّار).",
+        "Comparatives (المقارنة بين اثنين): نضيف -er للصفة القصيرة + than (مثل: taller than, faster than, hotter than).",
+        "Superlatives (التفضيل على الكل): نضع the + الصفة القصيرة + est (مثل: the tallest, the fastest, the hottest).",
+        "Can / Can't: نستخدم can للاستطاعة وcan't لعدم الاستطاعة، ويأتي بعدهما الفعل بدون أي إضافات (base verb)."
+      ],
+      "lessons": [
+        {
+          "id": "g3_eng_t1_u3_l1",
+          "title": "Lesson 1: Desert Animals & Plants",
+          "icon": "🐪",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Which bird is the national bird of the UAE and flies very fast?",
+              "options": [
+                "falcon 🦅",
+                "penguin 🐧",
+                "duck 🦆",
+                "chicken 🐔"
+              ],
+              "answer": 0,
+              "explanation": "الصقر (falcon) هو الطائر الوطني لدولة الإمارات."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The ___ is a white desert animal with long straight horns.",
+              "options": [
+                "Arabian oryx 🦌",
+                "polar bear 🐻‍❄️",
+                "whale 🐋",
+                "frog 🐸"
+              ],
+              "answer": 0,
+              "explanation": "المها العربي (Arabian oryx) حيوان صحراوي إماراتي شهير بقرونه الطويلة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "What is the national tree of the UAE that grows in the desert?",
+              "options": [
+                "ghaf tree 🌳",
+                "apple tree 🍎",
+                "pine tree 🌲",
+                "banana tree 🍌"
+              ],
+              "answer": 0,
+              "explanation": "شجرة الغاف (ghaf tree) هي الشجرة الوطنية لدولة الإمارات."
+            },
+            {
+              "type": "tf",
+              "prompt": "A camel has a hump on its back and wide feet for walking on sand.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! الجمل له سنام (hump) وخفّ عريض للمشي على الرمال."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The desert weather in the UAE is usually very ___ and dry in summer.",
+              "options": [
+                "hot ☀️",
+                "snowy ❄️",
+                "icy 🧊",
+                "freezing 🥶"
+              ],
+              "answer": 0,
+              "explanation": "طقس الصحراء صيفاً حار (hot) وجاف (dry)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Fennec foxes have very big ears. Their big ears help them stay cool in the hot desert.' Why do fennec foxes have big ears?",
+              "options": [
+                "To help them stay cool 🦊",
+                "To swim in rivers 🌊",
+                "To fly over mountains 🏔️",
+                "To climb tall buildings 🏙️"
+              ],
+              "answer": 0,
+              "explanation": "من النص مباشرة: الأذنان الكبيرتان تساعدان ثعلب الصحراء على البقاء بارداً (stay cool)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Which animal lives in the desert?",
+              "options": [
+                "jerboa (desert mouse) 🐭",
+                "shark 🦈",
+                "penguin 🐧",
+                "dolphin 🐬"
+              ],
+              "answer": 0,
+              "explanation": "اليربوع (jerboa) حيوان صحراوي، بينما البقية بحرية أو قطبية."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u3_l2",
+          "title": "Lesson 2: Comparatives (-er + than)",
+          "icon": "⚖️",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "A camel is ___ than a fox.",
+              "options": [
+                "bigger 🐪",
+                "big 🐪",
+                "biggest 🐪",
+                "more big 🐪"
+              ],
+              "answer": 0,
+              "explanation": "عند المقارنة مع than نضاعف الحرف الأخير في big ونضيف er ← bigger."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The desert is ___ than the Arctic.",
+              "options": [
+                "hotter ☀️",
+                "hot ☀️",
+                "hottest ☀️",
+                "cold ❄️"
+              ],
+              "answer": 0,
+              "explanation": "الصحراء أحرّ من القطب الشمالي: hotter than."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A falcon is ___ than a tortoise.",
+              "options": [
+                "faster 🦅",
+                "fast 🦅",
+                "fastest 🦅",
+                "slow 🐢"
+              ],
+              "answer": 0,
+              "explanation": "الصقر أسرع من السلحفاة ← faster than."
+            },
+            {
+              "type": "tf",
+              "prompt": "When we compare TWO things with a short adjective, we add '-er' and use 'than'.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! للمقارنة بين اثنين: الصفة + er + than."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A palm tree is ___ than a small cactus.",
+              "options": [
+                "taller 🌴",
+                "tall 🌴",
+                "tallest 🌴",
+                "shorter 🌴"
+              ],
+              "answer": 0,
+              "explanation": "شجرة النخيل أطول من الصبّار الصغير ← taller than."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'In the UAE, summer is ___ than winter.'",
+              "options": [
+                "hotter ☀️",
+                "hot ☀️",
+                "hottest ☀️",
+                "coldest ❄️"
+              ],
+              "answer": 0,
+              "explanation": "وجود than يدل على المقارنة بين فصلين، فنختار hotter."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct sentence:",
+              "options": [
+                "A snake is longer than a lizard. 🐍",
+                "A snake is long than a lizard. 🐍",
+                "A snake is longest than a lizard. 🐍",
+                "A snake is more long a lizard. 🐍"
+              ],
+              "answer": 0,
+              "explanation": "الصيغة الصحيحة للمقارنة هي longer than."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u3_l3",
+          "title": "Lesson 3: Superlatives (the + -est)",
+          "icon": "🏆",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Burj Khalifa is the ___ building in the world.",
+              "options": [
+                "tallest 🏙️",
+                "taller 🏙️",
+                "tall 🏙️",
+                "more tall 🏙️"
+              ],
+              "answer": 0,
+              "explanation": "مع the للتفضيل على الكل نضيف est ← the tallest."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The falcon is one of the ___ birds on Earth.",
+              "options": [
+                "fastest 🦅",
+                "faster 🦅",
+                "fast 🦅",
+                "slow 🐢"
+              ],
+              "answer": 0,
+              "explanation": "وجود the يدل على التفضيل ← the fastest."
+            },
+            {
+              "type": "mcq",
+              "prompt": "The blue whale is the ___ animal in the world.",
+              "options": [
+                "biggest 🐋",
+                "bigger 🐋",
+                "big 🐋",
+                "smallest 🐭"
+              ],
+              "answer": 0,
+              "explanation": "الحوت الأزرق هو الأضخم ← the biggest."
+            },
+            {
+              "type": "tf",
+              "prompt": "We always use 'the' before a superlative adjective like 'the smallest' or 'the hottest'.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! نضع the قبل صيغة التفضيل دائماً."
+            },
+            {
+              "type": "mcq",
+              "prompt": "An ant is one of the ___ insects we can see.",
+              "options": [
+                "smallest 🐜",
+                "smaller 🐜",
+                "small 🐜",
+                "tallest 🦒"
+              ],
+              "answer": 0,
+              "explanation": "النملة من أصغر الحشرات ← the smallest."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'August is usually the ___ month of the year in the UAE.'",
+              "options": [
+                "hottest ☀️",
+                "hotter ☀️",
+                "hot ☀️",
+                "cold ❄️"
+              ],
+              "answer": 0,
+              "explanation": "مع the وتفضيل شهر على كل أشهر السنة نختار hottest."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct superlative sentence:",
+              "options": [
+                "Jebel Jais is the highest mountain in the UAE. 🏔️",
+                "Jebel Jais is higher mountain in the UAE. 🏔️",
+                "Jebel Jais is the high mountain in the UAE. 🏔️",
+                "Jebel Jais is highest than mountain. 🏔️"
+              ],
+              "answer": 0,
+              "explanation": "الصيغة الصحيحة للتفضيل: the + highest."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u3_l4",
+          "title": "Lesson 4: Abilities in Nature (can / can't)",
+          "icon": "🦅",
+          "gemsReward": 15,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "A falcon ___ fly high in the sky.",
+              "options": [
+                "can 🦅",
+                "can't 🦅",
+                "is 🦅",
+                "are 🦅"
+              ],
+              "answer": 0,
+              "explanation": "الصقر يستطيع الطيران ← can fly."
+            },
+            {
+              "type": "mcq",
+              "prompt": "A camel ___ fly, but it can walk on hot sand.",
+              "options": [
+                "can't 🐪",
+                "can 🐪",
+                "isn't 🐪",
+                "am not 🐪"
+              ],
+              "answer": 0,
+              "explanation": "الجمل لا يستطيع الطيران ← can't fly."
+            },
+            {
+              "type": "mcq",
+              "prompt": "After 'can' or 'can't', we use the base verb: 'A lizard can ___ very fast.'",
+              "options": [
+                "run 🦎",
+                "running 🦎",
+                "ran 🦎",
+                "runs 🦎"
+              ],
+              "answer": 0,
+              "explanation": "بعد can يأتي الفعل في مصدره الأصلي بدون s أو ing ← run."
+            },
+            {
+              "type": "tf",
+              "prompt": "We ask about abilities using 'Can...?', such as 'Can a snake jump?'",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! نبدأ السؤال بـ Can للسؤال عن الاستطاعة."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Can fish live in the dry desert? — No, they ___.",
+              "options": [
+                "can't 🐟",
+                "can 🐟",
+                "aren't 🐟",
+                "don't 🐟"
+              ],
+              "answer": 0,
+              "explanation": "السؤال بدأ بـ Can، فالإجابة بالنفي تكون No, they can't."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Maze — 'Camels ___ close their nostrils to keep desert sand out.'",
+              "options": [
+                "can 🐪",
+                "can't 🐪",
+                "are 🐪",
+                "was 🐪"
+              ],
+              "answer": 0,
+              "explanation": "يستطيع الجمل إغلاق فتحتَي أنفه لحماية نفسه من رمال الصحراء ← can."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Choose the correct sentence:",
+              "options": [
+                "A jerboa can jump very high. 🐭",
+                "A jerboa can jumping very high. 🐭",
+                "A jerboa can jumps very high. 🐭",
+                "A jerboa can jumped very high. 🐭"
+              ],
+              "answer": 0,
+              "explanation": "بعد can نستخدم الفعل المجرد (jump) دون أي إضافات."
+            }
+          ]
+        },
+        {
+          "id": "g3_eng_t1_u3_l5",
+          "title": "Lesson 5: Reading & Writing About the Desert",
+          "icon": "🏜️",
+          "gemsReward": 20,
+          "questions": [
+            {
+              "type": "mcq",
+              "prompt": "Read: 'At night, the desert gets much cooler than during the day.' When is the desert cooler?",
+              "options": [
+                "At night 🌙",
+                "At noon ☀️",
+                "In the hot afternoon 🌡️",
+                "Never ❌"
+              ],
+              "answer": 0,
+              "explanation": "النص يوضح أن الصحراء تصبح أبرد في الليل (At night)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "What punctuation mark goes at the end of a question like 'Where do camels live___'",
+              "options": [
+                "Question mark (?) ❓",
+                "Full stop (.) 🔵",
+                "Comma (,) ✏️",
+                "Exclamation mark (!) ❗"
+              ],
+              "answer": 0,
+              "explanation": "ينتهي السؤال دائماً بعلامة استفهام (?)."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Which sentence uses capital letters correctly?",
+              "options": [
+                "I live in Abu Dhabi in the UAE. 🇦🇪",
+                "i live in abu dhabi in the uae. 🇦🇪",
+                "I live in abu dhabi in the UAE. 🇦🇪",
+                "i Live in Abu dhabi in the uae. 🇦🇪"
+              ],
+              "answer": 0,
+              "explanation": "الضمير I وأسماء المدن والدول (Abu Dhabi, UAE) تبدأ دائماً بحروف كبيرة."
+            },
+            {
+              "type": "tf",
+              "prompt": "An oasis is a green place in the desert where there is water and palm trees.",
+              "options": [
+                "True ✅",
+                "False ❌"
+              ],
+              "answer": 0,
+              "explanation": "صحيح! الواحة (oasis) مكان أخضر في الصحراء فيه ماء ونخيل."
+            },
+            {
+              "type": "mcq",
+              "prompt": "Choose the best connecting word: 'The desert is hot, ___ camels can live there easily.'",
+              "options": [
+                "but 🐪",
+                "or 🐪",
+                "because 🐪",
+                "at 🐪"
+              ],
+              "answer": 0,
+              "explanation": "نستخدم but (لكن) للربط بين فكرتين متقابلتين."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Read: 'Camels have long eyelashes to protect their eyes from blowing sand.' What protects a camel's eyes?",
+              "options": [
+                "Long eyelashes 🐪",
+                "Big wings 🦅",
+                "Short tails 🦊",
+                "Green leaves 🌿"
+              ],
+              "answer": 0,
+              "explanation": "الرموش الطويلة (long eyelashes) تحمي عيون الجمل من الرمال."
+            },
+            {
+              "type": "mcq",
+              "prompt": "🏛️ سؤال وزاري: Put the words in the correct order: (desert / in / foxes / live / the / .)",
+              "options": [
+                "Foxes live in the desert. 🦊",
+                "In the desert foxes live. 🦊",
+                "Live foxes the in desert. 🦊",
+                "The desert live in foxes. 🦊"
+              ],
+              "answer": 0,
+              "explanation": "الترتيب الصحيح للجملة الإنجليزية: الفاعل (Foxes) + الفعل (live) + المكان (in the desert)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

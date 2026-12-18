@@ -55,6 +55,32 @@
               "file": "./data/g3_math_t3.json"
             }
           ]
+        },
+        {
+          "id": "english",
+          "title": "اللغة الإنجليزية",
+          "icon": "🇬🇧",
+          "color": "#ec4899",
+          "terms": [
+            {
+              "id": "t1",
+              "title": "الفصل الأول",
+              "short": "الفصل 1",
+              "file": "./data/g3_english_t1.json"
+            },
+            {
+              "id": "t2",
+              "title": "الفصل الثاني",
+              "short": "الفصل 2",
+              "file": "./data/g3_english_t2.json"
+            },
+            {
+              "id": "t3",
+              "title": "الفصل الثالث",
+              "short": "الفصل 3",
+              "file": "./data/g3_english_t3.json"
+            }
+          ]
         }
       ]
     }
