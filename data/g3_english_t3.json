@@ -2,7 +2,7 @@
   "grade": "الصف الثالث",
   "subject": "اللغة الإنجليزية",
   "term": "الفصل الثالث",
-  "icon": "🇬🇧",
+  "icon": "",
   "finalExam": {
     "id": "g3_eng_t3_exam",
     "title": "الامتحان الشامل — اللغة الإنجليزية (الفصل الثالث)",
@@ -14,10 +14,10 @@
         "type": "mcq",
         "prompt": "A secret way of writing a message using numbers or symbols is called a ___.",
         "options": [
-          "code 🔐",
-          "fossil 🦴",
-          "oasis 🌴",
-          "skeleton 🦴"
+          "code",
+          "fossil",
+          "oasis",
+          "skeleton"
         ],
         "answer": 0,
         "explanation": "الشفرة السرية تُسمّى code."
@@ -26,22 +26,22 @@
         "type": "mcq",
         "prompt": "A tricky question that makes you think to guess the answer is a ___.",
         "options": [
-          "riddle 🧩",
-          "camel 🐪",
-          "elbow 💪",
-          "robot 🤖"
+          "riddle",
+          "camel",
+          "elbow",
+          "robot"
         ],
         "answer": 0,
         "explanation": "اللغز أو الفزورة تُسمّى riddle."
       },
       {
         "type": "mcq",
-        "prompt": "🏛️ سؤال وزاري: '___ solve this puzzle together!'",
+        "prompt": "سؤال وزاري: '___ solve this puzzle together!'",
         "options": [
-          "Let's 🧩",
-          "Let 🧩",
-          "Is 🧩",
-          "Are 🧩"
+          "Let's",
+          "Let",
+          "Is",
+          "Are"
         ],
         "answer": 0,
         "explanation": "لتقديم اقتراح نستخدم Let's + الفعل المجرد ← Let's solve."
@@ -50,10 +50,10 @@
         "type": "mcq",
         "prompt": "If A = 1, B = 2, C = 3, D = 4, E = 5, what word is (2 - 5 - 4)?",
         "options": [
-          "BED 🛏️",
-          "BAD 🛏️",
-          "DAD 🛏️",
-          "CAT 🐱"
+          "BED",
+          "BAD",
+          "DAD",
+          "CAT"
         ],
         "answer": 0,
         "explanation": "2=B, 5=E, 4=D ← الكلمة هي BED (سرير)."
@@ -62,10 +62,10 @@
         "type": "mcq",
         "prompt": "Solve the riddle: 'I have hands and a face, and I tell you the time. What am I?'",
         "options": [
-          "A clock ⏰",
-          "A giraffe 🦒",
-          "A book 📖",
-          "A spoon 🥄"
+          "A clock",
+          "A giraffe",
+          "A book",
+          "A spoon"
         ],
         "answer": 0,
         "explanation": "الساعة (clock) لها وجه وعقارب (hands) وتخبرنا بالوقت."
@@ -74,10 +74,10 @@
         "type": "mcq",
         "prompt": "Which word means 'a helpful hint that leads you to the answer'?",
         "options": [
-          "clue 🔍",
-          "shoe 👟",
-          "glue 🧴",
-          "blue 🔵"
+          "clue",
+          "shoe",
+          "glue",
+          "blue"
         ],
         "answer": 0,
         "explanation": "Clue تعني مفتاح الحل أو التلميح."
@@ -86,8 +86,8 @@
         "type": "tf",
         "prompt": "Morse code uses dots and dashes to send secret messages.",
         "options": [
-          "True ✅",
-          "False ❌"
+          "True",
+          "False"
         ],
         "answer": 0,
         "explanation": "صحيح! شفرة مورس تستخدم النقاط والشرطات لإرسال الرسائل."
@@ -96,10 +96,10 @@
         "type": "mcq",
         "prompt": "We use our ___ to smell flowers and delicious food.",
         "options": [
-          "nose 👃",
-          "ears 👂",
-          "knees 🦵",
-          "elbows 💪"
+          "nose",
+          "ears",
+          "knees",
+          "elbows"
         ],
         "answer": 0,
         "explanation": "نستخدم الأنف (nose) لحاسة الشم (smell)."
@@ -108,22 +108,22 @@
         "type": "mcq",
         "prompt": "You ___ brush your teeth twice every day to keep them healthy.",
         "options": [
-          "should 🪥",
-          "shouldn't 🪥",
-          "didn't 🪥",
-          "aren't 🪥"
+          "should",
+          "shouldn't",
+          "didn't",
+          "aren't"
         ],
         "answer": 0,
         "explanation": "للنصيحة الإيجابية نستخدم should (ينبغي أن)."
       },
       {
         "type": "mcq",
-        "prompt": "🏛️ سؤال وزاري: Maze — 'You ___ eat too many sweets because they are bad for your teeth.'",
+        "prompt": "سؤال وزاري: Maze — 'You ___ eat too many sweets because they are bad for your teeth.'",
         "options": [
-          "shouldn't 🍬",
-          "should 🍬",
-          "can 🍬",
-          "are 🍬"
+          "shouldn't",
+          "should",
+          "can",
+          "are"
         ],
         "answer": 0,
         "explanation": "للنصيحة بالامتناع عن عادة غير صحية نستخدم shouldn't."
@@ -132,10 +132,10 @@
         "type": "mcq",
         "prompt": "Which organ pumps blood around your whole body?",
         "options": [
-          "heart ❤️",
-          "finger ☝️",
-          "tooth 🦷",
-          "hair 💇"
+          "heart",
+          "finger",
+          "tooth",
+          "hair"
         ],
         "answer": 0,
         "explanation": "القلب (heart) يضخ الدم إلى جميع أنحاء الجسم."
@@ -144,10 +144,10 @@
         "type": "mcq",
         "prompt": "___ your hands with soap before eating lunch!",
         "options": [
-          "Wash 🧼",
-          "Washed 🧼",
-          "Washing 🧼",
-          "Washes 🧼"
+          "Wash",
+          "Washed",
+          "Washing",
+          "Washes"
         ],
         "answer": 0,
         "explanation": "في صيغة الأمر (Imperative) نبدأ الجملة بالفعل المجرد ← Wash."
@@ -156,10 +156,10 @@
         "type": "mcq",
         "prompt": "Which food group gives us lots of vitamins to stay healthy?",
         "options": [
-          "Fruits and vegetables 🥦",
-          "Sweets and candy 🍭",
-          "Soda drinks 🥤",
-          "Crisps only 🍟"
+          "Fruits and vegetables",
+          "Sweets and candy",
+          "Soda drinks",
+          "Crisps only"
         ],
         "answer": 0,
         "explanation": "الفواكه والخضروات غنية بالفيتامينات المفيدة."
@@ -168,8 +168,8 @@
         "type": "tf",
         "prompt": "Humans have five main senses: sight, hearing, smell, taste, and touch.",
         "options": [
-          "True ✅",
-          "False ❌"
+          "True",
+          "False"
         ],
         "answer": 0,
         "explanation": "صحيح! الحواس الخمس هي: البصر، السمع، الشم، التذوق، واللمس."
@@ -178,10 +178,10 @@
         "type": "mcq",
         "prompt": "In the future, smart robots ___ help people clean houses.",
         "options": [
-          "will 🤖",
-          "did 🤖",
-          "was 🤖",
-          "were 🤖"
+          "will",
+          "did",
+          "was",
+          "were"
         ],
         "answer": 0,
         "explanation": "للحديث عن المستقبل (In the future) نستخدم will + الفعل المجرد."
@@ -190,22 +190,22 @@
         "type": "mcq",
         "prompt": "Tomorrow, we ___ go on a school trip to the planetarium.",
         "options": [
-          "will 🪐",
-          "went 🪐",
-          "did 🪐",
-          "were 🪐"
+          "will",
+          "went",
+          "did",
+          "were"
         ],
         "answer": 0,
         "explanation": "كلمة Tomorrow (غداً) تدل على المستقبل ← will go."
       },
       {
         "type": "mcq",
-        "prompt": "🏛️ سؤال وزاري: Maze — 'I think flying cars will ___ very common in the future.'",
+        "prompt": "سؤال وزاري: Maze — 'I think flying cars will ___ very common in the future.'",
         "options": [
-          "be 🚗",
-          "are 🚗",
-          "is 🚗",
-          "was 🚗"
+          "be",
+          "are",
+          "is",
+          "was"
         ],
         "answer": 0,
         "explanation": "بعد will يأتي الفعل في مصدره الأصلي، ومصدر am/is/are هو be."
@@ -214,22 +214,22 @@
         "type": "mcq",
         "prompt": "A robot that is very, very small is called ___.",
         "options": [
-          "tiny 🐜",
-          "giant 🐘",
-          "huge 🐋",
-          "enormous 🦕"
+          "tiny",
+          "giant",
+          "huge",
+          "enormous"
         ],
         "answer": 0,
         "explanation": "Tiny تعني صغير جداً (ضئيل)."
       },
       {
         "type": "mcq",
-        "prompt": "🏛️ سؤال وزاري: Read: 'In the fable of the Lion and the Mouse, the tiny mouse chewed the ropes to set the big lion free.' What is the lesson of this story?",
+        "prompt": "سؤال وزاري: Read: 'In the fable of the Lion and the Mouse, the tiny mouse chewed the ropes to set the big lion free.' What is the lesson of this story?",
         "options": [
-          "Even small friends can be great helpers 🐭",
-          "Lions can fly 🦁",
-          "Mice are bigger than lions ⚖️",
-          "Never help anyone ❌"
+          "Even small friends can be great helpers",
+          "Lions can fly",
+          "Mice are bigger than lions",
+          "Never help anyone"
         ],
         "answer": 0,
         "explanation": "العبرة من القصة أن الأصدقاء الصغار أيضاً يستطيعون تقديم مساعدة عظيمة."
@@ -238,8 +238,8 @@
         "type": "tf",
         "prompt": "The opposite of 'enormous' (huge) is 'tiny' (very small).",
         "options": [
-          "True ✅",
-          "False ❌"
+          "True",
+          "False"
         ],
         "answer": 0,
         "explanation": "صحيح! Enormous تعني ضخم جداً وعكسها tiny (صغير جداً)."
@@ -262,17 +262,17 @@
         {
           "id": "g3_eng_t3_u7_l1",
           "title": "Lesson 1: Puzzles, Clues & Secret Codes",
-          "icon": "🔐",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "When you find the right answer to a puzzle, you ___ it.",
               "options": [
-                "solve ✅",
-                "break ❌",
-                "eat 🍎",
-                "sleep 😴"
+                "solve",
+                "break",
+                "eat",
+                "sleep"
               ],
               "answer": 0,
               "explanation": "Solve تعني يحلّ اللغز أو المسألة."
@@ -281,10 +281,10 @@
               "type": "mcq",
               "prompt": "A message that only special people can read is a ___ message.",
               "options": [
-                "secret 🔐",
-                "loud 🔊",
-                "wet 💧",
-                "hungry 🍽️"
+                "secret",
+                "loud",
+                "wet",
+                "hungry"
               ],
               "answer": 0,
               "explanation": "Secret message تعني رسالة سرية."
@@ -293,10 +293,10 @@
               "type": "mcq",
               "prompt": "A detective looks for a ___ to solve a mystery.",
               "options": [
-                "clue 🔍",
-                "sandwich 🥪",
-                "pillow 🛏️",
-                "cloud ☁️"
+                "clue",
+                "sandwich",
+                "pillow",
+                "cloud"
               ],
               "answer": 0,
               "explanation": "Clue تعني دليل أو تلميح."
@@ -305,8 +305,8 @@
               "type": "tf",
               "prompt": "In a maze puzzle, you try to find the right path from start to finish.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! المتاهة (maze) لغز تبحث فيه عن المسار الصحيح للنهاية."
@@ -315,34 +315,34 @@
               "type": "mcq",
               "prompt": "Ancient Egyptians used pictures and ___ called hieroglyphs to write.",
               "options": [
-                "symbols 🏺",
-                "phones 📱",
-                "cars 🚗",
-                "pencils ✏️"
+                "symbols",
+                "phones",
+                "cars",
+                "pencils"
               ],
               "answer": 0,
               "explanation": "الهيروغليفية استخدمت الصور والرموز (symbols)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Decode this message using A=1, B=2, C=3, D=4, T=20: What word is (3 - 1 - 20)?",
+              "prompt": "سؤال وزاري: Decode this message using A=1, B=2, C=3, D=4, T=20: What word is (3 - 1 - 20)?",
               "options": [
-                "CAT 🐱",
-                "BAT 🦇",
-                "DOG 🐶",
-                "HAT 🎩"
+                "CAT",
+                "BAT",
+                "DOG",
+                "HAT"
               ],
               "answer": 0,
               "explanation": "3=C، 1=A، 20=T ← الكلمة هي CAT (قطة)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Read: 'Mariam wrote a secret code using shapes. A star meant A, and a circle meant T.' What word is (star + circle)?",
+              "prompt": "سؤال وزاري: Read: 'Mariam wrote a secret code using shapes. A star meant A, and a circle meant T.' What word is (star + circle)?",
               "options": [
-                "AT ⭐",
-                "TA ⭐",
-                "CAT ⭐",
-                "IT ⭐"
+                "AT",
+                "TA",
+                "CAT",
+                "IT"
               ],
               "answer": 0,
               "explanation": "نجمة (A) ثم دائرة (T) تعطينا الكلمة AT."
@@ -352,17 +352,17 @@
         {
           "id": "g3_eng_t3_u7_l2",
           "title": "Lesson 2: Riddles & Guessing Games",
-          "icon": "🧩",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "Solve the riddle: 'I am yellow, long, and monkeys love to eat me. What am I?'",
               "options": [
-                "A banana 🍌",
-                "An apple 🍎",
-                "A carrot 🥕",
-                "A ball ⚽"
+                "A banana",
+                "An apple",
+                "A carrot",
+                "A ball"
               ],
               "answer": 0,
               "explanation": "الصفراء الطويلة التي تحبها القردة هي الموزة (banana)."
@@ -371,10 +371,10 @@
               "type": "mcq",
               "prompt": "Solve the riddle: 'I have four legs and a flat top, and you put your books on me. What am I?'",
               "options": [
-                "A desk / table 🪑",
-                "A bird 🐦",
-                "A fish 🐟",
-                "A pencil ✏️"
+                "A desk / table",
+                "A bird",
+                "A fish",
+                "A pencil"
               ],
               "answer": 0,
               "explanation": "لها 4 أرجل وسطح مستوٍ للكتب ← الطاولة (desk / table)."
@@ -383,10 +383,10 @@
               "type": "mcq",
               "prompt": "Solve the riddle: 'I shine brightly in the daytime sky and keep Earth warm. What am I?'",
               "options": [
-                "The sun ☀️",
-                "The moon 🌙",
-                "A star ⭐",
-                "A cloud ☁️"
+                "The sun",
+                "The moon",
+                "A star",
+                "A cloud"
               ],
               "answer": 0,
               "explanation": "تضيء السماء نهاراً وتدفئ الأرض ← الشمس (the sun)."
@@ -395,8 +395,8 @@
               "type": "tf",
               "prompt": "A riddle gives clues without saying the object's name so you can guess it.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! اللغز يعطي أوصافاً ذكية دون ذكر الاسم المباشر."
@@ -405,34 +405,34 @@
               "type": "mcq",
               "prompt": "Solve the riddle: 'I am full of pages and stories, and you read me in the library. What am I?'",
               "options": [
-                "A book 📖",
-                "A ruler 📏",
-                "A shoe 👟",
-                "A cup 🥛"
+                "A book",
+                "A ruler",
+                "A shoe",
+                "A cup"
               ],
               "answer": 0,
               "explanation": "مليء بالصفحات والقصص في المكتبة ← الكتاب (book)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Read the riddle: 'I have a long neck, brown spots, and I eat leaves from the tallest trees. What am I?'",
+              "prompt": "سؤال وزاري: Read the riddle: 'I have a long neck, brown spots, and I eat leaves from the tallest trees. What am I?'",
               "options": [
-                "A giraffe 🦒",
-                "A frog 🐸",
-                "A dolphin 🐬",
-                "A rabbit 🐰"
+                "A giraffe",
+                "A frog",
+                "A dolphin",
+                "A rabbit"
               ],
               "answer": 0,
               "explanation": "رقبة طويلة وبقع بنية وتأكل أوراق الأشجار العالية ← الزرافة (giraffe)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Solve the riddle: 'I get wetter and wetter the more I dry you. What am I?'",
+              "prompt": "سؤال وزاري: Solve the riddle: 'I get wetter and wetter the more I dry you. What am I?'",
               "options": [
-                "A towel 🧺",
-                "A stone 🪨",
-                "A pencil ✏️",
-                "A hat 🎩"
+                "A towel",
+                "A stone",
+                "A pencil",
+                "A hat"
               ],
               "answer": 0,
               "explanation": "المنشفة (towel) تزداد بللاً كلما جفّفتك!"
@@ -442,17 +442,17 @@
         {
           "id": "g3_eng_t3_u7_l3",
           "title": "Lesson 3: Making Suggestions (Let's / Shall we)",
-          "icon": "💬",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "___ play a riddle game after we finish our homework!",
               "options": [
-                "Let's 🧩",
-                "Is 🧩",
-                "Are 🧩",
-                "Did 🧩"
+                "Let's",
+                "Is",
+                "Are",
+                "Did"
               ],
               "answer": 0,
               "explanation": "لتقديم اقتراح نستخدم Let's + الفعل المجرد."
@@ -461,10 +461,10 @@
               "type": "mcq",
               "prompt": "___ we crack this secret code together?",
               "options": [
-                "Shall 🔐",
-                "Are 🔐",
-                "Is 🔐",
-                "Has 🔐"
+                "Shall",
+                "Are",
+                "Is",
+                "Has"
               ],
               "answer": 0,
               "explanation": "في السؤال للاقتراح مع we نستخدم Shall we + الفعل المجرد."
@@ -473,10 +473,10 @@
               "type": "mcq",
               "prompt": "Let's ___ a treasure map for our friends!",
               "options": [
-                "draw 🗺️",
-                "drawing 🗺️",
-                "drew 🗺️",
-                "draws 🗺️"
+                "draw",
+                "drawing",
+                "drew",
+                "draws"
               ],
               "answer": 0,
               "explanation": "بعد Let's يأتي الفعل في مصدره الأصلي ← draw."
@@ -485,8 +485,8 @@
               "type": "tf",
               "prompt": "If you agree with a friend's suggestion 'Let's play!', you can reply 'Great idea!'",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! Great idea! (فكرة رائعة!) ردّ مهذب ومناسب للموافقة."
@@ -495,34 +495,34 @@
               "type": "mcq",
               "prompt": "It's raining outside. Let's ___ inside and do a jigsaw puzzle.",
               "options": [
-                "stay 🏠",
-                "stayed 🏠",
-                "staying 🏠",
-                "stays 🏠"
+                "stay",
+                "stayed",
+                "staying",
+                "stays"
               ],
               "answer": 0,
               "explanation": "بعد Let's نختار الفعل المجرد ← stay."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Maze — '___ we ask the teacher for one more clue?'",
+              "prompt": "سؤال وزاري: Maze — '___ we ask the teacher for one more clue?'",
               "options": [
-                "Shall ❓",
-                "Let's ❓",
-                "Does ❓",
-                "Was ❓"
+                "Shall",
+                "Let's",
+                "Does",
+                "Was"
               ],
               "answer": 0,
               "explanation": "وجود علامة استفهام (?) والضمير we يدل على Shall we."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Choose the CORRECT suggestion sentence:",
+              "prompt": "سؤال وزاري: Choose the CORRECT suggestion sentence:",
               "options": [
-                "Let's check the answer carefully. ✅",
-                "Let's checking the answer carefully. ✅",
-                "Let's checked the answer carefully. ✅",
-                "Let's to check the answer carefully. ✅"
+                "Let's check the answer carefully.",
+                "Let's checking the answer carefully.",
+                "Let's checked the answer carefully.",
+                "Let's to check the answer carefully."
               ],
               "answer": 0,
               "explanation": "القاعدة: Let's + الفعل المجرد مباشرة بدون to أو ing."
@@ -532,17 +532,17 @@
         {
           "id": "g3_eng_t3_u7_l4",
           "title": "Lesson 4: Question Words (Who, What, Where, When, Why)",
-          "icon": "❓",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "___ is hiding the treasure? — Omar is!",
               "options": [
-                "Who 🕵️",
-                "Where 🕵️",
-                "When 🕵️",
-                "What 🕵️"
+                "Who",
+                "Where",
+                "When",
+                "What"
               ],
               "answer": 0,
               "explanation": "للسؤال عن شخص عاقل نستخدم Who (مَن)."
@@ -551,10 +551,10 @@
               "type": "mcq",
               "prompt": "___ is the secret box? — It is under the palm tree.",
               "options": [
-                "Where 📍",
-                "Who 📍",
-                "When 📍",
-                "Why 📍"
+                "Where",
+                "Who",
+                "When",
+                "Why"
               ],
               "answer": 0,
               "explanation": "للسؤال عن المكان نستخدم Where (أين)."
@@ -563,10 +563,10 @@
               "type": "mcq",
               "prompt": "___ does the treasure hunt start? — At 10 o'clock.",
               "options": [
-                "When ⏰",
-                "Who ⏰",
-                "Where ⏰",
-                "Why ⏰"
+                "When",
+                "Who",
+                "Where",
+                "Why"
               ],
               "answer": 0,
               "explanation": "للسؤال عن الوقت نستخدم When (متى)."
@@ -575,8 +575,8 @@
               "type": "tf",
               "prompt": "We use 'Why' to ask for a reason, and we often answer with 'Because'.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! Why (لماذا) يُجاب عليها عادةً بـ Because (لأن)."
@@ -585,34 +585,34 @@
               "type": "mcq",
               "prompt": "___ are you smiling? — Because I solved the puzzle!",
               "options": [
-                "Why 😊",
-                "Where 😊",
-                "Who 😊",
-                "When 😊"
+                "Why",
+                "Where",
+                "Who",
+                "When"
               ],
               "answer": 0,
               "explanation": "وجود Because في الإجابة يدل على أن السؤال بـ Why."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Maze — '___ did you find inside the mystery box? — I found a golden key!'",
+              "prompt": "سؤال وزاري: Maze — '___ did you find inside the mystery box? — I found a golden key!'",
               "options": [
-                "What 🔑",
-                "Who 🔑",
-                "When 🔑",
-                "Where 🔑"
+                "What",
+                "Who",
+                "When",
+                "Where"
               ],
               "answer": 0,
               "explanation": "للسؤال عن شيء غير عاقل (مفتاح ذهبي) نستخدم What (ماذا)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Match the question to the answer: 'Where did you put the map?'",
+              "prompt": "سؤال وزاري: Match the question to the answer: 'Where did you put the map?'",
               "options": [
-                "I put it in my backpack. 🎒",
-                "At 4 o'clock yesterday. ⏰",
-                "Because it was fun. 😊",
-                "My brother Rashid. 👦"
+                "I put it in my backpack.",
+                "At 4 o'clock yesterday.",
+                "Because it was fun.",
+                "My brother Rashid."
               ],
               "answer": 0,
               "explanation": "Where تسأل عن المكان، والإجابة المكانية هي in my backpack."
@@ -622,17 +622,17 @@
         {
           "id": "g3_eng_t3_u7_l5",
           "title": "Lesson 5: Reading a Treasure Map & Alphabetical Order",
-          "icon": "🗺️",
+          "icon": "",
           "gemsReward": 20,
           "questions": [
             {
               "type": "mcq",
               "prompt": "Which list of words is in CORRECT alphabetical order (الترتيب الأبجدي)?",
               "options": [
-                "apple → book → cat → dog 🔤",
-                "dog → cat → book → apple 🔤",
-                "cat → apple → dog → book 🔤",
-                "book → apple → cat → dog 🔤"
+                "apple → book → cat → dog",
+                "dog → cat → book → apple",
+                "cat → apple → dog → book",
+                "book → apple → cat → dog"
               ],
               "answer": 0,
               "explanation": "الترتيب الأبجدي: A ثم B ثم C ثم D."
@@ -641,10 +641,10 @@
               "type": "mcq",
               "prompt": "If two words start with the same letter (cat, cup), how do we put them in alphabetical order?",
               "options": [
-                "We look at the SECOND letter (a comes before u → cat, cup) 🔤",
-                "We pick the longer word 📏",
-                "We look at the last letter only 🔚",
-                "We cannot order them ❌"
+                "We look at the SECOND letter (a comes before u → cat, cup)",
+                "We pick the longer word",
+                "We look at the last letter only",
+                "We cannot order them"
               ],
               "answer": 0,
               "explanation": "عند تساوي الحرف الأول ننظر للحرف الثاني: a قبل u، إذن cat قبل cup."
@@ -653,10 +653,10 @@
               "type": "mcq",
               "prompt": "On a map, what does the letter 'N' on the compass rose stand for?",
               "options": [
-                "North 🧭",
-                "Night 🌙",
-                "Name 📝",
-                "Nine 9️⃣"
+                "North",
+                "Night",
+                "Name",
+                "Nine"
               ],
               "answer": 0,
               "explanation": "N اختصار North (الشمال)، وS للجنوب، وE للشرق، وW للغرب."
@@ -665,8 +665,8 @@
               "type": "tf",
               "prompt": "The opposite direction of 'North' is 'South', and the opposite of 'East' is 'West'.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! الشمال يقابله الجنوب، والشرق يقابله الغرب."
@@ -675,34 +675,34 @@
               "type": "mcq",
               "prompt": "Which word comes FIRST in alphabetical order: (map, moon, milk)?",
               "options": [
-                "map (a comes before i and o) 🗺️",
-                "moon 🌙",
-                "milk 🥛",
-                "All are the same ⚖️"
+                "map (a comes before i and o)",
+                "moon",
+                "milk",
+                "All are the same"
               ],
               "answer": 0,
               "explanation": "الحرف الثاني: a في map يسبق i في milk وo في moon."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Read the map clue: 'Walk 5 steps north from the big rock, then turn east to find the chest.' Which direction do you walk FIRST?",
+              "prompt": "سؤال وزاري: Read the map clue: 'Walk 5 steps north from the big rock, then turn east to find the chest.' Which direction do you walk FIRST?",
               "options": [
-                "North ⬆️",
-                "East ➡️",
-                "South ⬇️",
-                "West ⬅️"
+                "North",
+                "East",
+                "South",
+                "West"
               ],
               "answer": 0,
               "explanation": "من النص: تمشي أولاً 5 خطوات شمالاً (north) ثم شرقاً."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Put these words in alphabetical order: (zebra, lion, camel).",
+              "prompt": "سؤال وزاري: Put these words in alphabetical order: (zebra, lion, camel).",
               "options": [
-                "camel → lion → zebra 🔤",
-                "zebra → lion → camel 🔤",
-                "lion → camel → zebra 🔤",
-                "camel → zebra → lion 🔤"
+                "camel → lion → zebra",
+                "zebra → lion → camel",
+                "lion → camel → zebra",
+                "camel → zebra → lion"
               ],
               "answer": 0,
               "explanation": "الترتيب الأبجدي للأحرف الأولى: C ثم L ثم Z."
@@ -726,17 +726,17 @@
         {
           "id": "g3_eng_t3_u8_l1",
           "title": "Lesson 1: Parts of the Body & Organs",
-          "icon": "🫀",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "Which organ inside your head helps you think, learn, and remember?",
               "options": [
-                "brain 🧠",
-                "knee 🦵",
-                "foot 🦶",
-                "elbow 💪"
+                "brain",
+                "knee",
+                "foot",
+                "elbow"
               ],
               "answer": 0,
               "explanation": "الدماغ (brain) هو مركز التفكير والتعلم."
@@ -745,10 +745,10 @@
               "type": "mcq",
               "prompt": "Which organs inside your chest help you breathe fresh air?",
               "options": [
-                "lungs 🫁",
-                "bones 🦴",
-                "teeth 🦷",
-                "ears 👂"
+                "lungs",
+                "bones",
+                "teeth",
+                "ears"
               ],
               "answer": 0,
               "explanation": "الرئتان (lungs) تساعداننا على التنفس."
@@ -757,10 +757,10 @@
               "type": "mcq",
               "prompt": "Your ___ work with your bones to help you run, jump, and lift things.",
               "options": [
-                "muscles 💪",
-                "hair 💇",
-                "nails 💅",
-                "eyelashes 👁️"
+                "muscles",
+                "hair",
+                "nails",
+                "eyelashes"
               ],
               "answer": 0,
               "explanation": "العضلات (muscles) تحرّك العظام وتمنحنا القوة."
@@ -769,8 +769,8 @@
               "type": "tf",
               "prompt": "Your knee is the joint in the middle of your leg that lets you bend it.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! الركبة (knee) هي المفصل الذي يثني الساق."
@@ -779,34 +779,34 @@
               "type": "mcq",
               "prompt": "What hard parts inside our body form our skeleton and protect our organs?",
               "options": [
-                "bones 🦴",
-                "clouds ☁️",
-                "leaves 🍃",
-                "papers 📄"
+                "bones",
+                "clouds",
+                "leaves",
+                "papers"
               ],
               "answer": 0,
               "explanation": "العظام (bones) تكوّن الهيكل العظمي وتحمي الأعضاء الداخلية."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Read: 'Your heart beats faster when you run or exercise because your muscles need more oxygen.' Why does your heart beat faster during exercise?",
+              "prompt": "سؤال وزاري: Read: 'Your heart beats faster when you run or exercise because your muscles need more oxygen.' Why does your heart beat faster during exercise?",
               "options": [
-                "Because your muscles need more oxygen ❤️",
-                "Because you are sleeping 😴",
-                "Because your eyes are closed 🙈",
-                "Because your hair is growing 💇"
+                "Because your muscles need more oxygen",
+                "Because you are sleeping",
+                "Because your eyes are closed",
+                "Because your hair is growing"
               ],
               "answer": 0,
               "explanation": "من النص مباشرة: ينبض القلب أسرع لأن العضلات تحتاج مزيداً من الأكسجين."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Which part of your body connects your hand to your arm?",
+              "prompt": "سؤال وزاري: Which part of your body connects your hand to your arm?",
               "options": [
-                "wrist ⌚",
-                "ankle 🦶",
-                "knee 🦵",
-                "chin 😊"
+                "wrist",
+                "ankle",
+                "knee",
+                "chin"
               ],
               "answer": 0,
               "explanation": "المعصم (wrist) يربط اليد بالذراع (حيث نرتدي الساعة)."
@@ -816,17 +816,17 @@
         {
           "id": "g3_eng_t3_u8_l2",
           "title": "Lesson 2: Our Five Senses",
-          "icon": "👁️",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "We use our ___ to hear music and our teacher's voice.",
               "options": [
-                "ears 👂",
-                "eyes 👁️",
-                "nose 👃",
-                "tongue 👅"
+                "ears",
+                "eyes",
+                "nose",
+                "tongue"
               ],
               "answer": 0,
               "explanation": "الأذنان (ears) لحاسة السمع (hearing)."
@@ -835,10 +835,10 @@
               "type": "mcq",
               "prompt": "We use our tongue to ___ sweet, sour, and salty food.",
               "options": [
-                "taste 👅",
-                "hear 👂",
-                "see 👁️",
-                "smell 👃"
+                "taste",
+                "hear",
+                "see",
+                "smell"
               ],
               "answer": 0,
               "explanation": "اللسان (tongue) لحاسة التذوق (taste)."
@@ -847,10 +847,10 @@
               "type": "mcq",
               "prompt": "Which sense tells you that ice is cold and a kitten's fur is soft?",
               "options": [
-                "touch ✋",
-                "hearing 👂",
-                "smell 👃",
-                "sight 👁️"
+                "touch",
+                "hearing",
+                "smell",
+                "sight"
               ],
               "answer": 0,
               "explanation": "حاسة اللمس (touch) تخبرنا بالبرودة والنعومة."
@@ -859,8 +859,8 @@
               "type": "tf",
               "prompt": "We use our eyes for the sense of sight.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! العينان لحاسة البصر (sight)."
@@ -869,34 +869,34 @@
               "type": "mcq",
               "prompt": "How does a lemon taste?",
               "options": [
-                "sour 🍋",
-                "salty 🧂",
-                "loud 🔊",
-                "soft ☁️"
+                "sour",
+                "salty",
+                "loud",
+                "soft"
               ],
               "answer": 0,
               "explanation": "طعم الليمون حامض (sour)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Choose the right verb: 'I can ___ the freshly baked bread from the kitchen!'",
+              "prompt": "سؤال وزاري: Choose the right verb: 'I can ___ the freshly baked bread from the kitchen!'",
               "options": [
-                "smell 🍞",
-                "hear 🍞",
-                "jump 🍞",
-                "write 🍞"
+                "smell",
+                "hear",
+                "jump",
+                "write"
               ],
               "answer": 0,
               "explanation": "نشمّ رائحة الخبز الطازج (smell)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Match the sense to the body part: 'Sight → eyes, Hearing → ears, Smell → ___.'",
+              "prompt": "سؤال وزاري: Match the sense to the body part: 'Sight → eyes, Hearing → ears, Smell → ___.'",
               "options": [
-                "nose 👃",
-                "mouth 👄",
-                "feet 🦶",
-                "elbow 💪"
+                "nose",
+                "mouth",
+                "feet",
+                "elbow"
               ],
               "answer": 0,
               "explanation": "حاسة الشم (Smell) ترتبط بالأنف (nose)."
@@ -906,17 +906,17 @@
         {
           "id": "g3_eng_t3_u8_l3",
           "title": "Lesson 3: Healthy Food & Good Habits",
-          "icon": "🥦",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "Which drink is the healthiest choice when you feel thirsty?",
               "options": [
-                "water 💧",
-                "fizzy soda 🥤",
-                "sugary syrup 🍯",
-                "coffee ☕"
+                "water",
+                "fizzy soda",
+                "sugary syrup",
+                "coffee"
               ],
               "answer": 0,
               "explanation": "الماء (water) هو أصح مشروب للجسم."
@@ -925,10 +925,10 @@
               "type": "mcq",
               "prompt": "Milk, yoghurt, and cheese are rich in calcium to make your ___ strong.",
               "options": [
-                "bones and teeth 🦴",
-                "shoes 👟",
-                "pencils ✏️",
-                "clothes 👕"
+                "bones and teeth",
+                "shoes",
+                "pencils",
+                "clothes"
               ],
               "answer": 0,
               "explanation": "الحليب ومشتقاته تقوّي العظام والأسنان."
@@ -937,10 +937,10 @@
               "type": "mcq",
               "prompt": "Running, swimming, and playing football are great types of ___.",
               "options": [
-                "exercise 🏃",
-                "sleep 😴",
-                "illness 🤒",
-                "junk food 🍟"
+                "exercise",
+                "sleep",
+                "illness",
+                "junk food"
               ],
               "answer": 0,
               "explanation": "التمارين الرياضية تُسمّى exercise."
@@ -949,8 +949,8 @@
               "type": "tf",
               "prompt": "Getting 9 to 10 hours of sleep each night helps Grade 3 children grow and focus at school.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! النوم الكافي ضروري لنمو الأطفال والتركيز في الدراسة."
@@ -959,34 +959,34 @@
               "type": "mcq",
               "prompt": "Which meal is a healthy breakfast?",
               "options": [
-                "Eggs, fruit, and wholegrain bread 🍳",
-                "Only chocolate and lollipops 🍭",
-                "Ten bags of crisps 🍟",
-                "Only fizzy drinks 🥤"
+                "Eggs, fruit, and wholegrain bread",
+                "Only chocolate and lollipops",
+                "Ten bags of crisps",
+                "Only fizzy drinks"
               ],
               "answer": 0,
               "explanation": "البيض والفاكهة والخبز الأسمر إفطار صحي متوازن."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Read: 'Eating five portions of fruits and vegetables every day gives your body energy and protects you from getting sick.' What do fruits and vegetables do?",
+              "prompt": "سؤال وزاري: Read: 'Eating five portions of fruits and vegetables every day gives your body energy and protects you from getting sick.' What do fruits and vegetables do?",
               "options": [
-                "Give energy and protect you from getting sick 🥗",
-                "Make you feel sleepy in class 😴",
-                "Hurt your teeth 🦷",
-                "Stop you from running ❌"
+                "Give energy and protect you from getting sick",
+                "Make you feel sleepy in class",
+                "Hurt your teeth",
+                "Stop you from running"
               ],
               "answer": 0,
               "explanation": "من النص: تمنح الجسم طاقة وتحميه من الأمراض."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Which of these is an UNHEALTHY habit?",
+              "prompt": "سؤال وزاري: Which of these is an UNHEALTHY habit?",
               "options": [
-                "Staying up very late playing video games on a school night 🎮",
-                "Drinking plenty of water 💧",
-                "Washing hands before meals 🧼",
-                "Playing sports outside ⚽"
+                "Staying up very late playing video games on a school night",
+                "Drinking plenty of water",
+                "Washing hands before meals",
+                "Playing sports outside"
               ],
               "answer": 0,
               "explanation": "السهر المتأخر ليلة المدرسة عادة غير صحية (unhealthy)."
@@ -996,17 +996,17 @@
         {
           "id": "g3_eng_t3_u8_l4",
           "title": "Lesson 4: Giving Advice (should / shouldn't)",
-          "icon": "🩺",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "You have a fever and feel tired. You ___ rest in bed and see a doctor.",
               "options": [
-                "should 🩺",
-                "shouldn't 🩺",
-                "can't 🩺",
-                "didn't 🩺"
+                "should",
+                "shouldn't",
+                "can't",
+                "didn't"
               ],
               "answer": 0,
               "explanation": "للنصيحة المفيدة نستخدم should + الفعل المجرد."
@@ -1015,10 +1015,10 @@
               "type": "mcq",
               "prompt": "You ___ drink cold water right after eating ice cream if you have a sore throat.",
               "options": [
-                "shouldn't 🧣",
-                "should 🧣",
-                "are 🧣",
-                "was 🧣"
+                "shouldn't",
+                "should",
+                "are",
+                "was"
               ],
               "answer": 0,
               "explanation": "للنصيحة بتجنب أمر مضر نستخدم shouldn't."
@@ -1027,10 +1027,10 @@
               "type": "mcq",
               "prompt": "After 'should' or 'shouldn't', we use the base verb: 'We should ___ plenty of water.'",
               "options": [
-                "drink 💧",
-                "drank 💧",
-                "drinking 💧",
-                "drinks 💧"
+                "drink",
+                "drank",
+                "drinking",
+                "drinks"
               ],
               "answer": 0,
               "explanation": "بعد should يأتي الفعل في مصدره الأصلي ← drink."
@@ -1039,8 +1039,8 @@
               "type": "tf",
               "prompt": "We use 'should' to give good advice and 'shouldn't' to say something is not a good idea.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! Should (ينبغي) وShouldn't (لا ينبغي)."
@@ -1049,34 +1049,34 @@
               "type": "mcq",
               "prompt": "Children ___ play outside in the fresh air instead of sitting all day.",
               "options": [
-                "should 🌳",
-                "shouldn't 🌳",
-                "wasn't 🌳",
-                "didn't 🌳"
+                "should",
+                "shouldn't",
+                "wasn't",
+                "didn't"
               ],
               "answer": 0,
               "explanation": "اللعب في الهواء الطلق عادة صحية ← should play."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Maze — 'Omar has a toothache. He ___ eat lots of candy and he ___ visit the dentist.'",
+              "prompt": "سؤال وزاري: Maze — 'Omar has a toothache. He ___ eat lots of candy and he ___ visit the dentist.'",
               "options": [
-                "shouldn't / should 🦷",
-                "should / shouldn't 🦷",
-                "should / should 🦷",
-                "shouldn't / shouldn't 🦷"
+                "shouldn't / should",
+                "should / shouldn't",
+                "should / should",
+                "shouldn't / shouldn't"
               ],
               "answer": 0,
               "explanation": "لا ينبغي أن يأكل حلوى كثيرة (shouldn't) وينبغي أن يزور طبيب الأسنان (should)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Choose the CORRECT advice sentence:",
+              "prompt": "سؤال وزاري: Choose the CORRECT advice sentence:",
               "options": [
-                "You should stretch before you exercise. 🤸",
-                "You should stretching before you exercise. 🤸",
-                "You should stretched before you exercise. 🤸",
-                "You should to stretch before you exercise. 🤸"
+                "You should stretch before you exercise.",
+                "You should stretching before you exercise.",
+                "You should stretched before you exercise.",
+                "You should to stretch before you exercise."
               ],
               "answer": 0,
               "explanation": "بعد should يأتي الفعل المجرد مباشرة بدون to أو ing."
@@ -1086,17 +1086,17 @@
         {
           "id": "g3_eng_t3_u8_l5",
           "title": "Lesson 5: Health Instructions (Imperatives)",
-          "icon": "🧼",
+          "icon": "",
           "gemsReward": 20,
           "questions": [
             {
               "type": "mcq",
               "prompt": "___ your teeth for two minutes every morning and night!",
               "options": [
-                "Brush 🪥",
-                "Brushing 🪥",
-                "Brushed 🪥",
-                "Brushes 🪥"
+                "Brush",
+                "Brushing",
+                "Brushed",
+                "Brushes"
               ],
               "answer": 0,
               "explanation": "جملة الأمر تبدأ دائماً بالفعل في مصدره الأصلي ← Brush."
@@ -1105,10 +1105,10 @@
               "type": "mcq",
               "prompt": "___ forget to wear your helmet when you ride your bike!",
               "options": [
-                "Don't ⛑️",
-                "Doesn't ⛑️",
-                "Isn't ⛑️",
-                "Aren't ⛑️"
+                "Don't",
+                "Doesn't",
+                "Isn't",
+                "Aren't"
               ],
               "answer": 0,
               "explanation": "في الأمر المنفي (النهي) نبدأ دائماً بـ Don't + الفعل المجرد."
@@ -1117,10 +1117,10 @@
               "type": "mcq",
               "prompt": "___ lots of fresh fruits and vegetables every day.",
               "options": [
-                "Eat 🥗",
-                "Ate 🥗",
-                "Eating 🥗",
-                "Eats 🥗"
+                "Eat",
+                "Ate",
+                "Eating",
+                "Eats"
               ],
               "answer": 0,
               "explanation": "أمر مباشر يبدأ بالفعل المجرد ← Eat."
@@ -1129,8 +1129,8 @@
               "type": "tf",
               "prompt": "Imperative sentences (instructions) start directly with the base verb or 'Don't + base verb'.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! مثل: Drink water! و Don't run in the corridor!"
@@ -1139,34 +1139,34 @@
               "type": "mcq",
               "prompt": "When you sneeze or cough, ___ your mouth with a tissue.",
               "options": [
-                "cover 🤧",
-                "covered 🤧",
-                "covering 🤧",
-                "covers 🤧"
+                "cover",
+                "covered",
+                "covering",
+                "covers"
               ],
               "answer": 0,
               "explanation": "Cover تعني غطّ فمك بمنديل."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Maze — '___ in the wet bathroom or you might slip and fall!'",
+              "prompt": "سؤال وزاري: Maze — '___ in the wet bathroom or you might slip and fall!'",
               "options": [
-                "Don't run 🚫",
-                "Doesn't run 🚫",
-                "Not running 🚫",
-                "Didn't run 🚫"
+                "Don't run",
+                "Doesn't run",
+                "Not running",
+                "Didn't run"
               ],
               "answer": 0,
               "explanation": "للتحذير والنهي نستخدم Don't + الفعل المجرد ← Don't run."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Which sign uses a correct health imperative?",
+              "prompt": "سؤال وزاري: Which sign uses a correct health imperative?",
               "options": [
-                "Wash your hands with soap and water! 🧼",
-                "Washing your hands with soap and water! 🧼",
-                "Washed your hands with soap and water! 🧼",
-                "Washes your hands with soap and water! 🧼"
+                "Wash your hands with soap and water!",
+                "Washing your hands with soap and water!",
+                "Washed your hands with soap and water!",
+                "Washes your hands with soap and water!"
               ],
               "answer": 0,
               "explanation": "الإرشاد الصحي الصحيح يبدأ بالفعل المجرد (Wash)."
@@ -1190,17 +1190,17 @@
         {
           "id": "g3_eng_t3_u9_l1",
           "title": "Lesson 1: Robots, Machines & Size Adjectives",
-          "icon": "🤖",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "Which word means 'extremely big' (ضخم جداً)?",
               "options": [
-                "enormous 🐋",
-                "tiny 🐜",
-                "little 🐭",
-                "mini 🤏"
+                "enormous",
+                "tiny",
+                "little",
+                "mini"
               ],
               "answer": 0,
               "explanation": "Enormous (أو huge / giant) تعني ضخم جداً."
@@ -1209,10 +1209,10 @@
               "type": "mcq",
               "prompt": "Which word means 'extremely small' (صغير جداً)?",
               "options": [
-                "tiny 🐜",
-                "giant 🦕",
-                "huge 🐘",
-                "enormous 🐋"
+                "tiny",
+                "giant",
+                "huge",
+                "enormous"
               ],
               "answer": 0,
               "explanation": "Tiny تعني ضئيل أو صغير جداً."
@@ -1221,10 +1221,10 @@
               "type": "mcq",
               "prompt": "A ___ is a smart machine that can do jobs automatically.",
               "options": [
-                "robot 🤖",
-                "cactus 🌵",
-                "fossil 🦴",
-                "towel 🧺"
+                "robot",
+                "cactus",
+                "fossil",
+                "towel"
               ],
               "answer": 0,
               "explanation": "الروبوت (robot) آلة ذكية تنفّذ مهاماً محددة."
@@ -1233,8 +1233,8 @@
               "type": "tf",
               "prompt": "An elephant is heavy, while a small feather is very light.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! Heavy (ثقيل) عكسها light (خفيف)."
@@ -1243,34 +1243,34 @@
               "type": "mcq",
               "prompt": "Press the green ___ on the machine to turn it on.",
               "options": [
-                "button 🟢",
-                "elbow 💪",
-                "camel 🐪",
-                "month 📅"
+                "button",
+                "elbow",
+                "camel",
+                "month"
               ],
               "answer": 0,
               "explanation": "Button تعني زر التشغيل."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Choose the opposite of 'giant':",
+              "prompt": "سؤال وزاري: Choose the opposite of 'giant':",
               "options": [
-                "tiny 🐜",
-                "huge 🐘",
-                "enormous 🐋",
-                "tall 🦒"
+                "tiny",
+                "huge",
+                "enormous",
+                "tall"
               ],
               "answer": 0,
               "explanation": "عكس giant (عملاق) هو tiny (صغير جداً)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Read: 'Tiny medical robots can travel inside the body to help doctors, while giant robots build cars in factories.' Where do giant robots work?",
+              "prompt": "سؤال وزاري: Read: 'Tiny medical robots can travel inside the body to help doctors, while giant robots build cars in factories.' Where do giant robots work?",
               "options": [
-                "In factories 🏭",
-                "Inside the body 🫀",
-                "On the beach 🏖️",
-                "In trees 🌳"
+                "In factories",
+                "Inside the body",
+                "On the beach",
+                "In trees"
               ],
               "answer": 0,
               "explanation": "من النص مباشرة: الروبوتات العملاقة تعمل في المصانع (in factories)."
@@ -1280,17 +1280,17 @@
         {
           "id": "g3_eng_t3_u9_l2",
           "title": "Lesson 2: Future Simple (will + base verb)",
-          "icon": "🚀",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "In the future, people ___ travel to Mars in fast spaceships.",
               "options": [
-                "will 🚀",
-                "did 🚀",
-                "was 🚀",
-                "were 🚀"
+                "will",
+                "did",
+                "was",
+                "were"
               ],
               "answer": 0,
               "explanation": "In the future تدل على المستقبل، فنستخدم will."
@@ -1299,10 +1299,10 @@
               "type": "mcq",
               "prompt": "After 'will', we always use the base verb: 'Robots will ___ us with chores.'",
               "options": [
-                "help 🤖",
-                "helped 🤖",
-                "helping 🤖",
-                "helps 🤖"
+                "help",
+                "helped",
+                "helping",
+                "helps"
               ],
               "answer": 0,
               "explanation": "بعد will يأتي الفعل المجرد دون إضافات ← help."
@@ -1311,10 +1311,10 @@
               "type": "mcq",
               "prompt": "Tomorrow, our class ___ visit the science museum.",
               "options": [
-                "will 🏛️",
-                "went 🏛️",
-                "did 🏛️",
-                "was 🏛️"
+                "will",
+                "went",
+                "did",
+                "was"
               ],
               "answer": 0,
               "explanation": "Tomorrow (غداً) تدل على المستقبل ← will visit."
@@ -1323,8 +1323,8 @@
               "type": "tf",
               "prompt": "We use 'will' to make predictions and talk about future plans.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! نستخدم will للتنبؤات والحديث عن المستقبل."
@@ -1333,34 +1333,34 @@
               "type": "mcq",
               "prompt": "Next year, I ___ be in Grade 4!",
               "options": [
-                "will 🎓",
-                "am 🎓",
-                "was 🎓",
-                "did 🎓"
+                "will",
+                "am",
+                "was",
+                "did"
               ],
               "answer": 0,
               "explanation": "Next year (العام القادم) مستقبل ← will be."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Maze — 'In 2050, smart cities will ___ solar energy to power everything.'",
+              "prompt": "سؤال وزاري: Maze — 'In 2050, smart cities will ___ solar energy to power everything.'",
               "options": [
-                "use ☀️",
-                "used ☀️",
-                "using ☀️",
-                "uses ☀️"
+                "use",
+                "used",
+                "using",
+                "uses"
               ],
               "answer": 0,
               "explanation": "بعد will نختار الفعل في مصدره الأصلي ← use."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Choose the CORRECT sentence in the future simple:",
+              "prompt": "سؤال وزاري: Choose the CORRECT sentence in the future simple:",
               "options": [
-                "My robot will clean my bedroom tomorrow. 🤖",
-                "My robot will cleaned my bedroom tomorrow. 🤖",
-                "My robot will cleaning my bedroom tomorrow. 🤖",
-                "My robot will cleans my bedroom tomorrow. 🤖"
+                "My robot will clean my bedroom tomorrow.",
+                "My robot will cleaned my bedroom tomorrow.",
+                "My robot will cleaning my bedroom tomorrow.",
+                "My robot will cleans my bedroom tomorrow."
               ],
               "answer": 0,
               "explanation": "القاعدة: will + الفعل المجرد (clean)."
@@ -1370,17 +1370,17 @@
         {
           "id": "g3_eng_t3_u9_l3",
           "title": "Lesson 3: Future Negative & Questions (won't / Will...?)",
-          "icon": "🔮",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "What is the short negative form of 'will not'?",
               "options": [
-                "won't 🚫",
-                "willn't 🚫",
-                "don't 🚫",
-                "didn't 🚫"
+                "won't",
+                "willn't",
+                "don't",
+                "didn't"
               ],
               "answer": 0,
               "explanation": "اختصار will not هو won't."
@@ -1389,10 +1389,10 @@
               "type": "mcq",
               "prompt": "In the future, cars ___ need petrol because they will use clean electricity.",
               "options": [
-                "won't ⚡",
-                "will ⚡",
-                "didn't ⚡",
-                "aren't ⚡"
+                "won't",
+                "will",
+                "didn't",
+                "aren't"
               ],
               "answer": 0,
               "explanation": "لن تحتاج للبنزين ← won't need."
@@ -1401,10 +1401,10 @@
               "type": "mcq",
               "prompt": "___ robots go to school for us? — No, they won't!",
               "options": [
-                "Will 🤖",
-                "Did 🤖",
-                "Are 🤖",
-                "Were 🤖"
+                "Will",
+                "Did",
+                "Are",
+                "Were"
               ],
               "answer": 0,
               "explanation": "للسؤال عن المستقبل نبدأ بـ Will، والإجابة المنفية No, they won't."
@@ -1413,44 +1413,44 @@
               "type": "tf",
               "prompt": "The short answer for 'Will it rain tomorrow?' can be 'Yes, it will' or 'No, it won't.'",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
-              "explanation": "صحيح! نجيب بـ Yes, ... will أو No, ... won't."
+              "explanation": "صحيح! نجيب بـ Yes,... will أو No,... won't."
             },
             {
               "type": "mcq",
               "prompt": "Will you help me build a mini robot tomorrow? — Yes, I ___!",
               "options": [
-                "will 🤖",
-                "won't 🤖",
-                "did 🤖",
-                "am 🤖"
+                "will",
+                "won't",
+                "did",
+                "am"
               ],
               "answer": 0,
               "explanation": "الإجابة المثبتة على سؤال Will you...? هي Yes, I will."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Maze — 'Don't worry! The small robot ___ break your toys.'",
+              "prompt": "سؤال وزاري: Maze — 'Don't worry! The small robot ___ break your toys.'",
               "options": [
-                "won't 🧸",
-                "isn't 🧸",
-                "wasn't 🧸",
-                "didn't 🧸"
+                "won't",
+                "isn't",
+                "wasn't",
+                "didn't"
               ],
               "answer": 0,
               "explanation": "للتطمين عن المستقبل نستخدم won't + الفعل المجرد (won't break)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Put the words in the right order to make a future question: (cars / will / fly / future / the / in / ?)",
+              "prompt": "سؤال وزاري: Put the words in the right order to make a future question: (cars / will / fly / future / the / in /?)",
               "options": [
-                "Will cars fly in the future? 🚗",
-                "Cars will fly in the future? 🚗",
-                "Will fly cars in the future? 🚗",
-                "Fly will cars in the future? 🚗"
+                "Will cars fly in the future?",
+                "Cars will fly in the future?",
+                "Will fly cars in the future?",
+                "Fly will cars in the future?"
               ],
               "answer": 0,
               "explanation": "يبدأ السؤال بـ Will ثم الفاعل (cars) ثم الفعل (fly) ثم البقية."
@@ -1460,17 +1460,17 @@
         {
           "id": "g3_eng_t3_u9_l4",
           "title": "Lesson 4: Comparing Sizes & Measuring the World",
-          "icon": "🦒",
+          "icon": "",
           "gemsReward": 15,
           "questions": [
             {
               "type": "mcq",
               "prompt": "A bee hummingbird is ___ than a pigeon.",
               "options": [
-                "smaller 🐦",
-                "smallest 🐦",
-                "bigger 🐦",
-                "tallest 🐦"
+                "smaller",
+                "smallest",
+                "bigger",
+                "tallest"
               ],
               "answer": 0,
               "explanation": "عند المقارنة مع than نستخدم smaller (أصغر من)."
@@ -1479,10 +1479,10 @@
               "type": "mcq",
               "prompt": "The giraffe is taller than the zebra, and it is the ___ land animal.",
               "options": [
-                "tallest 🦒",
-                "taller 🦒",
-                "tall 🦒",
-                "shortest 🦒"
+                "tallest",
+                "taller",
+                "tall",
+                "shortest"
               ],
               "answer": 0,
               "explanation": "مع the للتفضيل نختار tallest."
@@ -1491,10 +1491,10 @@
               "type": "mcq",
               "prompt": "A feather is much ___ than a heavy rock.",
               "options": [
-                "lighter 🪶",
-                "heavier 🪨",
-                "lightest 🪶",
-                "biggest 🪨"
+                "lighter",
+                "heavier",
+                "lightest",
+                "biggest"
               ],
               "answer": 0,
               "explanation": "الريشة أخف بكثير من الصخرة ← lighter than."
@@ -1503,8 +1503,8 @@
               "type": "tf",
               "prompt": "A skyscraper like Burj Khalifa is enormous, while a tiny ant is only a few millimetres long.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! برج خليفة ضخم جداً (enormous) والنملة صغيرة جداً (tiny)."
@@ -1513,34 +1513,34 @@
               "type": "mcq",
               "prompt": "Which animal is heavier: a whale or a dolphin?",
               "options": [
-                "A whale is heavier than a dolphin. 🐋",
-                "A dolphin is heavier than a whale. 🐬",
-                "They have the same weight. ⚖️",
-                "A whale is lighter than a bird. 🐦"
+                "A whale is heavier than a dolphin.",
+                "A dolphin is heavier than a whale.",
+                "They have the same weight.",
+                "A whale is lighter than a bird."
               ],
               "answer": 0,
               "explanation": "الحوت (whale) أثقل بكثير من الدلفين (dolphin)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Maze — 'An ant can carry things that are much ___ than its own body!'",
+              "prompt": "سؤال وزاري: Maze — 'An ant can carry things that are much ___ than its own body!'",
               "options": [
-                "heavier 🐜",
-                "heavy 🐜",
-                "heaviest 🐜",
-                "more heavy 🐜"
+                "heavier",
+                "heavy",
+                "heaviest",
+                "more heavy"
               ],
               "answer": 0,
               "explanation": "وجود than يدل على المقارنة: heavy تصبح heavier (نقلب y إلى ier)."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Choose the sentence that compares THREE or more things (Superlative):",
+              "prompt": "سؤال وزاري: Choose the sentence that compares THREE or more things (Superlative):",
               "options": [
-                "The blue whale is the heaviest animal on Earth. 🐋",
-                "A whale is bigger than a shark. 🐋",
-                "A mouse is smaller than a cat. 🐭",
-                "My bag is lighter than yours. 🎒"
+                "The blue whale is the heaviest animal on Earth.",
+                "A whale is bigger than a shark.",
+                "A mouse is smaller than a cat.",
+                "My bag is lighter than yours."
               ],
               "answer": 0,
               "explanation": "صيغة التفضيل (the heaviest) تقارن بين ثلاثة أو أكثر."
@@ -1550,17 +1550,17 @@
         {
           "id": "g3_eng_t3_u9_l5",
           "title": "Lesson 5: Fables, Stories & Morals",
-          "icon": "📚",
+          "icon": "",
           "gemsReward": 20,
           "questions": [
             {
               "type": "mcq",
               "prompt": "What do we call the important lesson we learn from a story or fable?",
               "options": [
-                "the moral 📚",
-                "the fossil 🦴",
-                "the battery 🔋",
-                "the button 🟢"
+                "the moral",
+                "the fossil",
+                "the battery",
+                "the button"
               ],
               "answer": 0,
               "explanation": "العبرة أو الدرس الأخلاقي من القصة يُسمّى moral."
@@ -1569,10 +1569,10 @@
               "type": "mcq",
               "prompt": "In the fable 'The Tortoise and the Hare', who won the race?",
               "options": [
-                "The slow but steady tortoise 🐢",
-                "The proud sleeping hare 🐇",
-                "Neither of them ❌",
-                "The lion 🦁"
+                "The slow but steady tortoise",
+                "The proud sleeping hare",
+                "Neither of them",
+                "The lion"
               ],
               "answer": 0,
               "explanation": "السلحفاة المثابرة (tortoise) فازت لأن الأرنب المغرور نام أثناء السباق."
@@ -1581,10 +1581,10 @@
               "type": "mcq",
               "prompt": "What is the moral of 'The Tortoise and the Hare'?",
               "options": [
-                "Slow and steady wins the race — never give up! 🏆",
-                "Always sleep during a race 😴",
-                "Fast animals never lose ❌",
-                "Never try new things 🚫"
+                "Slow and steady wins the race — never give up!",
+                "Always sleep during a race",
+                "Fast animals never lose",
+                "Never try new things"
               ],
               "answer": 0,
               "explanation": "الحكمة: المثابرة وعدم الاستسلام تقودان للنجاح."
@@ -1593,8 +1593,8 @@
               "type": "tf",
               "prompt": "In a story, the 'characters' are the people or animals in the story, and the 'setting' is the time and place.",
               "options": [
-                "True ✅",
-                "False ❌"
+                "True",
+                "False"
               ],
               "answer": 0,
               "explanation": "صحيح! Characters هي الشخصيات، وSetting هو الزمان والمكان."
@@ -1603,34 +1603,34 @@
               "type": "mcq",
               "prompt": "In the story of 'The Lion and the Mouse', why did the mouse help the lion?",
               "options": [
-                "Because the lion was kind and let the mouse go earlier 🦁",
-                "Because the lion gave it a car 🚗",
-                "Because the mouse was bigger than the lion 🐭",
-                "By mistake ❌"
+                "Because the lion was kind and let the mouse go earlier",
+                "Because the lion gave it a car",
+                "Because the mouse was bigger than the lion",
+                "By mistake"
               ],
               "answer": 0,
               "explanation": "ردّ الفأر المعروف للأسد لأنه كان لطيفاً معه وتركه حراً في البداية."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Read: 'A little ant worked all summer collecting food, while the grasshopper played all day. When winter came, the ant had plenty of food.' What is the moral?",
+              "prompt": "سؤال وزاري: Read: 'A little ant worked all summer collecting food, while the grasshopper played all day. When winter came, the ant had plenty of food.' What is the moral?",
               "options": [
-                "Work hard and plan ahead for the future 🐜",
-                "Never work in summer ☀️",
-                "Play all day and forget winter ❄️",
-                "Ants cannot find food ❌"
+                "Work hard and plan ahead for the future",
+                "Never work in summer",
+                "Play all day and forget winter",
+                "Ants cannot find food"
               ],
               "answer": 0,
               "explanation": "العمل الجاد والتخطيط للمستقبل هما الدرس المستفاد من قصة النملة والجندب."
             },
             {
               "type": "mcq",
-              "prompt": "🏛️ سؤال وزاري: Which part of a story tells us WHERE and WHEN the story happens?",
+              "prompt": "سؤال وزاري: Which part of a story tells us WHERE and WHEN the story happens?",
               "options": [
-                "The setting 🗺️",
-                "The title 📖",
-                "The moral 💡",
-                "The author ✍️"
+                "The setting",
+                "The title",
+                "The moral",
+                "The author"
               ],
               "answer": 0,
               "explanation": "الزمان والمكان في القصة يُسمّيان setting."

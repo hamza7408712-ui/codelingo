@@ -7,7 +7,7 @@
         {
           "id": "science",
           "title": "العلوم",
-          "icon": "🔬",
+          "icon": "",
           "color": "#10b981",
           "terms": [
             {
@@ -33,7 +33,7 @@
         {
           "id": "math",
           "title": "الرياضيات",
-          "icon": "📐",
+          "icon": "",
           "color": "#3b82f6",
           "terms": [
             {
@@ -59,7 +59,7 @@
         {
           "id": "english",
           "title": "اللغة الإنجليزية",
-          "icon": "🇬🇧",
+          "icon": "",
           "color": "#ec4899",
           "terms": [
             {

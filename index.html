@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
@@ -26,10 +25,7 @@
       --border: #fed7aa;
     }
 
-    * {
-      box-sizing: border-box;
-      -webkit-tap-highlight-color: transparent;
-    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
 
     body {
       margin: 0;
@@ -47,13 +43,21 @@
       outline: none;
       transition: transform 0.12s ease, background 0.15s ease, box-shadow 0.15s ease;
     }
+    button:active { transform: scale(0.96); }
 
-    button:active {
-      transform: scale(0.96);
+    .hidden { display: none !important; }
+
+    .ui-ico {
+      width: 16px;
+      height: 16px;
+      display: inline-block;
+      vertical-align: middle;
+      flex-shrink: 0;
     }
-
-    .hidden {
-      display: none !important;
+    .ui-ico-lg {
+      width: 48px;
+      height: 48px;
+      display: inline-block;
     }
 
     /* ===== شاشة الدخول ===== */
@@ -122,10 +126,7 @@
       font-size: 15px;
       font-weight: 800;
     }
-
-    .btn-google:hover {
-      background: #f8fafc;
-    }
+    .btn-google:hover { background: #f8fafc; }
 
     .btn-guest {
       width: 100%;
@@ -137,11 +138,7 @@
       font-weight: 700;
       border-radius: 14px;
     }
-
-    .btn-guest:hover {
-      background: #fff7ed;
-      color: #ea580c;
-    }
+    .btn-guest:hover { background: #fff7ed; color: #ea580c; }
 
     /* ===== الهيكل الرئيسي ===== */
     .app-container {
@@ -180,7 +177,7 @@
       padding: 6px 10px;
       font-size: 13px;
       font-weight: 800;
-      max-width: 185px;
+      max-width: 195px;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -196,43 +193,24 @@
     .stat-pill {
       display: inline-flex;
       align-items: center;
-      gap: 4px;
-      padding: 5px 8px;
+      gap: 5px;
+      padding: 5px 9px;
       border-radius: 12px;
       font-size: 13px;
       font-weight: 800;
       border: 1.5px solid transparent;
     }
-
-    .pill-streak {
-      background: #fff7ed;
-      color: #ea580c;
-      border-color: #fed7aa;
-    }
-
-    .pill-gems {
-      background: #f0f9ff;
-      color: #0284c7;
-      border-color: #bae6fd;
-    }
-
-    .pill-hearts {
-      background: #fff1f2;
-      color: #e11d48;
-      border-color: #fecdd3;
-    }
-
-    .pill-exam {
-      background: #f5f3ff;
-      color: #6d28d9;
-      border-color: #ddd6fe;
-    }
+    .pill-streak { background: #fff7ed; color: #ea580c; border-color: #fed7aa; }
+    .pill-gems { background: #f0f9ff; color: #0284c7; border-color: #bae6fd; }
+    .pill-hearts { background: #fff1f2; color: #e11d48; border-color: #fecdd3; }
+    .pill-exam { background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe; }
 
     .icon-btn {
       width: 36px;
       height: 36px;
       border-radius: 12px;
       background: #f8fafc;
+      color: #334155;
       border: 1.5px solid #e2e8f0;
       display: inline-flex;
       align-items: center;
@@ -258,7 +236,6 @@
       font-size: 15px;
       flex-shrink: 0;
     }
-
     .avatar-btn img {
       width: 100%;
       height: 100%;
@@ -279,11 +256,7 @@
       box-shadow: 0 6px 18px rgba(249, 115, 22, 0.08);
     }
 
-    .hero-info {
-      flex: 1;
-      min-width: 0;
-    }
-
+    .hero-info { flex: 1; min-width: 0; }
     .hero-title {
       margin: 0 0 4px;
       font-size: 18px;
@@ -291,7 +264,6 @@
       color: #9a3412;
       line-height: 1.35;
     }
-
     .hero-sub {
       margin: 0 0 10px;
       font-size: 13px;
@@ -307,7 +279,6 @@
       overflow: hidden;
       margin-bottom: 10px;
     }
-
     .progress-fill {
       height: 100%;
       width: 0%;
@@ -341,7 +312,6 @@
       margin-bottom: 14px;
       box-shadow: 0 4px 12px rgba(249, 115, 22, 0.06);
     }
-
     .term-btn {
       background: transparent;
       color: var(--muted);
@@ -351,12 +321,10 @@
       font-weight: 800;
       text-align: center;
     }
-
     .term-btn:hover:not(.active) {
       background: #fff7ed;
       color: #ea580c;
     }
-
     .term-btn.active {
       background: linear-gradient(135deg, #f97316, #ea580c);
       color: #ffffff;
@@ -376,12 +344,7 @@
       gap: 12px;
       box-shadow: 0 10px 26px rgba(124, 58, 237, 0.25);
     }
-
-    .exam-banner-info {
-      flex: 1;
-      min-width: 0;
-    }
-
+    .exam-banner-info { flex: 1; min-width: 0; }
     .exam-banner-badge {
       display: inline-flex;
       align-items: center;
@@ -394,28 +357,25 @@
       font-weight: 800;
       margin-bottom: 6px;
     }
-
     .exam-banner-title {
       margin: 0 0 3px;
       font-size: 16.5px;
       font-weight: 900;
       line-height: 1.35;
     }
-
     .exam-banner-sub {
       margin: 0;
       font-size: 12.5px;
       font-weight: 600;
       opacity: 0.92;
     }
-
     .exam-start-btn {
       flex-shrink: 0;
       background: #facc15;
       color: #422006;
       border-bottom: 4px solid #ca8a04;
       border-radius: 16px;
-      padding: 10px 14px;
+      padding: 10px 16px;
       font-size: 13px;
       font-weight: 900;
       white-space: nowrap;
@@ -430,10 +390,7 @@
       margin-bottom: 8px;
       scrollbar-width: none;
     }
-
-    .unit-tabs::-webkit-scrollbar {
-      display: none;
-    }
+    .unit-tabs::-webkit-scrollbar { display: none; }
 
     .unit-tab {
       flex-shrink: 0;
@@ -445,7 +402,6 @@
       font-size: 13px;
       font-weight: 800;
     }
-
     .unit-tab.active {
       background: #fff7ed;
       color: #ea580c;
@@ -460,20 +416,17 @@
       margin-bottom: 26px;
       box-shadow: 0 10px 24px rgba(245, 158, 11, 0.25);
     }
-
     .unit-banner h2 {
       margin: 0 0 4px;
       font-size: 20px;
       font-weight: 900;
     }
-
     .unit-banner p {
       margin: 0 0 14px;
       font-size: 14px;
       font-weight: 600;
       opacity: 0.95;
     }
-
     .guide-btn {
       display: inline-flex;
       align-items: center;
@@ -503,14 +456,8 @@
       position: relative;
       width: 260px;
     }
-
-    .lesson-node-wrap.shift-right {
-      transform: translateX(-34px);
-    }
-
-    .lesson-node-wrap.shift-left {
-      transform: translateX(34px);
-    }
+    .lesson-node-wrap.shift-right { transform: translateX(-34px); }
+    .lesson-node-wrap.shift-left { transform: translateX(34px); }
 
     .start-tag {
       background: #fff;
@@ -524,17 +471,9 @@
       box-shadow: 0 4px 10px rgba(249, 115, 22, 0.14);
       animation: bounce 1.8s infinite;
     }
-
     @keyframes bounce {
-
-      0%,
-      100% {
-        transform: translateY(0);
-      }
-
-      50% {
-        transform: translateY(-4px);
-      }
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
     }
 
     .lesson-circle {
@@ -544,19 +483,18 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 32px;
+      font-size: 28px;
+      font-weight: 900;
       background: #f59e0b;
       color: #fff;
       border: 4px solid #fef3c7;
       box-shadow: 0 8px 0 #d97706, 0 14px 24px rgba(245, 158, 11, 0.3);
     }
-
     .lesson-circle.completed {
       background: #22c55e;
       border-color: #dcfce7;
       box-shadow: 0 8px 0 #16a34a, 0 14px 24px rgba(34, 197, 94, 0.28);
     }
-
     .lesson-circle.locked {
       background: #e2e8f0;
       color: #94a3b8;
@@ -573,12 +511,14 @@
       text-align: center;
       line-height: 1.45;
     }
-
     .lesson-reward {
       margin-top: 2px;
       font-size: 12px;
       font-weight: 700;
       color: #0284c7;
+    }
+    .lesson-reward.done {
+      color: #16a34a;
     }
 
     /* ===== النوافذ المنبثقة ===== */
@@ -604,17 +544,9 @@
       box-shadow: 0 24px 60px rgba(15, 23, 42, 0.25);
       animation: popIn 0.18s ease-out;
     }
-
     @keyframes popIn {
-      from {
-        opacity: 0;
-        transform: scale(0.95);
-      }
-
-      to {
-        opacity: 1;
-        transform: scale(1);
-      }
+      from { opacity: 0; transform: scale(0.95); }
+      to { opacity: 1; transform: scale(1); }
     }
 
     .modal-header {
@@ -626,29 +558,24 @@
       justify-content: space-between;
       border-radius: 26px 26px 0 0;
     }
-
     .modal-header h3 {
       margin: 0;
       font-size: 18px;
       font-weight: 900;
     }
-
     .modal-close {
       width: 34px;
       height: 34px;
       border-radius: 50%;
       background: rgba(255, 255, 255, 0.22);
       color: #fff;
-      font-size: 18px;
+      font-size: 16px;
       font-weight: 900;
       display: inline-flex;
       align-items: center;
       justify-content: center;
     }
-
-    .modal-body {
-      padding: 20px;
-    }
+    .modal-body { padding: 20px; }
 
     /* ===== نافذة الحساب الشخصي ===== */
     .profile-card {
@@ -661,7 +588,6 @@
       padding: 14px;
       margin-bottom: 16px;
     }
-
     .profile-avatar {
       width: 64px;
       height: 64px;
@@ -677,32 +603,21 @@
       flex-shrink: 0;
       border: 3px solid #fed7aa;
     }
+    .profile-avatar img { width: 100%; height: 100%; object-fit: cover; }
 
-    .profile-avatar img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-    }
-
-    .profile-meta {
-      flex: 1;
-      min-width: 0;
-    }
-
+    .profile-meta { flex: 1; min-width: 0; }
     .profile-name-row {
       display: flex;
       align-items: center;
       gap: 8px;
       flex-wrap: wrap;
     }
-
     .profile-name {
       font-size: 17px;
       font-weight: 900;
       color: #0f172a;
       word-break: break-word;
     }
-
     .edit-name-btn {
       background: #fff7ed;
       color: #ea580c;
@@ -712,7 +627,6 @@
       font-size: 11px;
       font-weight: 800;
     }
-
     .profile-email {
       font-size: 12px;
       color: var(--muted);
@@ -727,7 +641,6 @@
       gap: 6px;
       margin-top: 8px;
     }
-
     .name-editor input {
       flex: 1;
       min-width: 100px;
@@ -739,7 +652,6 @@
       font-weight: 700;
       outline: none;
     }
-
     .name-editor .save-btn {
       background: #f97316;
       color: #fff;
@@ -748,7 +660,6 @@
       font-size: 12px;
       font-weight: 800;
     }
-
     .name-editor .cancel-btn {
       background: #e2e8f0;
       color: #475569;
@@ -764,42 +675,18 @@
       gap: 10px;
       margin-bottom: 18px;
     }
-
     .p-stat-box {
       border-radius: 16px;
       padding: 12px 8px;
       text-align: center;
       border: 1.5px solid transparent;
     }
-
-    .p-stat-box.yellow {
-      background: #fefce8;
-      border-color: #fde047;
-      color: #a16207;
-    }
-
-    .p-stat-box.blue {
-      background: #f0f9ff;
-      border-color: #bae6fd;
-      color: #0369a1;
-    }
-
-    .p-stat-box.orange {
-      background: #fff7ed;
-      border-color: #fed7aa;
-      color: #c2410c;
-    }
-
-    .p-stat-num {
-      font-size: 20px;
-      font-weight: 900;
-      margin: 2px 0;
-    }
-
-    .p-stat-label {
-      font-size: 11px;
-      font-weight: 800;
-    }
+    .p-stat-box.yellow { background: #fefce8; border-color: #fde047; color: #a16207; }
+    .p-stat-box.blue { background: #f0f9ff; border-color: #bae6fd; color: #0369a1; }
+    .p-stat-box.orange { background: #fff7ed; border-color: #fed7aa; color: #c2410c; }
+    .p-stat-ico { margin-bottom: 4px; display: flex; justify-content: center; }
+    .p-stat-num { font-size: 20px; font-weight: 900; margin: 2px 0; }
+    .p-stat-label { font-size: 11px; font-weight: 800; }
 
     .btn-outline-full {
       width: 100%;
@@ -812,7 +699,6 @@
       color: #1e293b;
       margin-bottom: 10px;
     }
-
     .btn-danger-full {
       width: 100%;
       padding: 12px;
@@ -843,7 +729,6 @@
       align-items: center;
       gap: 12px;
     }
-
     .quiz-progress-bar {
       flex: 1;
       height: 14px;
@@ -851,14 +736,12 @@
       border-radius: 999px;
       overflow: hidden;
     }
-
     .quiz-progress-fill {
       height: 100%;
       background: linear-gradient(90deg, #f97316, #22c55e);
       border-radius: 999px;
       transition: width 0.3s ease;
     }
-
     .quiz-progress-fill.exam-mode {
       background: linear-gradient(90deg, #7c3aed, #a855f7);
     }
@@ -883,13 +766,11 @@
       margin-bottom: 18px;
       box-shadow: 0 8px 20px rgba(249, 115, 22, 0.08);
     }
-
     .quiz-question-card.ministerial-card {
       background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
       border-color: #f59e0b;
       box-shadow: 0 10px 24px rgba(245, 158, 11, 0.16);
     }
-
     .quiz-badges-row {
       display: flex;
       align-items: center;
@@ -897,7 +778,6 @@
       flex-wrap: wrap;
       margin-bottom: 10px;
     }
-
     .quiz-q-badge {
       display: inline-block;
       background: #fff7ed;
@@ -907,18 +787,16 @@
       padding: 4px 10px;
       border-radius: 999px;
     }
-
     .quiz-ministerial-badge {
       display: inline-block;
       background: linear-gradient(135deg, #f59e0b, #d97706);
       color: #ffffff;
       font-size: 12px;
       font-weight: 900;
-      padding: 4px 11px;
+      padding: 4px 12px;
       border-radius: 999px;
       box-shadow: 0 3px 8px rgba(217, 119, 6, 0.25);
     }
-
     .quiz-q-text {
       margin: 0;
       font-size: 20px;
@@ -932,7 +810,6 @@
       flex-direction: column;
       gap: 12px;
     }
-
     .option-btn {
       width: 100%;
       text-align: right;
@@ -948,57 +825,40 @@
       align-items: center;
       justify-content: space-between;
     }
-
     .option-btn:hover:not(:disabled) {
       border-color: #fb923c;
       background: #fff7ed;
     }
-
     .option-btn.correct {
       background: #dcfce7;
       border-color: #22c55e;
       border-bottom-color: #16a34a;
       color: #166534;
     }
-
     .option-btn.wrong {
       background: #fee2e2;
       border-color: #ef4444;
       border-bottom-color: #dc2626;
       color: #991b1b;
     }
-
-    .option-btn:disabled {
-      cursor: default;
-    }
+    .option-btn:disabled { cursor: default; }
 
     .quiz-footer {
       border-top: 2px solid #f1f5f9;
       background: #fff;
       padding: 16px;
     }
-
-    .quiz-footer.correct-bg {
-      background: #dcfce7;
-      border-top-color: #86efac;
-    }
-
-    .quiz-footer.wrong-bg {
-      background: #fee2e2;
-      border-top-color: #fca5a5;
-    }
-
+    .quiz-footer.correct-bg { background: #dcfce7; border-top-color: #86efac; }
+    .quiz-footer.wrong-bg { background: #fee2e2; border-top-color: #fca5a5; }
     .quiz-footer-inner {
       max-width: 620px;
       margin: 0 auto;
     }
-
     .feedback-title {
       font-size: 17px;
       font-weight: 900;
       margin: 0 0 4px;
     }
-
     .feedback-desc {
       font-size: 14px;
       font-weight: 700;
@@ -1016,21 +876,9 @@
       font-size: 16px;
       font-weight: 900;
     }
-
-    .btn-primary.green {
-      background: var(--green);
-      border-bottom-color: var(--green-dark);
-    }
-
-    .btn-primary.red {
-      background: var(--red);
-      border-bottom-color: #b91c1c;
-    }
-
-    .btn-primary.purple {
-      background: var(--purple);
-      border-bottom-color: var(--purple-dark);
-    }
+    .btn-primary.green { background: var(--green); border-bottom-color: var(--green-dark); }
+    .btn-primary.red { background: var(--red); border-bottom-color: #b91c1c; }
+    .btn-primary.purple { background: var(--purple); border-bottom-color: var(--purple-dark); }
 
     /* ===== نتائج الامتحان الشامل ===== */
     .exam-score-circle {
@@ -1045,20 +893,17 @@
       align-items: center;
       justify-content: center;
     }
-
     .exam-score-big {
       font-size: 28px;
       font-weight: 900;
       color: #5b21b6;
       line-height: 1.1;
     }
-
     .exam-score-pct {
       font-size: 13px;
       font-weight: 800;
       color: #7c3aed;
     }
-
     .mistakes-box {
       text-align: right;
       margin: 14px 0 18px;
@@ -1068,7 +913,6 @@
       flex-direction: column;
       gap: 8px;
     }
-
     .mistake-item {
       background: #fff1f2;
       border: 1.5px solid #fecdd3;
@@ -1077,17 +921,8 @@
       font-size: 13px;
       line-height: 1.55;
     }
-
-    .mistake-q {
-      font-weight: 800;
-      color: #881337;
-      margin-bottom: 4px;
-    }
-
-    .mistake-ans {
-      font-weight: 700;
-      color: #166534;
-    }
+    .mistake-q { font-weight: 800; color: #881337; margin-bottom: 4px; }
+    .mistake-ans { font-weight: 700; color: #166534; }
 
     /* ===== المتجر والدليل واختيار المادة ===== */
     .guide-list {
@@ -1098,7 +933,6 @@
       flex-direction: column;
       gap: 10px;
     }
-
     .guide-list li {
       background: #fffbeb;
       border: 1.5px solid #fde68a;
@@ -1115,7 +949,6 @@
       grid-template-columns: repeat(2, 1fr);
       gap: 12px;
     }
-
     .shop-item {
       background: #f8fafc;
       border: 2px solid #e2e8f0;
@@ -1126,24 +959,16 @@
       flex-direction: column;
       align-items: center;
     }
-
     .shop-item.equipped {
       background: #fff7ed;
       border-color: #f97316;
     }
-
     .shop-item-preview {
       width: 74px;
       height: 74px;
       margin-bottom: 6px;
     }
-
-    .shop-item-name {
-      font-size: 13px;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-
+    .shop-item-name { font-size: 13px; font-weight: 800; margin-bottom: 8px; }
     .shop-item-btn {
       width: 100%;
       padding: 7px 10px;
@@ -1153,16 +978,8 @@
       background: #0284c7;
       color: #fff;
     }
-
-    .shop-item-btn.equip {
-      background: #22c55e;
-    }
-
-    .shop-item-btn.active {
-      background: #fed7aa;
-      color: #9a3412;
-      cursor: default;
-    }
+    .shop-item-btn.equip { background: #22c55e; }
+    .shop-item-btn.active { background: #fed7aa; color: #9a3412; cursor: default; }
 
     .subject-option-btn {
       width: 100%;
@@ -1177,12 +994,23 @@
       font-size: 15px;
       font-weight: 800;
     }
-
     .subject-option-btn.selected {
       border-color: #10b981;
       background: #ecfdf5;
       color: #065f46;
     }
+
+    .modal-hero-ico {
+      margin: 0 auto 10px;
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-hero-ico.hearts-bg { background: #fff1f2; color: #e11d48; }
+    .modal-hero-ico.win-bg { background: #dcfce7; color: #16a34a; }
 
     /* ===== رسم فوكسي ===== */
     .foxy-svg-wrap {
@@ -1196,65 +1024,32 @@
     }
 
     @media (max-width: 480px) {
-      .subject-pill {
-        font-size: 12px;
-        padding: 5px 8px;
-        max-width: 128px;
-      }
-
-      .stat-pill {
-        font-size: 12px;
-        padding: 4px 6px;
-      }
-
-      .hero-title {
-        font-size: 16px;
-      }
-
-      .quiz-q-text {
-        font-size: 18px;
-      }
-
-      .term-btn {
-        font-size: 12px;
-        padding: 8px 4px;
-      }
-
-      .exam-banner-card {
-        flex-direction: column;
-        align-items: stretch;
-        text-align: right;
-      }
-
-      .exam-start-btn {
-        width: 100%;
-        text-align: center;
-      }
+      .subject-pill { font-size: 12px; padding: 5px 8px; max-width: 132px; }
+      .stat-pill { font-size: 12px; padding: 4px 6px; }
+      .hero-title { font-size: 16px; }
+      .quiz-q-text { font-size: 18px; }
+      .term-btn { font-size: 12px; padding: 8px 4px; }
+      .exam-banner-card { flex-direction: column; align-items: stretch; text-align: right; }
+      .exam-start-btn { width: 100%; text-align: center; }
     }
   </style>
 </head>
-
 <body>
 
   <!-- ===== 1. شاشة تسجيل الدخول ===== -->
   <div id="auth-screen">
     <div class="auth-card">
       <div class="foxy-svg-wrap" style="margin: 0 auto; width: 104px; height: 104px;" id="auth-foxy-art"></div>
-      <div class="auth-badge">🦊 فوكسي — المنهاج الإماراتي</div>
+      <div class="auth-badge">فوكسي — المنهاج الإماراتي</div>
       <h1 class="auth-title">أهلاً بك يا بطل!</h1>
-      <p class="auth-sub">سجّل دخولك بحساب Google ليحفظ لك فوكسي مراحلك وجواهرك ودرجات الامتحانات في جميع فصولك
-        الدراسية.</p>
+      <p class="auth-sub">سجّل دخولك بحساب Google ليحفظ لك فوكسي مراحلك وجواهرك ودرجات الامتحانات في جميع فصولك الدراسية.</p>
 
       <button id="btn-auth-google" class="btn-google" type="button">
         <svg width="20" height="20" viewBox="0 0 24 24">
-          <path fill="#4285F4"
-            d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z" />
-          <path fill="#34A853"
-            d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z" />
-          <path fill="#FBBC05"
-            d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z" />
-          <path fill="#EA4335"
-            d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z" />
+          <path fill="#4285F4" d="M23.49 12.27c0-.79-.07-1.54-.19-2.27H12v4.51h6.47c-.29 1.48-1.14 2.73-2.4 3.58v3h3.86c2.26-2.09 3.56-5.17 3.56-8.82z"/>
+          <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.86-3c-1.08.72-2.45 1.16-4.07 1.16-3.13 0-5.78-2.11-6.73-4.96H1.29v3.09C3.26 21.3 7.31 24 12 24z"/>
+          <path fill="#FBBC05" d="M5.27 14.29c-.25-.72-.38-1.49-.38-2.29s.14-1.57.38-2.29V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.98-3.09z"/>
+          <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.98 3.09c.95-2.85 3.6-4.96 6.73-4.96z"/>
         </svg>
         <span id="btn-auth-google-text">تسجيل الدخول بحساب Google</span>
       </button>
@@ -1266,26 +1061,40 @@
   <!-- ===== 2. واجهة التطبيق الرئيسية ===== -->
   <div id="app-shell" class="app-container hidden">
     <header class="topbar">
-      <button id="btn-subject-picker" class="subject-pill" type="button">🔬 العلوم</button>
+      <button id="btn-subject-picker" class="subject-pill" type="button">
+        <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span id="subject-pill-label">العلوم • الصف الثالث</span>
+      </button>
       <div class="stats-row">
-        <div class="stat-pill pill-streak" title="أيام الحماس">🔥 <span id="top-streak">0</span></div>
-        <div class="stat-pill pill-gems" title="الجواهر">💎 <span id="top-gems">0</span></div>
-        <button id="btn-hearts" class="stat-pill pill-hearts" type="button" title="الأرواح">❤️ <span
-            id="top-hearts">5</span></button>
-        <button id="btn-sound" class="icon-btn" type="button" title="الصوت">🔊</button>
-        <button id="btn-profile" class="avatar-btn" type="button" title="حسابي الشخصي">🦊</button>
+        <div class="stat-pill pill-streak" title="أيام الحماس">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2.5c.4 3-1.4 4.8-2.7 6.1-1.4 1.4-2.3 2.7-2.3 4.6 0 2.5 1.8 4.8 4.5 4.8 2.9 0 5-2.3 5-5.3 0-3.1-2-6.1-4.5-10.2zm-1.1 13.5c-1.1 0-1.9-.9-1.9-2 0-.9.5-1.6 1.4-2.4.7.9 1.9 2.2 1.9 3.1 0 .8-.6 1.3-1.4 1.3z"/></svg>
+          <span id="top-streak">0</span>
+        </div>
+        <div class="stat-pill pill-gems" title="الجواهر">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 12L2 9l4-6z"/></svg>
+          <span id="top-gems">0</span>
+        </div>
+        <button id="btn-hearts" class="stat-pill pill-hearts" type="button" title="الأرواح">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+          <span id="top-hearts">5</span>
+        </button>
+        <button id="btn-sound" class="icon-btn" type="button" title="الصوت" aria-label="تبديل الصوت"></button>
+        <button id="btn-profile" class="avatar-btn" type="button" title="حسابي الشخصي" aria-label="حسابي الشخصي"></button>
       </div>
     </header>
 
     <section class="hero-card">
       <div class="foxy-svg-wrap" id="hero-foxy-art"></div>
       <div class="hero-info">
-        <h1 class="hero-title" id="hero-greeting">أهلاً! أنا فوكسي رفيقك في العلوم 🦊</h1>
+        <h1 class="hero-title" id="hero-greeting">أهلاً! أنا فوكسي رفيقك في العلوم</h1>
         <p class="hero-sub" id="hero-progress-text">أكملت 0 من 0 مراحل (0%) — هيا نبدأ المغامرة!</p>
         <div class="progress-track">
           <div class="progress-fill" id="hero-progress-fill"></div>
         </div>
-        <button id="btn-open-shop" class="shop-cta" type="button">🛍️ ملابس فوكسي</button>
+        <button id="btn-open-shop" class="shop-cta" type="button">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span>ملابس فوكسي</span>
+        </button>
       </div>
     </section>
 
@@ -1295,11 +1104,11 @@
     <!-- بطاقة الامتحان الشامل للفصل -->
     <section id="exam-banner-card" class="exam-banner-card hidden">
       <div class="exam-banner-info">
-        <div class="exam-banner-badge" id="exam-best-badge">🏆 اختبار شامل • 20 سؤالاً</div>
+        <div class="exam-banner-badge" id="exam-best-badge">اختبار شامل • 20 سؤالاً</div>
         <h2 class="exam-banner-title" id="exam-banner-title">الامتحان الشامل</h2>
         <p class="exam-banner-sub" id="exam-banner-sub">20 سؤالاً تغطي جميع وحدات الفصل والأسئلة الوزارية</p>
       </div>
-      <button id="btn-start-exam" class="exam-start-btn" type="button">📝 ابدأ الامتحان</button>
+      <button id="btn-start-exam" class="exam-start-btn" type="button">ابدأ الامتحان</button>
     </section>
 
     <div id="unit-tabs" class="unit-tabs"></div>
@@ -1307,7 +1116,10 @@
     <section id="unit-banner" class="unit-banner">
       <h2 id="unit-title">جاري تحميل المنهج...</h2>
       <p id="unit-desc"></p>
-      <button id="btn-quick-guide" class="guide-btn" type="button">📖 دليل سريع للوحدة</button>
+      <button id="btn-quick-guide" class="guide-btn" type="button">
+        <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <span>دليل سريع للوحدة</span>
+      </button>
     </section>
 
     <main id="lesson-path" class="lesson-path"></main>
@@ -1316,19 +1128,26 @@
   <!-- ===== 3. شاشة حل الأسئلة والامتحان ===== -->
   <div id="quiz-screen" class="hidden">
     <div class="quiz-top">
-      <button id="btn-quiz-close" class="icon-btn" type="button" title="خروج">✕</button>
+      <button id="btn-quiz-close" class="icon-btn" type="button" title="خروج" aria-label="خروج">
+        <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
       <div class="quiz-progress-bar">
         <div id="quiz-progress-fill" class="quiz-progress-fill" style="width: 0%"></div>
       </div>
-      <div class="stat-pill pill-hearts" id="quiz-hearts-pill">❤️ <span id="quiz-hearts">5</span></div>
-      <div class="stat-pill pill-exam hidden" id="quiz-exam-pill">📝 <span id="quiz-exam-score">0/20</span></div>
+      <div class="stat-pill pill-hearts" id="quiz-hearts-pill">
+        <svg class="ui-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <span id="quiz-hearts">5</span>
+      </div>
+      <div class="stat-pill pill-exam hidden" id="quiz-exam-pill">
+        <span id="quiz-exam-score">0/20</span>
+      </div>
     </div>
 
     <div class="quiz-body" id="quiz-body">
       <div class="quiz-question-card" id="quiz-question-card">
         <div class="quiz-badges-row">
           <span class="quiz-q-badge" id="quiz-q-counter">سؤال 1 من 7</span>
-          <span class="quiz-ministerial-badge hidden" id="quiz-ministerial-badge">🏛️ سؤال وزاري</span>
+          <span class="quiz-ministerial-badge hidden" id="quiz-ministerial-badge">سؤال وزاري</span>
         </div>
         <p class="quiz-q-text" id="quiz-q-text"></p>
       </div>
@@ -1348,16 +1167,18 @@
   <div id="modal-profile" class="modal-backdrop hidden">
     <div class="modal-box">
       <div class="modal-header">
-        <h3>👤 حسابي الشخصي</h3>
-        <button class="modal-close" data-close="modal-profile" type="button">✕</button>
+        <h3>حسابي الشخصي</h3>
+        <button class="modal-close" data-close="modal-profile" type="button" aria-label="إغلاق">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body">
         <div class="profile-card">
-          <div class="profile-avatar" id="prof-avatar">🦊</div>
+          <div class="profile-avatar" id="prof-avatar"></div>
           <div class="profile-meta">
             <div class="profile-name-row">
               <span class="profile-name" id="prof-name">طالب ضيف</span>
-              <button id="btn-edit-name" class="edit-name-btn" type="button">✏️ تغيير الاسم</button>
+              <button id="btn-edit-name" class="edit-name-btn" type="button">تغيير الاسم</button>
             </div>
             <div class="profile-email" id="prof-email">جلسة ضيف بدون حساب Google</div>
             <div id="name-editor-box" class="name-editor hidden">
@@ -1370,24 +1191,30 @@
 
         <div class="profile-stats-grid">
           <div class="p-stat-box yellow">
-            <div>⭐</div>
+            <div class="p-stat-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </div>
             <div class="p-stat-num" id="prof-lessons">0</div>
             <div class="p-stat-label">مراحل مكتملة</div>
           </div>
           <div class="p-stat-box blue">
-            <div>💎</div>
+            <div class="p-stat-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3h12l4 6-10 12L2 9l4-6z"/></svg>
+            </div>
             <div class="p-stat-num" id="prof-gems">0</div>
             <div class="p-stat-label">الجواهر</div>
           </div>
           <div class="p-stat-box orange">
-            <div>🔥</div>
+            <div class="p-stat-ico">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 2.5c.4 3-1.4 4.8-2.7 6.1-1.4 1.4-2.3 2.7-2.3 4.6 0 2.5 1.8 4.8 4.5 4.8 2.9 0 5-2.3 5-5.3 0-3.1-2-6.1-4.5-10.2z"/></svg>
+            </div>
             <div class="p-stat-num" id="prof-streak">0</div>
             <div class="p-stat-label">أيام الحماس</div>
           </div>
         </div>
 
         <button id="btn-prof-google" class="btn-outline-full" type="button">تسجيل الدخول / تبديل حساب Google</button>
-        <button id="btn-prof-logout" class="btn-danger-full" type="button">🚪 تسجيل الخروج</button>
+        <button id="btn-prof-logout" class="btn-danger-full" type="button">تسجيل الخروج</button>
       </div>
     </div>
   </div>
@@ -1396,12 +1223,14 @@
   <div id="modal-guide" class="modal-backdrop hidden">
     <div class="modal-box">
       <div class="modal-header">
-        <h3>📖 الدليل السريع</h3>
-        <button class="modal-close" data-close="modal-guide" type="button">✕</button>
+        <h3>الدليل السريع</h3>
+        <button class="modal-close" data-close="modal-guide" type="button" aria-label="إغلاق">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body">
         <ul id="guide-list" class="guide-list"></ul>
-        <button class="btn-primary" data-close="modal-guide" type="button">فهمت! هيا نبدأ 🚀</button>
+        <button class="btn-primary" data-close="modal-guide" type="button">فهمت! هيا نبدأ</button>
       </div>
     </div>
   </div>
@@ -1410,12 +1239,13 @@
   <div id="modal-shop" class="modal-backdrop hidden">
     <div class="modal-box">
       <div class="modal-header">
-        <h3>🛍️ متجر ملابس فوكسي</h3>
-        <button class="modal-close" data-close="modal-shop" type="button">✕</button>
+        <h3>متجر ملابس فوكسي</h3>
+        <button class="modal-close" data-close="modal-shop" type="button" aria-label="إغلاق">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body">
-        <p style="margin:0 0 14px; font-size:14px; font-weight:800; color:#0284c7;">رصيدك الحالي: 💎 <span
-            id="shop-gems">0</span> جوهرة</p>
+        <p style="margin:0 0 14px; font-size:14px; font-weight:800; color:#0284c7;">رصيدك الحالي: <span id="shop-gems">0</span> جوهرة</p>
         <div id="shop-grid" class="shop-grid"></div>
       </div>
     </div>
@@ -1425,8 +1255,10 @@
   <div id="modal-subjects" class="modal-backdrop hidden">
     <div class="modal-box">
       <div class="modal-header">
-        <h3>📚 اختر الصف والمادة</h3>
-        <button class="modal-close" data-close="modal-subjects" type="button">✕</button>
+        <h3>اختر الصف والمادة</h3>
+        <button class="modal-close" data-close="modal-subjects" type="button" aria-label="إغلاق">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body" id="subjects-list-body"></div>
     </div>
@@ -1436,21 +1268,23 @@
   <div id="modal-hearts" class="modal-backdrop hidden">
     <div class="modal-box">
       <div class="modal-header" style="background: linear-gradient(135deg, #f43f5e, #e11d48);">
-        <h3>❤️ استرداد الأرواح</h3>
-        <button class="modal-close" data-close="modal-hearts" type="button">✕</button>
+        <h3>استرداد الأرواح</h3>
+        <button class="modal-close" data-close="modal-hearts" type="button" aria-label="إغلاق">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body" style="text-align: center;">
-        <div style="font-size: 46px; margin-bottom: 6px;">❤️</div>
-        <h4 id="hearts-modal-title" style="margin: 0 0 8px; font-size: 18px; font-weight: 900;">تحتاج أرواحاً لإكمال
-          المغامرة!</h4>
-        <p style="margin: 0 0 18px; font-size: 14px; color: #64748b;">اختر الطريقة المناسبة لتعبئة أرواحك والعودة
-          للمرحلة فوراً:</p>
+        <div class="modal-hero-ico hearts-bg">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        </div>
+        <h4 id="hearts-modal-title" style="margin: 0 0 8px; font-size: 18px; font-weight: 900;">تحتاج أرواحاً لإكمال المغامرة!</h4>
+        <p style="margin: 0 0 18px; font-size: 14px; color: #64748b;">اختر الطريقة المناسبة لتعبئة أرواحك والعودة للمرحلة فوراً:</p>
 
         <button id="btn-refill-gems" class="btn-primary" style="margin-bottom: 10px;" type="button">
-          💎 تعبئة كاملة (5 أرواح) مقابل 15 جوهرة
+          تعبئة كاملة (5 أرواح) مقابل 15 جوهرة
         </button>
         <button id="btn-refill-ad" class="btn-primary green" type="button">
-          🎬 استرداد +2 روح مجاناً (مكافأة)
+          استرداد +2 روح مجاناً (مكافأة)
         </button>
       </div>
     </div>
@@ -1460,14 +1294,18 @@
   <div id="modal-complete" class="modal-backdrop hidden">
     <div class="modal-box">
       <div class="modal-header" style="background: linear-gradient(135deg, #22c55e, #16a34a);">
-        <h3>🎉 أحسنت يا بطل!</h3>
-        <button class="modal-close" data-close="modal-complete" type="button">✕</button>
+        <h3>أحسنت يا بطل!</h3>
+        <button class="modal-close" data-close="modal-complete" type="button" aria-label="إغلاق">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body" style="text-align: center;">
-        <div style="font-size: 58px; margin-bottom: 6px;">🏆</div>
+        <div class="modal-hero-ico win-bg">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
         <h3 id="complete-lesson-title" style="margin: 0 0 8px; font-size: 20px; font-weight: 900;"></h3>
         <p id="complete-reward-text" style="margin: 0 0 20px; font-size: 15px; font-weight: 800; color: #0284c7;"></p>
-        <button id="btn-complete-ok" class="btn-primary green" type="button">رائع! العودة للمسار 🚀</button>
+        <button id="btn-complete-ok" class="btn-primary green" type="button">رائع! العودة للمسار</button>
       </div>
     </div>
   </div>
@@ -1476,8 +1314,10 @@
   <div id="modal-exam-result" class="modal-backdrop hidden">
     <div class="modal-box">
       <div class="modal-header" style="background: linear-gradient(135deg, #5b21b6, #7c3aed);">
-        <h3>🏆 نتيجة الامتحان الشامل</h3>
-        <button class="modal-close" data-close="modal-exam-result" type="button">✕</button>
+        <h3>نتيجة الامتحان الشامل</h3>
+        <button class="modal-close" data-close="modal-exam-result" type="button" aria-label="إغلاق">
+          <svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body" style="text-align: center;">
         <div class="exam-score-circle">
@@ -1489,15 +1329,13 @@
 
         <div id="exam-mistakes-wrap" class="hidden">
           <div style="text-align: right; font-size: 13px; font-weight: 900; color: #991b1b; margin-bottom: 6px;">
-            📌 مراجعة الأسئلة التي أخطأت فيها:
+            مراجعة الأسئلة التي أخطأت فيها:
           </div>
           <div id="exam-mistakes-list" class="mistakes-box"></div>
         </div>
 
-        <button id="btn-exam-retry" class="btn-primary purple" style="margin-bottom: 10px;" type="button">🔄 إعادة
-          الامتحان الشامل</button>
-        <button id="btn-exam-close" class="btn-outline-full" style="margin-bottom: 0;" type="button">العودة لمسار الدروس
-          🚀</button>
+        <button id="btn-exam-retry" class="btn-primary purple" style="margin-bottom: 10px;" type="button">إعادة الامتحان الشامل</button>
+        <button id="btn-exam-close" class="btn-outline-full" style="margin-bottom: 0;" type="button">العودة لمسار الدروس</button>
       </div>
     </div>
   </div>
@@ -1536,6 +1374,14 @@
     const fbDb = getFirestore(fbApp);
     const googleProvider = new GoogleAuthProvider();
 
+    const ICONS = {
+      soundOn: `<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>`,
+      soundOff: `<svg class="ui-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg>`,
+      user: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+      check: `<svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>`,
+      lock: `<svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`
+    };
+
     const FALLBACK_SUBJECTS = {
       grades: [
         {
@@ -1545,7 +1391,7 @@
             {
               id: "science",
               title: "العلوم",
-              icon: "🔬",
+              icon: "",
               color: "#10b981",
               terms: [
                 { id: "t1", title: "الفصل الأول", short: "الفصل 1", file: "./data/g3_science_t1.json" },
@@ -1556,12 +1402,23 @@
             {
               id: "math",
               title: "الرياضيات",
-              icon: "📐",
+              icon: "",
               color: "#3b82f6",
               terms: [
                 { id: "t1", title: "الفصل الأول", short: "الفصل 1", file: "./data/g3_math_t1.json" },
                 { id: "t2", title: "الفصل الثاني", short: "الفصل 2", file: "./data/g3_math_t2.json" },
                 { id: "t3", title: "الفصل الثالث", short: "الفصل 3", file: "./data/g3_math_t3.json" }
+              ]
+            },
+            {
+              id: "english",
+              title: "اللغة الإنجليزية",
+              icon: "",
+              color: "#ec4899",
+              terms: [
+                { id: "t1", title: "الفصل الأول", short: "الفصل 1", file: "./data/g3_english_t1.json" },
+                { id: "t2", title: "الفصل الثاني", short: "الفصل 2", file: "./data/g3_english_t2.json" },
+                { id: "t3", title: "الفصل الثالث", short: "الفصل 3", file: "./data/g3_english_t3.json" }
               ]
             }
           ]
@@ -1573,7 +1430,7 @@
       grade: "الصف الثالث",
       subject: "العلوم",
       term: "الفصل الأول",
-      icon: "🔬",
+      icon: "",
       units: [
         {
           id: "u1",
@@ -1589,11 +1446,11 @@
             {
               id: "g3_sci_u1_l1",
               title: "الدرس 1 (المرحلة 1): الحركة والموقع",
-              icon: "🏃",
+              icon: "",
               gemsReward: 15,
               questions: [
-                { type: "mcq", prompt: "ما الذي يصف تغيّر موقع الجسم من مكان إلى آخر؟", options: ["الحركة 🏃", "اللون 🎨", "الرائحة 🌸", "الصوت 🔊"], answer: 0, explanation: "ممتاز! عندما ينتقل الجسم من مكان لآخر نسمّي ذلك (الحركة)." },
-                { type: "tf", prompt: "تتحرّك السيارة الأسرع مسافة أطول في نفس الوقت.", options: ["صح ✅", "خطأ ❌"], answer: 0, explanation: "صحيح! السرعة تعني قطع مسافة أكبر في وقت أقل." }
+                { type: "mcq", prompt: "ما الذي يصف تغيّر موقع الجسم من مكان إلى آخر؟", options: ["الحركة", "اللون", "الرائحة", "الصوت"], answer: 0, explanation: "ممتاز! عندما ينتقل الجسم من مكان لآخر نسمّي ذلك (الحركة)." },
+                { type: "tf", prompt: "تتحرّك السيارة الأسرع مسافة أطول في نفس الوقت.", options: ["صح", "خطأ"], answer: 0, explanation: "صحيح! السرعة تعني قطع مسافة أكبر في وقت أقل." }
               ]
             }
           ]
@@ -1668,7 +1525,7 @@
           osc.stop(start + duration);
           start += duration * 0.7;
         });
-      } catch { }
+      } catch {}
     }
 
     const SFX = {
@@ -1770,7 +1627,7 @@
     function saveLocal() {
       try {
         localStorage.setItem(getLocalKey(), JSON.stringify({ state, customName }));
-      } catch { }
+      } catch {}
     }
 
     function loadLocal() {
@@ -1893,24 +1750,24 @@
       } else if (fbUser) {
         el.textContent = getDisplayName().charAt(0).toUpperCase();
       } else {
-        el.textContent = "🦊";
+        el.innerHTML = ICONS.user;
       }
     }
 
     function renderApp() {
-      document.getElementById("btn-subject-picker").textContent =
-        `${currentCurriculum.icon || "📚"} ${currentCurriculum.subject} • ${currentCurriculum.grade}`;
+      document.getElementById("subject-pill-label").textContent =
+        `${currentCurriculum.subject} • ${currentCurriculum.grade}`;
       document.getElementById("top-streak").textContent = state.streak;
       document.getElementById("top-gems").textContent = state.gems;
       document.getElementById("top-hearts").textContent = state.hearts;
-      document.getElementById("btn-sound").textContent = state.soundOn ? "🔊" : "🔇";
+      document.getElementById("btn-sound").innerHTML = state.soundOn ? ICONS.soundOn : ICONS.soundOff;
       renderAvatar(document.getElementById("btn-profile"));
 
       document.getElementById("hero-foxy-art").innerHTML = foxySVG(state.equippedOutfit);
       const firstName = getDisplayName().split(" ")[0];
       const termLabel = currentCurriculum.term ? ` (${currentCurriculum.term})` : "";
       document.getElementById("hero-greeting").textContent =
-        `أهلاً ${firstName}! أنا فوكسي رفيقك في ${currentCurriculum.subject} 🦊`;
+        `أهلاً ${firstName}! أنا فوكسي رفيقك في ${currentCurriculum.subject}`;
 
       const allLessons = currentCurriculum.units.flatMap((u) => u.lessons);
       const doneCount = allLessons.filter((l) => state.completedLessons.includes(l.id)).length;
@@ -1956,12 +1813,12 @@
         if (typeof best === "number") {
           const bestPct = Math.round((best / totalQ) * 100);
           document.getElementById("exam-best-badge").textContent =
-            `🏆 أفضل درجة: ${best}/${totalQ} (${bestPct}%)`;
-          document.getElementById("btn-start-exam").textContent = "🔄 إعادة الامتحان";
+            `أفضل درجة: ${best}/${totalQ} (${bestPct}%)`;
+          document.getElementById("btn-start-exam").textContent = "إعادة الامتحان";
         } else {
           document.getElementById("exam-best-badge").textContent =
-            `🏆 اختبار شامل • ${totalQ} سؤالاً`;
-          document.getElementById("btn-start-exam").textContent = "📝 ابدأ الامتحان";
+            `اختبار شامل • ${totalQ} سؤالاً`;
+          document.getElementById("btn-start-exam").textContent = "ابدأ الامتحان";
         }
       } else {
         examCard.classList.add("hidden");
@@ -2015,7 +1872,13 @@
         const circle = document.createElement("button");
         circle.type = "button";
         circle.className = "lesson-circle" + (isDone ? " completed" : !isUnlocked ? " locked" : "");
-        circle.textContent = isDone ? "⭐" : isUnlocked ? (lesson.icon || "🎯") : "🔒";
+        if (isDone) {
+          circle.innerHTML = ICONS.check;
+        } else if (isUnlocked) {
+          circle.textContent = String(idx + 1);
+        } else {
+          circle.innerHTML = ICONS.lock;
+        }
         circle.onclick = () => {
           if (!isUnlocked) {
             SFX.wrong();
@@ -2029,10 +1892,10 @@
         title.textContent = lesson.title;
 
         const reward = document.createElement("div");
-        reward.className = "lesson-reward";
+        reward.className = "lesson-reward" + (isDone ? " done" : "");
         reward.textContent = isDone
-          ? "✅ مكتملة"
-          : `💎 +${lesson.gemsReward || 15} جواهر • ${lesson.questions.length} أسئلة`;
+          ? "مكتملة"
+          : `+${lesson.gemsReward || 15} جواهر • ${lesson.questions.length} أسئلة`;
 
         wrap.appendChild(circle);
         wrap.appendChild(title);
@@ -2116,6 +1979,10 @@
       renderQuizQuestion();
     }
 
+    function cleanMinisterialPrompt(prompt) {
+      return String(prompt || "").replace(/^\s*سؤال وزاري:\s*/, "");
+    }
+
     function renderQuizQuestion() {
       const q = quiz.questions[quiz.index];
       quiz.answered = false;
@@ -2132,11 +1999,11 @@
 
       const counterEl = document.getElementById("quiz-q-counter");
       if (quiz.isExam) {
-        counterEl.textContent = `📝 امتحان شامل • سؤال ${quiz.index + 1} من ${quiz.totalOriginal}`;
+        counterEl.textContent = `امتحان شامل • سؤال ${quiz.index + 1} من ${quiz.totalOriginal}`;
         counterEl.style.background = "#f5f3ff";
         counterEl.style.color = "#6d28d9";
       } else if (q.isRetry) {
-        counterEl.textContent = "🔁 سؤال إعادة — ركّز هذه المرة!";
+        counterEl.textContent = "سؤال إعادة — ركّز هذه المرة!";
         counterEl.style.background = "#fef3c7";
         counterEl.style.color = "#b45309";
       } else {
@@ -2152,8 +2019,7 @@
       if (isMinisterial) {
         qCard.classList.add("ministerial-card");
         minBadge.classList.remove("hidden");
-        document.getElementById("quiz-q-text").textContent =
-          rawPrompt.replace(/^🏛️\s*سؤال وزاري:\s*/, "");
+        document.getElementById("quiz-q-text").textContent = cleanMinisterialPrompt(rawPrompt);
       } else {
         qCard.classList.remove("ministerial-card");
         minBadge.classList.add("hidden");
@@ -2209,13 +2075,13 @@
 
         footer.className = "quiz-footer correct-bg";
         fbTitle.style.color = "#166534";
-        fbTitle.textContent = q.isRetry ? "🌟 أحسنت! صحّحت خطأك السابق!" : "🎉 إجابة صحيحة!";
+        fbTitle.textContent = q.isRetry ? "أحسنت! صحّحت خطأك السابق!" : "إجابة صحيحة!";
         fbDesc.style.color = "#15803d";
         fbDesc.textContent = q.explanation || "أحسنت يا بطل!";
         nextBtn.className = quiz.isExam ? "btn-primary purple" : "btn-primary green";
         nextBtn.textContent =
           quiz.index + 1 === quiz.questions.length
-            ? (quiz.isExam ? "عرض نتيجة الامتحان 🏆" : "إنهاء المرحلة 🏆")
+            ? (quiz.isExam ? "عرض نتيجة الامتحان" : "إنهاء المرحلة")
             : "السؤال التالي ←";
       } else {
         SFX.wrong();
@@ -2225,18 +2091,18 @@
           const pct = Math.round(((quiz.index + 1) / quiz.totalOriginal) * 100);
           document.getElementById("quiz-progress-fill").style.width = pct + "%";
           quiz.mistakes.push({
-            prompt: String(q.prompt || "").replace(/^🏛️\s*سؤال وزاري:\s*/, ""),
+            prompt: cleanMinisterialPrompt(q.prompt),
             correctText: correctOpt ? correctOpt.text : ""
           });
 
           footer.className = "quiz-footer wrong-bg";
           fbTitle.style.color = "#991b1b";
-          fbTitle.textContent = "🦊 إجابة غير صحيحة — راجع الإجابة الصحيحة بالأخضر";
+          fbTitle.textContent = "إجابة غير صحيحة — راجع الإجابة الصحيحة بالأخضر";
           fbDesc.style.color = "#b91c1c";
           fbDesc.textContent = q.explanation || "";
           nextBtn.className = "btn-primary red";
           nextBtn.textContent =
-            quiz.index + 1 === quiz.questions.length ? "عرض نتيجة الامتحان 🏆" : "السؤال التالي ←";
+            quiz.index + 1 === quiz.questions.length ? "عرض نتيجة الامتحان" : "السؤال التالي ←";
         } else {
           state.hearts = Math.max(0, state.hearts - 1);
           document.getElementById("quiz-hearts").textContent = state.hearts;
@@ -2246,11 +2112,11 @@
 
           footer.className = "quiz-footer wrong-bg";
           fbTitle.style.color = "#991b1b";
-          fbTitle.textContent = "🦊 لا بأس! سنعيد هذا السؤال في نهاية المرحلة";
+          fbTitle.textContent = "لا بأس! سنعيد هذا السؤال في نهاية المرحلة";
           fbDesc.style.color = "#b91c1c";
           fbDesc.textContent = q.explanation || "تفقّد الإجابة الصحيحة المظلّلة بالأخضر.";
           nextBtn.className = "btn-primary red";
-          nextBtn.textContent = state.hearts === 0 ? "استرداد الأرواح ❤️" : "فهمت، متابعة";
+          nextBtn.textContent = state.hearts === 0 ? "استرداد الأرواح" : "فهمت، متابعة";
         }
       }
     }
@@ -2276,7 +2142,7 @@
 
       document.getElementById("complete-lesson-title").textContent = `أتممت: ${lesson.title}`;
       document.getElementById("complete-reward-text").textContent =
-        `حصلت على 💎 +${reward} جواهر جديدة!`;
+        `حصلت على +${reward} جواهر جديدة!`;
       openModal("modal-complete");
     }
 
@@ -2291,16 +2157,16 @@
       const prevBest = typeof state.examScores[exam.id] === "number" ? state.examScores[exam.id] : -1;
       if (score > prevBest) state.examScores[exam.id] = score;
 
-      let gradeText = "💪 حاول مجدداً — راجع أخطاءك وستتفوق!";
+      let gradeText = "حاول مجدداً — راجع أخطاءك وستتفوق!";
       let reward = Math.max(5, Math.round((score / total) * 15));
       if (pct >= 90) {
-        gradeText = `🏆 ممتاز! أنت نجم ${currentCurriculum.subject} الأول!`;
+        gradeText = `ممتاز! أنت نجم ${currentCurriculum.subject} الأول!`;
         reward = exam.gemsReward || 40;
       } else if (pct >= 75) {
-        gradeText = "🌟 جيد جداً! أداء رائع ومتميّز!";
+        gradeText = "جيد جداً! أداء رائع ومتميّز!";
         reward = Math.round((exam.gemsReward || 40) * 0.75);
       } else if (pct >= 60) {
-        gradeText = "👍 ناجح! بداية جميلة، واصل التقدّم!";
+        gradeText = "ناجح! بداية جميلة، واصل التقدّم!";
         reward = Math.round((exam.gemsReward || 40) * 0.5);
       }
 
@@ -2319,7 +2185,7 @@
       document.getElementById("exam-res-pct").textContent = `${pct}%`;
       document.getElementById("exam-res-grade").textContent = gradeText;
       document.getElementById("exam-res-reward").textContent =
-        `حصلت على 💎 +${reward} جواهر! (أعلى درجة محفوظة: ${state.examScores[exam.id]}/${total})`;
+        `حصلت على +${reward} جواهر! (أعلى درجة محفوظة: ${state.examScores[exam.id]}/${total})`;
 
       const wrap = document.getElementById("exam-mistakes-wrap");
       const list = document.getElementById("exam-mistakes-list");
@@ -2330,7 +2196,7 @@
             (m, i) => `
               <div class="mistake-item">
                 <div class="mistake-q">${i + 1}. ${escapeHtml(m.prompt)}</div>
-                <div class="mistake-ans">✅ الإجابة الصحيحة: ${escapeHtml(m.correctText)}</div>
+                <div class="mistake-ans">الإجابة الصحيحة: ${escapeHtml(m.correctText)}</div>
               </div>
             `
           )
@@ -2373,7 +2239,7 @@
       document.getElementById("prof-streak").textContent = state.streak;
 
       document.getElementById("btn-prof-google").textContent =
-        fbUser ? "🔄 تبديل حساب Google" : "تسجيل الدخول بحساب Google لحفظ التقدم";
+        fbUser ? "تبديل حساب Google" : "تسجيل الدخول بحساب Google لحفظ التقدم";
       document.getElementById("name-editor-box").classList.add("hidden");
     }
 
@@ -2397,7 +2263,7 @@
         btn.type = "button";
         if (equipped) {
           btn.className = "shop-item-btn active";
-          btn.textContent = "✅ يرتديه الآن";
+          btn.textContent = "يرتديه الآن";
         } else if (owned) {
           btn.className = "shop-item-btn equip";
           btn.textContent = "ارتداء";
@@ -2410,11 +2276,11 @@
           };
         } else {
           btn.className = "shop-item-btn";
-          btn.textContent = `شراء 💎 ${item.price}`;
+          btn.textContent = `شراء (${item.price} جوهرة)`;
           btn.onclick = () => {
             if (state.gems < item.price) {
               SFX.wrong();
-              alert("تحتاج المزيد من الجواهر! أكمل مرحلة جديدة لتجمع الجواهر 💎");
+              alert("تحتاج المزيد من الجواهر! أكمل مرحلة جديدة لتجمع الجواهر.");
               return;
             }
             SFX.win();
@@ -2449,8 +2315,8 @@
           btn.type = "button";
           btn.className = "subject-option-btn" + (isSelected ? " selected" : "");
           btn.innerHTML = `
-            <span>${subj.icon} ${escapeHtml(subj.title)}<small style="color:#64748b;font-weight:700;">${termsNote}</small></span>
-            <span>${isSelected ? "✅ المختارة" : "فتح ←"}</span>
+            <span>${escapeHtml(subj.title)}<small style="color:#64748b;font-weight:700;">${termsNote}</small></span>
+            <span>${isSelected ? "المختارة" : "فتح ←"}</span>
           `;
           btn.onclick = async () => {
             SFX.click();
@@ -2468,7 +2334,7 @@
 
     async function loginGoogle(forceSelect = false) {
       const txtEl = document.getElementById("btn-auth-google-text");
-      if (txtEl) txtEl.textContent = "⏳ جاري تسجيل الدخول...";
+      if (txtEl) txtEl.textContent = "جاري تسجيل الدخول...";
       try {
         if (forceSelect) {
           await saveCloudNow();
@@ -2546,7 +2412,7 @@
       if (!val) return;
       customName = val;
       if (fbUser) {
-        await updateProfile(fbUser, { displayName: val }).catch(() => { });
+        await updateProfile(fbUser, { displayName: val }).catch(() => {});
       }
       await saveCloudNow();
       renderProfileModal();
@@ -2565,7 +2431,7 @@
       const unit = currentCurriculum.units[activeUnitIndex];
       const list = document.getElementById("guide-list");
       list.innerHTML = (unit.quickGuide || ["راجع المفاهيم الأساسية قبل البدء!"])
-        .map((tip) => `<li>💡 ${escapeHtml(tip)}</li>`)
+        .map((tip) => `<li>${escapeHtml(tip)}</li>`)
         .join("");
       openModal("modal-guide");
     };
@@ -2593,7 +2459,7 @@
     document.getElementById("btn-hearts").onclick = () => {
       SFX.click();
       if (state.hearts >= 5) {
-        alert("أرواحك ممتلئة بالكامل (5/5) ❤️ انطلق لحل الدروس!");
+        alert("أرواحك ممتلئة بالكامل (5/5) — انطلق لحل الدروس!");
         return;
       }
       openHeartsModal();
@@ -2602,7 +2468,7 @@
     document.getElementById("btn-refill-gems").onclick = () => {
       if (state.gems < 15) {
         SFX.wrong();
-        alert("رصيدك أقل من 15 جوهرة! استخدم زر الاسترداد المجاني بالأسفل ❤️");
+        alert("رصيدك أقل من 15 جوهرة! استخدم زر الاسترداد المجاني بالأسفل.");
         return;
       }
       SFX.win();
@@ -2670,5 +2536,4 @@
     });
   </script>
 </body>
-
 </html>
