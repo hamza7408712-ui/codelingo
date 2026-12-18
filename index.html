@@ -401,7 +401,7 @@
             flex-direction: column;
             align-items: center;
             position: relative;
-            width: 220px;
+            width: 240px;
         }
 
         .lesson-node-wrap.shift-right {
@@ -779,6 +779,20 @@
             box-shadow: 0 8px 20px rgba(249, 115, 22, 0.08);
         }
 
+        .quiz-question-card.ministerial-card {
+            background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+            border-color: #f59e0b;
+            box-shadow: 0 10px 24px rgba(245, 158, 11, 0.16);
+        }
+
+        .quiz-badges-row {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
         .quiz-q-badge {
             display: inline-block;
             background: #fff7ed;
@@ -787,7 +801,17 @@
             font-weight: 800;
             padding: 4px 10px;
             border-radius: 999px;
-            margin-bottom: 10px;
+        }
+
+        .quiz-ministerial-badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #f59e0b, #d97706);
+            color: #ffffff;
+            font-size: 12px;
+            font-weight: 900;
+            padding: 4px 11px;
+            border-radius: 999px;
+            box-shadow: 0 3px 8px rgba(217, 119, 6, 0.25);
         }
 
         .quiz-q-text {
@@ -929,8 +953,11 @@
             background: #f8fafc;
             border: 2px solid #e2e8f0;
             border-radius: 18px;
-            padding: 14px 10px;
+            padding: 12px 10px;
             text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
 
         .shop-item.equipped {
@@ -938,13 +965,14 @@
             border-color: #f97316;
         }
 
-        .shop-item-icon {
-            font-size: 36px;
+        .shop-item-preview {
+            width: 74px;
+            height: 74px;
             margin-bottom: 6px;
         }
 
         .shop-item-name {
-            font-size: 14px;
+            font-size: 13px;
             font-weight: 800;
             margin-bottom: 8px;
         }
@@ -991,22 +1019,13 @@
 
         /* ===== رسم فوكسي ===== */
         .foxy-svg-wrap {
-            width: 82px;
-            height: 82px;
+            width: 88px;
+            height: 88px;
             flex-shrink: 0;
             position: relative;
             display: flex;
             align-items: center;
             justify-content: center;
-        }
-
-        .foxy-hat-badge {
-            position: absolute;
-            top: -8px;
-            right: 50%;
-            transform: translateX(50%);
-            font-size: 26px;
-            filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.15));
         }
 
         @media (max-width: 440px) {
@@ -1037,7 +1056,7 @@
     <!-- ===== 1. شاشة تسجيل الدخول ===== -->
     <div id="auth-screen">
         <div class="auth-card">
-            <div class="foxy-svg-wrap" style="margin: 0 auto; width: 96px; height: 96px;" id="auth-foxy-art"></div>
+            <div class="foxy-svg-wrap" style="margin: 0 auto; width: 104px; height: 104px;" id="auth-foxy-art"></div>
             <div class="auth-badge">🦊 فوكسي — المنهاج الإماراتي</div>
             <h1 class="auth-title">أهلاً بك يا بطل!</h1>
             <p class="auth-sub">سجّل دخولك بحساب Google ليحفظ لك فوكسي مراحلك وجواهرك وملابسك في كل موادك الدراسية.</p>
@@ -1108,8 +1127,11 @@
         </div>
 
         <div class="quiz-body" id="quiz-body">
-            <div class="quiz-question-card">
-                <span class="quiz-q-badge" id="quiz-q-counter">سؤال 1 من 4</span>
+            <div class="quiz-question-card" id="quiz-question-card">
+                <div class="quiz-badges-row">
+                    <span class="quiz-q-badge" id="quiz-q-counter">سؤال 1 من 5</span>
+                    <span class="quiz-ministerial-badge hidden" id="quiz-ministerial-badge">🏛️ سؤال وزاري</span>
+                </div>
                 <p class="quiz-q-text" id="quiz-q-text"></p>
             </div>
             <div class="options-list" id="quiz-options"></div>
@@ -1332,12 +1354,12 @@
         };
 
         const OUTFITS = [
-            { id: "default", name: "فوكسي الكلاسيكي", icon: "🦊", badge: "", price: 0 },
-            { id: "scientist", name: "نظارة العالم الصغير", icon: "🥽", badge: "🥽", price: 15 },
-            { id: "grad", name: "قبعة التخرج", icon: "🎓", badge: "🎓", price: 25 },
-            { id: "crown", name: "تاج البطل الذهبي", icon: "👑", badge: "👑", price: 40 },
-            { id: "astronaut", name: "خوذة الفضاء", icon: "🧑‍🚀", badge: "🪐", price: 60 },
-            { id: "wizard", name: "قبعة الذكاء", icon: "🎩", badge: "🎩", price: 30 }
+            { id: "default", name: "فوكسي الكلاسيكي", price: 0 },
+            { id: "scientist", name: "معطف ونظارة العالم", price: 15 },
+            { id: "grad", name: "قبعة وعباءة التخرج", price: 25 },
+            { id: "crown", name: "تاج ورداء البطل", price: 40 },
+            { id: "astronaut", name: "بدلة وخوذة الفضاء", price: 60 },
+            { id: "wizard", name: "قبعة وعباءة الذكاء", price: 30 }
         ];
 
         function createDefaultState() {
@@ -1368,7 +1390,9 @@
             lesson: null,
             questions: [],
             index: 0,
-            answered: false
+            answered: false,
+            totalOriginal: 0,
+            correctCount: 0
         };
 
         let audioCtx = null;
@@ -1419,24 +1443,65 @@
         }
 
         function foxySVG(outfitId = "default") {
-            const outfit = OUTFITS.find((o) => o.id === outfitId) || OUTFITS[0];
+            const outfitsSVG = {
+                default: `
+          <polygon points="40,91 80,91 60,107" fill="#10b981"/>
+          <circle cx="60" cy="94" r="3" fill="#fef08a"/>
+        `,
+                scientist: `
+          <path d="M32,90 Q60,86 88,90 L94,112 L26,112 Z" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+          <polygon points="54,90 66,90 60,106" fill="#0ea5e9"/>
+          <rect x="34" y="51" width="22" height="16" rx="6" fill="rgba(56,189,248,0.28)" stroke="#0284c7" stroke-width="2.5"/>
+          <rect x="64" y="51" width="22" height="16" rx="6" fill="rgba(56,189,248,0.28)" stroke="#0284c7" stroke-width="2.5"/>
+          <line x1="56" y1="59" x2="64" y2="59" stroke="#0284c7" stroke-width="2.5"/>
+        `,
+                grad: `
+          <path d="M32,90 Q60,86 88,90 L94,112 L26,112 Z" fill="#1e293b"/>
+          <polygon points="52,90 68,90 60,104" fill="#facc15"/>
+          <polygon points="60,10 92,24 60,36 28,24" fill="#1e293b"/>
+          <rect x="44" y="29" width="32" height="9" rx="3" fill="#334155"/>
+          <line x1="88" y1="25" x2="92" y2="42" stroke="#facc15" stroke-width="2.5"/>
+          <circle cx="92" cy="44" r="3.5" fill="#facc15"/>
+        `,
+                crown: `
+          <path d="M30,90 Q60,85 90,90 L96,112 L24,112 Z" fill="#dc2626"/>
+          <path d="M44,90 L60,106 L76,90" fill="#fef08a"/>
+          <polygon points="38,34 43,14 53,26 60,10 67,26 77,14 82,34" fill="#facc15" stroke="#d97706" stroke-width="2"/>
+          <circle cx="60" cy="25" r="3" fill="#ef4444"/>
+          <circle cx="48" cy="28" r="2.2" fill="#0ea5e9"/>
+          <circle cx="72" cy="28" r="2.2" fill="#0ea5e9"/>
+        `,
+                astronaut: `
+          <path d="M30,90 Q60,85 90,90 L95,112 L25,112 Z" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="48" y="95" width="24" height="10" rx="3" fill="#38bdf8"/>
+          <circle cx="60" cy="60" r="44" fill="rgba(186,230,253,0.18)" stroke="#38bdf8" stroke-width="3.5"/>
+          <path d="M30,42 Q38,28 52,25" fill="none" stroke="rgba(255,255,255,0.8)" stroke-width="3" stroke-linecap="round"/>
+        `,
+                wizard: `
+          <path d="M30,90 Q60,85 90,90 L95,112 L25,112 Z" fill="#6d28d9"/>
+          <circle cx="60" cy="99" r="3.5" fill="#fde047"/>
+          <ellipse cx="60" cy="34" rx="34" ry="7" fill="#5b21b6"/>
+          <polygon points="40,34 60,4 80,34" fill="#7c3aed"/>
+          <polygon points="57,21 60,15 63,21 68,22 64,25 65,30 60,27 55,30 56,25 52,22" fill="#fde047"/>
+        `
+            };
+
             return `
-        ${outfit.badge ? `<span class="foxy-hat-badge">${outfit.badge}</span>` : ""}
         <svg viewBox="0 0 120 120" width="100%" height="100%" aria-label="فوكسي">
-          <circle cx="60" cy="64" r="46" fill="#fff7ed" stroke="#fed7aa" stroke-width="4"/>
-          <polygon points="26,48 34,16 54,36" fill="#f97316"/>
-          <polygon points="94,48 86,16 66,36" fill="#f97316"/>
-          <polygon points="32,44 37,24 48,37" fill="#fde68a"/>
-          <polygon points="88,44 83,24 72,37" fill="#fde68a"/>
-          <ellipse cx="60" cy="64" rx="34" ry="30" fill="#f97316"/>
-          <path d="M27,66 Q44,58 60,78 Q76,58 93,66 Q88,92 60,94 Q32,92 27,66 Z" fill="#fff7ed"/>
-          <circle cx="46" cy="59" r="5" fill="#1e293b"/>
-          <circle cx="74" cy="59" r="5" fill="#1e293b"/>
-          <circle cx="47.5" cy="57.5" r="1.8" fill="#ffffff"/>
-          <circle cx="75.5" cy="57.5" r="1.8" fill="#ffffff"/>
-          <ellipse cx="60" cy="70" rx="6" ry="4.5" fill="#1e293b"/>
-          <path d="M53,77 Q60,84 67,77" fill="none" stroke="#1e293b" stroke-width="3" stroke-linecap="round"/>
-          <polygon points="44,92 76,92 60,104" fill="#10b981"/>
+          <circle cx="60" cy="64" r="48" fill="#fff7ed" stroke="#fed7aa" stroke-width="3.5"/>
+          <polygon points="26,50 34,20 54,38" fill="#f97316"/>
+          <polygon points="94,50 86,20 66,38" fill="#f97316"/>
+          <polygon points="32,46 37,28 48,39" fill="#fde68a"/>
+          <polygon points="88,46 83,28 72,39" fill="#fde68a"/>
+          <ellipse cx="60" cy="65" rx="33" ry="29" fill="#f97316"/>
+          <path d="M28,67 Q44,59 60,78 Q76,59 92,67 Q87,92 60,94 Q33,92 28,67 Z" fill="#fff7ed"/>
+          <circle cx="46" cy="59" r="4.8" fill="#1e293b"/>
+          <circle cx="74" cy="59" r="4.8" fill="#1e293b"/>
+          <circle cx="47.5" cy="57.5" r="1.7" fill="#ffffff"/>
+          <circle cx="75.5" cy="57.5" r="1.7" fill="#ffffff"/>
+          <ellipse cx="60" cy="70" rx="5.8" ry="4.2" fill="#1e293b"/>
+          <path d="M53,77 Q60,83 67,77" fill="none" stroke="#1e293b" stroke-width="2.8" stroke-linecap="round"/>
+          ${outfitsSVG[outfitId] || outfitsSVG.default}
         </svg>
       `;
         }
@@ -1520,7 +1585,8 @@
             try {
                 const res = await fetch("./data/subjects.json", { cache: "no-cache" });
                 if (res.ok) subjectsCatalog = await res.json();
-            } catch {
+            } catch (err) {
+                console.warn("Could not load subjects.json, using fallback:", err);
                 subjectsCatalog = FALLBACK_SUBJECTS;
             }
 
@@ -1539,9 +1605,11 @@
                 if (resSub.ok) {
                     currentCurriculum = await resSub.json();
                 } else {
+                    console.warn("Curriculum HTTP error:", resSub.status);
                     currentCurriculum = FALLBACK_G3_SCIENCE;
                 }
-            } catch {
+            } catch (err) {
+                console.warn("Could not parse curriculum JSON, using fallback:", err);
                 currentCurriculum = FALLBACK_G3_SCIENCE;
             }
 
@@ -1650,7 +1718,7 @@
             });
         }
 
-        function prepareQuestion(q) {
+        function prepareQuestion(q, isRetry = false) {
             const indexed = q.options.map((text, idx) => ({ text, isCorrect: idx === q.answer }));
             if (q.type !== "tf") {
                 for (let i = indexed.length - 1; i > 0; i--) {
@@ -1659,6 +1727,8 @@
                 }
             }
             return {
+                raw: q,
+                isRetry,
                 prompt: q.prompt,
                 explanation: q.explanation || "",
                 options: indexed
@@ -1674,9 +1744,11 @@
             SFX.click();
             quiz = {
                 lesson,
-                questions: lesson.questions.map(prepareQuestion),
+                questions: lesson.questions.map((q) => prepareQuestion(q, false)),
                 index: 0,
-                answered: false
+                answered: false,
+                totalOriginal: lesson.questions.length,
+                correctCount: 0
             };
             document.getElementById("quiz-screen").classList.remove("hidden");
             renderQuizQuestion();
@@ -1686,12 +1758,35 @@
             const q = quiz.questions[quiz.index];
             quiz.answered = false;
 
-            const pct = Math.round((quiz.index / quiz.questions.length) * 100);
+            const pct = Math.round((quiz.correctCount / quiz.totalOriginal) * 100);
             document.getElementById("quiz-progress-fill").style.width = pct + "%";
             document.getElementById("quiz-hearts").textContent = state.hearts;
-            document.getElementById("quiz-q-counter").textContent =
-                `سؤال ${quiz.index + 1} من ${quiz.questions.length}`;
-            document.getElementById("quiz-q-text").textContent = q.prompt;
+
+            const counterEl = document.getElementById("quiz-q-counter");
+            if (q.isRetry) {
+                counterEl.textContent = "🔁 سؤال إعادة — ركّز هذه المرة!";
+                counterEl.style.background = "#fef3c7";
+                counterEl.style.color = "#b45309";
+            } else {
+                counterEl.textContent = `سؤال ${quiz.index + 1} من ${quiz.totalOriginal}`;
+                counterEl.style.background = "#fff7ed";
+                counterEl.style.color = "#ea580c";
+            }
+
+            const rawPrompt = String(q.prompt || "");
+            const isMinisterial = rawPrompt.includes("سؤال وزاري");
+            const qCard = document.getElementById("quiz-question-card");
+            const minBadge = document.getElementById("quiz-ministerial-badge");
+            if (isMinisterial) {
+                qCard.classList.add("ministerial-card");
+                minBadge.classList.remove("hidden");
+                document.getElementById("quiz-q-text").textContent =
+                    rawPrompt.replace(/^🏛️\s*سؤال وزاري:\s*/, "");
+            } else {
+                qCard.classList.remove("ministerial-card");
+                minBadge.classList.add("hidden");
+                document.getElementById("quiz-q-text").textContent = rawPrompt;
+            }
 
             const optsEl = document.getElementById("quiz-options");
             optsEl.innerHTML = "";
@@ -1727,9 +1822,13 @@
 
             if (chosen.isCorrect) {
                 SFX.correct();
+                quiz.correctCount += 1;
+                const pct = Math.round((quiz.correctCount / quiz.totalOriginal) * 100);
+                document.getElementById("quiz-progress-fill").style.width = pct + "%";
+
                 footer.className = "quiz-footer correct-bg";
                 fbTitle.style.color = "#166534";
-                fbTitle.textContent = "🎉 إجابة رائعة!";
+                fbTitle.textContent = q.isRetry ? "🌟 أحسنت! صحّحت خطأك السابق!" : "🎉 إجابة رائعة!";
                 fbDesc.style.color = "#15803d";
                 fbDesc.textContent = q.explanation || "أحسنت يا بطل!";
                 nextBtn.className = "btn-primary green";
@@ -1741,9 +1840,12 @@
                 document.getElementById("quiz-hearts").textContent = state.hearts;
                 scheduleSave();
 
+                // إعادة السؤال تلقائياً في نهاية المرحلة بترتيب خيارات جديد
+                quiz.questions.push(prepareQuestion(q.raw, true));
+
                 footer.className = "quiz-footer wrong-bg";
                 fbTitle.style.color = "#991b1b";
-                fbTitle.textContent = "🦊 لا بأس، تعلّمْنا معلومة جديدة!";
+                fbTitle.textContent = "🦊 لا بأس! سنعيد هذا السؤال في نهاية المرحلة";
                 fbDesc.style.color = "#b91c1c";
                 fbDesc.textContent = q.explanation || "تفقّد الإجابة الصحيحة المظلّلة بالأخضر.";
                 nextBtn.className = "btn-primary red";
@@ -1774,6 +1876,14 @@
             document.getElementById("complete-reward-text").textContent =
                 `حصلت على 💎 +${reward} جواهر جديدة!`;
             openModal("modal-complete");
+        }
+
+        function syncHeartsAfterRefill() {
+            document.getElementById("quiz-hearts").textContent = state.hearts;
+            const quizOpen = !document.getElementById("quiz-screen").classList.contains("hidden");
+            if (quizOpen && quiz.answered && state.hearts > 0) {
+                document.getElementById("btn-quiz-next").textContent = "فهمت، متابعة";
+            }
         }
 
         function openHeartsModal(titleText) {
@@ -1814,7 +1924,7 @@
                 const card = document.createElement("div");
                 card.className = "shop-item" + (equipped ? " equipped" : "");
                 card.innerHTML = `
-          <div class="shop-item-icon">${item.icon}</div>
+          <div class="shop-item-preview">${foxySVG(item.id)}</div>
           <div class="shop-item-name">${escapeHtml(item.name)}</div>
         `;
 
@@ -2024,6 +2134,7 @@
             state.hearts = 5;
             scheduleSave();
             renderApp();
+            syncHeartsAfterRefill();
             closeModal("modal-hearts");
         };
 
@@ -2034,7 +2145,7 @@
                 state.hearts = Math.min(5, state.hearts + 2);
                 scheduleSave();
                 renderApp();
-                document.getElementById("quiz-hearts").textContent = state.hearts;
+                syncHeartsAfterRefill();
                 closeModal("modal-hearts");
             }
         };
